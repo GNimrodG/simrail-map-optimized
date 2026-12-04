@@ -103,7 +103,6 @@ public sealed class TtlCache<TKey, TValue> : IDisposable
         _fileSaveLock.Dispose();
 
         CacheSizeGauge.RemoveLabelled(_instanceName);
-        GC.SuppressFinalize(this);
     }
 
     /// <summary>
@@ -405,6 +404,4 @@ public sealed class TtlCache<TKey, TValue> : IDisposable
 
         CacheSizeGauge.WithLabels(_instanceName).Set(_cache.Count);
     }
-
-    ~TtlCache() => Dispose();
 }
