@@ -45,7 +45,7 @@ This is a project that aims to provide an optimalized and feature rich online ma
 To run the backend you need a PostGIS database running, you can use an external one or you can use the `docker-compose.yml` file to run one locally in Docker. (You need comment out the webserver part in the `docker-compose.yml` file to avoid port conflicts.)
 
 1. Navigate to the `smo-backend` directory
-2. Make sure you have the .NET 9.0 SDK installed
+2. Make sure you have the .NET 11.0 SDK installed
 3. Configure your connection string and other settings either in:
    - `appsettings.Development.json` for local development
    - Environment variables (especially for production deployment)
@@ -54,7 +54,7 @@ To run the backend you need a PostGIS database running, you can use an external 
 5. Run `dotnet run` to start the development server
 6. The backend server will be running on `http://localhost:3000/`
 
-You can also open the solution in Visual Studio 2022 or JetBrains Rider for a more integrated development experience.
+You can also open the solution in Visual Studio 2026 or JetBrains Rider for a more integrated development experience.
 
 ## Environment variables
 
