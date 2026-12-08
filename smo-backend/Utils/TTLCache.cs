@@ -1,11 +1,25 @@
 ﻿using System.Diagnostics.CodeAnalysis;
 using MessagePack;
-using MessagePack.Resolvers;
 using Microsoft.Extensions.Caching.Memory;
 using Prometheus;
 using Timer = System.Timers.Timer;
 
 namespace SMOBackend.Utils;
+
+/// <summary>MessagePack options for the cache files (not in the generic class, so there's one instance).</summary>
+internal static class TtlCacheFile
+{
+    // Contractless, like v3's ContractlessStandardResolver, since
+    // the cached types aren't [MessagePackObject]: v4's default options only handle annotated types.
+    internal static readonly MessagePackSerializerOptions SerializerOptions = MessagePackSerializerOptions.Default with
+    {
+        Resolver = new MessagePackFormatterResolver(MessagePackFormatterFactory.Combine(
+            MessagePackFormatterFactory.Default, new ReflectionFormatterFactory(annotatedOnly: false, allowPrivate: false))),
+
+        // v4 refuses a stream message over 64 MB by default; the station timetable cache file is ~450 MB (v3 had no limit)
+        MaxBufferedMessageSize = long.MaxValue
+    };
+}
 
 /// <summary>
 /// A simple in-memory cache with a time-to-live (TTL) for each entry.
@@ -338,7 +352,7 @@ public sealed class TtlCache<TKey, TValue> : IDisposable
                 .ToDictionary(key => (TKey)key, key => _cache.Get(key));
 
             await MessagePackSerializer.SerializeAsync(stream, value,
-                ContractlessStandardResolver.Options).NoContext();
+                TtlCacheFile.SerializerOptions).NoContext();
 
             await stream.FlushAsync().NoContext();
 
@@ -396,7 +410,7 @@ public sealed class TtlCache<TKey, TValue> : IDisposable
 
         var value = MessagePackSerializer.Deserialize<Dictionary<TKey, TValue>>(
             stream,
-            ContractlessStandardResolver.Options);
+            TtlCacheFile.SerializerOptions);
 
         Clear();
 
