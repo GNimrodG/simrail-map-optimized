@@ -73,8 +73,11 @@ public class SharedRefreshCacheTests
         stale.IsCompleted.Should().BeTrue();
         (await stale).Should().Be("old");
 
+        // the running refresh, taken before it's released: afterwards it can finish before StartRefresh is called,
+        // which would then start another computation
+        var refreshing = cache.StartRefresh();
         release.SetResult();
-        (await cache.StartRefresh()).Should().Be("new");
+        (await refreshing).Should().Be("new");
         (await cache.GetAsync()).Should().Be("new");
     }
 
