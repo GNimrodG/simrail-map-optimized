@@ -1,4 +1,5 @@
 ﻿using FluentAssertions;
+using SMOBackend.Models.Steam;
 using SMOBackend.Utils;
 
 namespace SMOBackend.Tests.Utils;
@@ -678,6 +679,30 @@ public class TtlCacheTests
                 File.Delete(tempFile);
             if (File.Exists(tempFile + ".tmp"))
                 File.Delete(tempFile + ".tmp");
+        }
+    }
+
+    [Fact]
+    public async Task SaveAndLoad_KeepsNullInNonNullableMember()
+    {
+        // Steam leaves PrimaryClanId null for profiles without a primary group, though the model declares it `= null!`
+        var tempFile = Path.GetTempFileName();
+        try
+        {
+            using var cache = new TtlCache<string, PlayerSummary>(TimeSpan.FromMinutes(5), "TestNullable");
+            cache.Set("1", new PlayerSummary { SteamId = "1", PersonaName = "x" });
+
+            await cache.SaveToFileAsync(tempFile);
+
+            using var loaded = new TtlCache<string, PlayerSummary>(TimeSpan.FromMinutes(5), "TestNullable2");
+            loaded.LoadFromFile(tempFile);
+            loaded.TryGetValue("1", out var summary).Should().BeTrue();
+            summary!.PersonaName.Should().Be("x");
+            summary.PrimaryClanId.Should().BeNull();
+        }
+        finally
+        {
+            File.Delete(tempFile);
         }
     }
 }

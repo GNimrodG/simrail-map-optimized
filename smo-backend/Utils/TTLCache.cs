@@ -14,7 +14,12 @@ internal static class TtlCacheFile
     internal static readonly MessagePackSerializerOptions SerializerOptions = MessagePackSerializerOptions.Default with
     {
         Resolver = new MessagePackFormatterResolver(MessagePackFormatterFactory.Combine(
-            MessagePackFormatterFactory.Default, new ReflectionFormatterFactory(annotatedOnly: false, allowPrivate: false))),
+            MessagePackFormatterFactory.Default, new ReflectionFormatterFactory(annotatedOnly: false, allowPrivate: false)))
+        {
+            // v4 rejects a null in a non-nullable member by default; v3 didn't check, and API models are full of
+            // `string X = null!` that the APIs leave null (e.g. Steam's PlayerSummary.PrimaryClanId)
+            ValidateNullableAnnotations = false
+        },
 
         // v4 refuses a stream message over 64 MB by default; the station timetable cache file is ~450 MB (v3 had no limit)
         MaxBufferedMessageSize = long.MaxValue
