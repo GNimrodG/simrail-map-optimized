@@ -74,7 +74,7 @@ public class TimetableDataService(
                         bufferSize: 4096,
                         useAsync: true);
 
-                    await MessagePackSerializer.SerializeAsync(fileStream, timetable, cancellationToken: token)
+                    await MessagePackSerializer.SerializeAsync(fileStream, timetable, TtlCacheFile.SerializerOptions, token)
                         .NoContext();
 
                     await fileStream.FlushAsync(token).NoContext();
@@ -150,7 +150,7 @@ public class TimetableDataService(
                 useAsync: true);
 
             var timetable = await MessagePackSerializer.DeserializeAsync<Timetable>(fileStream,
-                cancellationToken: stoppingToken);
+                TtlCacheFile.SerializerOptions, stoppingToken);
 
             _timetableCache.Set(cacheKey, timetable);
             return timetable;

@@ -1,3 +1,6 @@
+﻿using SMOBackend.Utils;
+using SMOBackend.Models;
+using MessagePack;
 using FluentAssertions;
 using SMOBackend.Analytics;
 using Edge = SMOBackend.Analytics.SpawnAnalyzerService.SpawnEdge;
@@ -79,6 +82,27 @@ public class SpawnAnalyzerServiceTests
         for (var i = 0; i < 30; i++) edge.Record(Noon, TimeSpan.FromMinutes(1));
 
         edge.MedianOffset().Should().Be(TimeSpan.FromMinutes(1));
+    }
+
+    // SimRail sent train 344142 on int6 without a loco type (Sentry SMO-BACKEND-TP/TQ, 2026-12-11)
+    private static Timetable TimetableWithoutLocoType() => new()
+    {
+        TrainNoLocal = "344142", TrainNoInternational = "", TrainName = "TLK", StartStation = "A", StartsAt = "",
+        EndStation = "B", EndsAt = "", LocoType = null!, TrainLength = 100, TrainWeight = 200, ContinuesAs = "",
+        TimetableEntries = []
+    };
+
+    [Fact]
+    public void CompactTimetable_TakesAMissingLocoTypeAsEmpty() =>
+        SpawnAnalyzerService.CompactTimetable.From(TimetableWithoutLocoType()).LocoType.Should().BeEmpty();
+
+    [Fact]
+    public void TimetableFile_KeepsAMissingLocoType()
+    {
+        var bytes = MessagePackSerializer.Serialize(TimetableWithoutLocoType(), TtlCacheFile.SerializerOptions);
+        var timetable = MessagePackSerializer.Deserialize<Timetable>(bytes, TtlCacheFile.SerializerOptions);
+        timetable.TrainNoLocal.Should().Be("344142");
+        timetable.LocoType.Should().BeNull();
     }
 
     private static SpawnAnalyzerService.CompactTimetable Timetable(params string[] points) =>

@@ -238,12 +238,28 @@ public class SpawnAnalyzerService(
         {
             _timetables[data.ServerCode] = [.. data.Data
                 .Where(t => t.TimetableEntries.Length > 0)
-                .Select(CompactTimetable.From)];
+                .Select(t => TryCompact(data.ServerCode, t))
+                .OfType<CompactTimetable>()];
             _listCache.TryRemove(data.ServerCode, out _);
         }
         catch (Exception e)
         {
             logger.LogError(e, "Failed to index the timetables of {ServerCode} for the spawn list", data.ServerCode);
+        }
+    }
+
+    // one bad timetable from SimRail only drops that train, not the server's whole index
+    private CompactTimetable? TryCompact(string serverCode, Timetable timetable)
+    {
+        try
+        {
+            return CompactTimetable.From(timetable);
+        }
+        catch (Exception e)
+        {
+            logger.LogWarning(e, "Skipping timetable {TrainNo} of {ServerCode} in the spawn list", timetable.TrainNoLocal,
+                serverCode);
+            return null;
         }
     }
 
@@ -396,7 +412,8 @@ public class SpawnAnalyzerService(
                 timetable.TrainName,
                 timetable.StartStation,
                 timetable.EndStation,
-                string.Intern(timetable.LocoType),
+                // SimRail sometimes sends a timetable without a loco type (train 344142 on int6, 2026-12-11)
+                string.Intern(timetable.LocoType ?? ""),
                 timetable.TrainLength,
                 timetable.TrainWeight,
                 [.. entries.Select(e => string.Intern(e.NameOfPoint))],
