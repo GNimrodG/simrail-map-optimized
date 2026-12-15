@@ -1,5 +1,6 @@
-using MessagePack.SignalR;
+﻿using MessagePack.SignalR;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Diagnostics;
 using Microsoft.Extensions.Caching.Memory;
 using Microsoft.OpenApi;
 using Newtonsoft.Json;
@@ -195,8 +196,16 @@ builder.Services.AddDbContextPool<SmoContext>(options =>
             .UseNpgsql(
                 connectionString,
                 o => o.UseNetTopologySuite().ConfigureDataSource(dso => dso.Name = "smo-backend")
+                    // rides out a database restart (e.g. the nightly image update, ~4 s): transient errors such as
+                    // 57P01 or "connection refused" are retried instead of failing
+                    .EnableRetryOnFailure(maxRetryCount: 6, maxRetryDelay: TimeSpan.FromSeconds(10),
+                        errorCodesToAdd: null)
             )
             .EnableSensitiveDataLogging(builder.Environment.IsDevelopment())
+            // a failed attempt is retried (above), so it's a warning, not an error (Sentry reports errors); a call that
+            // still fails after the retries throws to its caller, which reports it
+            .ConfigureWarnings(w => w.Log(
+                (RelationalEventId.CommandError, LogLevel.Warning), (RelationalEventId.ConnectionError, LogLevel.Warning)))
             .UseMemoryCache(efCache)
             .UseSnakeCaseNamingConvention()
     , dbContextPoolSize);

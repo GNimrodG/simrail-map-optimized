@@ -65,6 +65,18 @@ internal static class StatsBuffer
             {
                 await FlushAsync(scopeFactory, stoppingToken).NoContext();
             }
+            catch (OperationCanceledException) when (stoppingToken?.IsCancellationRequested == true)
+            {
+                // shutting down
+            }
+            catch (Exception e)
+            {
+                // e.g. the database restarting (nightly image update): the batch is dropped, these are only timing
+                // samples; without this catch the exception went unobserved
+                using var scope = scopeFactory.CreateScope();
+                scope.ServiceProvider.GetService<ILoggerFactory>()?.CreateLogger(typeof(StatsBuffer))
+                    .LogWarning(e, "Failed to save a batch of stat samples, dropped it");
+            }
             finally
             {
                 _flushPending = false;
