@@ -1,4 +1,4 @@
-using System.Collections.Concurrent;
+﻿using System.Collections.Concurrent;
 using Prometheus;
 using SMOBackend.Data;
 using SMOBackend.Models.Entity;
@@ -71,7 +71,7 @@ internal static class StatsBuffer
             }
             catch (Exception e)
             {
-                // e.g. the database restarting (nightly image update): the batch is dropped, these are only timing
+                // e.g. the database restarting: the batch is dropped, these are only timing
                 // samples; without this catch the exception went unobserved
                 using var scope = scopeFactory.CreateScope();
                 scope.ServiceProvider.GetService<ILoggerFactory>()?.CreateLogger(typeof(StatsBuffer))

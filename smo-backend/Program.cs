@@ -1,4 +1,6 @@
-﻿using MessagePack.SignalR;
+﻿using System.IO.Compression;
+using Microsoft.AspNetCore.ResponseCompression;
+using MessagePack.SignalR;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Diagnostics;
 using Microsoft.Extensions.Caching.Memory;
@@ -39,6 +41,20 @@ builder.Services.AddCors(options =>
 
 // Only the actions with [HttpCacheExpiration]/[HttpCacheValidation] get cache headers: everything else is live data
 // (and SignalR responses must not be buffered for ETags)
+// Gzip/Brotli for the JSON responses, so they're compressed even when no reverse proxy in front does it; the batched
+// station timetables are ~1 MB uncompressed.
+// HTTPS is fine here: the responses hold no secrets for BREACH to extract.
+builder.Services.AddResponseCompression(options =>
+{
+    options.EnableForHttps = true;
+    options.Providers.Add<BrotliCompressionProvider>();
+    options.Providers.Add<GzipCompressionProvider>();
+});
+// Optimal instead of the default Fastest: Fastest Brotli came out bigger than gzip (79 vs 51 KB for 5 stations), and
+// browsers pick br when both are offered
+builder.Services.Configure<BrotliCompressionProviderOptions>(o => o.Level = CompressionLevel.Optimal);
+builder.Services.Configure<GzipCompressionProviderOptions>(o => o.Level = CompressionLevel.Optimal);
+
 builder.Services.AddHttpCacheHeaders(middlewareOptionsAction: options => options.DisableGlobalHeaderGeneration = true);
 
 builder.Services.AddControllers()
@@ -196,7 +212,7 @@ builder.Services.AddDbContextPool<SmoContext>(options =>
             .UseNpgsql(
                 connectionString,
                 o => o.UseNetTopologySuite().ConfigureDataSource(dso => dso.Name = "smo-backend")
-                    // rides out a database restart (e.g. the nightly image update, ~4 s): transient errors such as
+                    // rides out a short database restart (e.g. a database update): transient errors such as
                     // 57P01 or "connection refused" are retried instead of failing
                     .EnableRetryOnFailure(maxRetryCount: 6, maxRetryDelay: TimeSpan.FromSeconds(10),
                         errorCodesToAdd: null)
@@ -302,6 +318,8 @@ app.MapScalarApiReference(options =>
     options.Theme = ScalarTheme.DeepSpace;
     options.DotNetFlag = true;
 });
+
+app.UseResponseCompression();
 
 app.UseHttpsRedirection();
 
