@@ -26,12 +26,17 @@ const STATION_PREFIX_OVERRIDES = new Map<string, string[]>([
   ["Żychlin", ["5248_Zy"]],
   ["Dęblin", ["770_Db"]],
   ["Lublin Główny", ["2310_Lb"]],
+  ["Lublin Tatary", ["2323_LTA", "2324_LTB", "2424_LTB"]],
   ["Łódź Lublinek", ["2330_Lb"]],
-  ["Rejowiec", ["3568_Rw"]],
+  ["Rejowiec", ["3568_Rw", "Rw_CR"]],
   ["Zawadówka", ["5256_Z"]],
 ]);
 
 export function getSignalsForStation(station: Station, allowNumPrefix = false): SignalStatus[] {
+  if (!STATION_PREFIX_OVERRIDES.has(station.Name) && !station.Prefix) {
+    return [];
+  }
+
   const stationPrefixList = (STATION_PREFIX_OVERRIDES.get(station.Name) || [station.Prefix]).map((x) => x + "_");
   const normalizedPrefixes = (STATION_PREFIX_OVERRIDES.get(station.Name) || [station.Prefix]).map(normalizeString);
   const altStationPrefixRegex = new RegExp(
@@ -72,7 +77,12 @@ function getStationMatchers() {
         return {
           station,
           prefixes,
-          pattern: prefixes ? undefined : new RegExp(String.raw`^${station.Prefix}\d?_|^\d+_${station.Prefix}\d?_`),
+          // a station without a prefix (some technical points) has no signals of its own: an empty pattern would
+          // claim every numbered signal name ("7_Al_A") and make the lookup ambiguous
+          pattern:
+            prefixes || !station.Prefix
+              ? undefined
+              : new RegExp(String.raw`^${station.Prefix}\d?_|^\d+_${station.Prefix}\d?_`),
         };
       }),
       found: new Map(),

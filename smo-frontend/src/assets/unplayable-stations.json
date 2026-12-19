@@ -2544,6 +2544,32 @@
     "IgnoredStations": []
   },
   {
+    "Name": "Życzyn",
+    "Prefix": "5429_Zc",
+    "DifficultyLevel": -1,
+    "Latitude": 51.6477105,
+    "Longitude": 21.7603993,
+    "DispatchedBy": [],
+    "Id": "51879816-2451-45de-9dfb-446a67148c53",
+    "PointId": "5429",
+    "SubStations": [],
+    "IgnoredStations": []
+  },
+  {
+    "Name": "Stawy",
+    "Prefix": "4108_Sw",
+    "DifficultyLevel": -1,
+    "Latitude": 51.6008588,
+    "Longitude": 21.8855369,
+    "DispatchedBy": [],
+    "Id": "873903aa-da88-42bd-810d-e6d778d4bb43",
+    "PointId": "4108",
+    "SubStations": [],
+    "IgnoredStations": [
+      "Dęblin PZS R11"
+    ]
+  },
+  {
     "Name": "Dęblin",
     "Prefix": "Db",
     "DifficultyLevel": -1,
@@ -2575,7 +2601,9 @@
     "RemoteControlled": "Db",
     "PointId": "4955",
     "SubStations": [],
-    "IgnoredStations": []
+    "IgnoredStations": [
+      "Dęblin PZS R271"
+    ]
   },
   {
     "Name": "Wieprz",
@@ -2589,6 +2617,7 @@
     "PointId": "4911",
     "SubStations": [],
     "IgnoredStations": [
+      "Dęblin PZS R271",
       "Skoki-Borowa"
     ]
   },
@@ -2774,6 +2803,33 @@
     "IgnoredStations": []
   },
   {
+    "Name": "Lublin Tatary",
+    "Prefix": "2323_LTA",
+    "DifficultyLevel": -1,
+    "Latitude": 51.2382096,
+    "Longitude": 22.6079228,
+    "DispatchedBy": [],
+    "Id": "6f57ad27-8887-4f96-a7ff-934426e7ea8b",
+    "PointId": "2323",
+    "SubStations": [],
+    "IgnoredStations": [
+      "Lublin Tatary LTA",
+      "Lublin Tatary LTB"
+    ]
+  },
+  {
+    "Name": "Bystrzyca koło Lublina",
+    "Prefix": "414_By",
+    "DifficultyLevel": -1,
+    "Latitude": 51.3483481,
+    "Longitude": 22.6371534,
+    "DispatchedBy": [],
+    "Id": "ad03333d-b2f2-4265-8164-d32002e2170c",
+    "PointId": "414",
+    "SubStations": [],
+    "IgnoredStations": []
+  },
+  {
     "Name": "Zadębie",
     "Prefix": "3523_Zd",
     "DifficultyLevel": -1,
@@ -2945,6 +3001,18 @@
     "IgnoredStations": []
   },
   {
+    "Name": "Krasnystaw Fabryczny",
+    "Prefix": "2041_Ktf",
+    "DifficultyLevel": -1,
+    "Latitude": 51.0212483,
+    "Longitude": 23.1828668,
+    "DispatchedBy": [],
+    "Id": "982e7210-c938-47f9-9496-2c0f5233c73a",
+    "PointId": "2041",
+    "SubStations": [],
+    "IgnoredStations": []
+  },
+  {
     "Name": "Zawadówka",
     "Prefix": "Z",
     "DifficultyLevel": -1,
@@ -2994,5 +3062,17 @@
     "IgnoredStations": [
       "Chełm Miasto"
     ]
+  },
+  {
+    "Name": "Chełm Wschodni",
+    "Prefix": "457_CW",
+    "DifficultyLevel": -1,
+    "Latitude": 51.140949,
+    "Longitude": 23.522958,
+    "DispatchedBy": [],
+    "Id": "983508ab-e7ec-4da6-b258-0e2ca3230445",
+    "PointId": "457",
+    "SubStations": [],
+    "IgnoredStations": []
   }
 ]
