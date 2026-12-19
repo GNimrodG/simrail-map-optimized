@@ -620,6 +620,10 @@ public partial class RoutePointAnalyzerService : IHostedService
                     using var scope = _scopeFactory.CreateScope();
                     await using var context = scope.ServiceProvider.GetRequiredService<SmoContext>();
 
+                    // background maintenance that scans the whole table: while the other startup jobs keep the
+                    // database busy it can take longer than the default command timeout, and nothing waits on it
+                    context.Database.SetCommandTimeout(TimeSpan.FromMinutes(5));
+
                     _logger.LogInformation("Removing route lines older than {CleanupIntervalHours} hours...",
                         _cleanupIntervalHours);
 

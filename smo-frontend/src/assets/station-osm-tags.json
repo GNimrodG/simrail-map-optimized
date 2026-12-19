@@ -1,4 +1,7 @@
 {
+  "Adampol": {
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
   "Baby": {
     "name:ru": "Бабы",
     "name:uk": "Баби",
@@ -34,6 +37,11 @@
   "Charsznica": {
     "name:ru": "Харшница",
     "name:uk": "Харшниця",
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
+  "Chełm": {
+    "name:ru": "Хелм",
+    "name:uk": "Хoлм",
     "operator": "PKP Polskie Linie Kolejowe"
   },
   "Chociszew": {
@@ -88,6 +96,11 @@
   "Dąbrowa Górnicza Ząbkowice": {
     "name:ru": "Домброва Гурнича Зомбковице",
     "name:uk": "Домброва Гурнича Зомбковіце",
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
+  "Dęblin": {
+    "name:ru": "Демблин",
+    "name:uk": "Демблін",
     "operator": "PKP Polskie Linie Kolejowe"
   },
   "Dionizów": {
@@ -150,12 +163,20 @@
     "name:uk": "Ярошовець Олькускі",
     "operator": "PKP Polskie Linie Kolejowe"
   },
+  "Jaszczów": {
+    "name:ru": "Ящув",
+    "name:uk": "Ящув",
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
   "Jaworzno Szczakowa": {
     "name:ru": "Явожно Щакова",
     "name:uk": "Явожно Щакова",
     "operator": "PKP Polskie Linie Kolejowe"
   },
   "Józefinów": {
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
+  "Kanie": {
     "operator": "PKP Polskie Linie Kolejowe"
   },
   "Katowice": {
@@ -167,6 +188,9 @@
   "Katowice Zawodzie": {
     "name:ru": "Катовице Заводзе",
     "name:uk": "Катовіце Заводзе",
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
+  "Klementowice": {
     "operator": "PKP Polskie Linie Kolejowe"
   },
   "Kłomnice": {
@@ -235,6 +259,17 @@
   "Legionowo": {
     "name:ru": "Легионово",
     "name:uk": "Легіоново",
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
+  "Lublin Główny": {
+    "name:ru": "Люблин Глувны",
+    "name:uk": "Люблін Головний",
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
+  "Lublin Północny": {
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
+  "Lublin Rury": {
     "operator": "PKP Polskie Linie Kolejowe"
   },
   "Łask": {
@@ -314,6 +349,16 @@
   "Mikołajów": {
     "operator": "PKP Polskie Linie Kolejowe"
   },
+  "Minkowice": {
+    "name:ru": "Минковице",
+    "name:uk": "Мінковіце",
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
+  "Motycz": {
+    "name:ru": "Мотыч",
+    "name:uk": "Мотич",
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
   "Mysłowice": {
     "name:de": "Myslowitz",
     "name:ru": "Мысловице",
@@ -323,6 +368,11 @@
   "Myszków": {
     "name:ru": "Мышкув",
     "name:uk": "Мишкув",
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
+  "Nałęczów": {
+    "name:ru": "Наленчув",
+    "name:uk": "Наленчув",
     "operator": "PKP Polskie Linie Kolejowe"
   },
   "Niedźwiedź": {
@@ -373,6 +423,16 @@
   "Psary": {
     "operator": "PKP Polskie Linie Kolejowe"
   },
+  "Puławy": {
+    "name:ru": "Пулавы",
+    "name:uk": "Пулави",
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
+  "Puławy Azoty": {
+    "name:ru": "Пулавы Азоты",
+    "name:uk": "Пулави Азоти",
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
   "Puszcza Mariańska": {
     "name:ru": "Пушча Маряньска",
     "name:uk": "Пуща Марянська",
@@ -390,6 +450,17 @@
     "operator": "PKP Polskie Linie Kolejowe"
   },
   "Radziwiłłów Mazowiecki": {
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
+  "Rejowiec": {
+    "name:ru": "Рейовец",
+    "name:uk": "Рейовець",
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
+  "Rejowiec Południowy": {
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
+  "Rejowiec Zachodni": {
     "operator": "PKP Polskie Linie Kolejowe"
   },
   "Rogów": {
@@ -410,6 +481,9 @@
   "Rudniki koło Częstochowy": {
     "name:ru": "Рудники коло Ченстоховы",
     "name:uk": "Руднікі коло Ченстохови",
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
+  "Sadurki": {
     "operator": "PKP Polskie Linie Kolejowe"
   },
   "Sędzice": {
@@ -496,9 +570,20 @@
   "Szeligi": {
     "operator": "PKP Polskie Linie Kolejowe"
   },
+  "Świdnik": {
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
+  "Trawniki": {
+    "name:ru": "Травники",
+    "name:uk": "Травнікі",
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
   "Tunel": {
     "name:ru": "Тунель",
     "name:uk": "Тунель",
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
+  "Uherka": {
     "operator": "PKP Polskie Linie Kolejowe"
   },
   "Warszawa Centralna": {
@@ -540,6 +625,12 @@
     "name:uk": "Відзув Теклінув",
     "operator": "PKP Polskie Linie Kolejowe"
   },
+  "Wieprz": {
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
+  "Wisła": {
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
   "Witonia": {
     "name:ru": "Витония",
     "name:uk": "Вітонія",
@@ -558,7 +649,21 @@
   "Wyczerpy": {
     "operator": "PKP Polskie Linie Kolejowe"
   },
+  "Zadębie": {
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
+  "Zajezierze koło Dęblina": {
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
+  "Zarzeka": {
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
   "Zastów": {
+    "operator": "PKP Polskie Linie Kolejowe"
+  },
+  "Zawadówka": {
+    "name:ru": "Завадувка",
+    "name:uk": "Завадувка",
     "operator": "PKP Polskie Linie Kolejowe"
   },
   "Zawiercie": {

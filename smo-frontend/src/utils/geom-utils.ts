@@ -24,6 +24,11 @@ const STATION_PREFIX_OVERRIDES = new Map<string, string[]>([
   ["Zgierz Północ", ["5314_ZP"]],
   ["Żakowice Południowe", ["5377_ZP"]],
   ["Żychlin", ["5248_Zy"]],
+  ["Dęblin", ["770_Db"]],
+  ["Lublin Główny", ["2310_Lb"]],
+  ["Łódź Lublinek", ["2330_Lb"]],
+  ["Rejowiec", ["3568_Rw"]],
+  ["Zawadówka", ["5256_Z"]],
 ]);
 
 export function getSignalsForStation(station: Station, allowNumPrefix = false): SignalStatus[] {

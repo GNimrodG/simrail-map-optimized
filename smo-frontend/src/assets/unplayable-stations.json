@@ -2545,15 +2545,24 @@
   },
   {
     "Name": "Dęblin",
-    "Prefix": "770_Db",
+    "Prefix": "Db",
     "DifficultyLevel": -1,
-    "Latitude": 51.5764259,
-    "Longitude": 21.8375744,
+    "Latitude": 51.576420813517174,
+    "Longitude": 21.837614683720325,
+    "MainImageUrl": "https://api.simrail.eu:8083/Thumbnails/Stations/Db1m.jpg",
+    "AdditionalImage1Url": "https://api.simrail.eu:8083/Thumbnails/Stations/Db2.jpg",
+    "AdditionalImage2Url": "https://api.simrail.eu:8083/Thumbnails/Stations/Db3.jpg",
     "DispatchedBy": [],
-    "Id": "cf850a9b-dac1-49df-94cb-e884194296cb",
+    "Id": "6b1dc51487cb566d0bf748d7",
     "PointId": "770",
-    "SubStations": [],
-    "IgnoredStations": []
+    "SubStations": [
+      "Wisła",
+      "Wieprz"
+    ],
+    "IgnoredStations": [
+      "Dęblin PZS R271",
+      "Dęblin PZS R11"
+    ]
   },
   {
     "Name": "Wisła",
@@ -2563,6 +2572,7 @@
     "Longitude": 21.8395443,
     "DispatchedBy": [],
     "Id": "bcd2d168-1b02-46de-b1b7-27b4b981de7f",
+    "RemoteControlled": "Db",
     "PointId": "4955",
     "SubStations": [],
     "IgnoredStations": []
@@ -2575,9 +2585,12 @@
     "Longitude": 21.8438594,
     "DispatchedBy": [],
     "Id": "1d8bd12c-39bd-4620-b8a1-ddcba205a248",
+    "RemoteControlled": "Db",
     "PointId": "4911",
     "SubStations": [],
-    "IgnoredStations": []
+    "IgnoredStations": [
+      "Skoki-Borowa"
+    ]
   },
   {
     "Name": "Zarzeka",
@@ -2587,33 +2600,55 @@
     "Longitude": 21.854605,
     "DispatchedBy": [],
     "Id": "4bbe36bf-99ba-4a0e-a833-5a8aa4b7c2e6",
+    "RemoteControlled": "PA",
     "PointId": "5247",
     "SubStations": [],
-    "IgnoredStations": []
+    "IgnoredStations": [
+      "Skoki-Borowa",
+      "Gołąb"
+    ]
   },
   {
     "Name": "Puławy Azoty",
-    "Prefix": "3452_PA",
+    "Prefix": "PA",
     "DifficultyLevel": -1,
-    "Latitude": 51.4799898,
-    "Longitude": 21.9441158,
+    "Latitude": 51.479976271080616,
+    "Longitude": 21.944124046492213,
+    "MainImageUrl": "https://api.simrail.eu:8083/Thumbnails/Stations/PuA1m.jpg",
+    "AdditionalImage1Url": "https://api.simrail.eu:8083/Thumbnails/Stations/PuA2.jpg",
+    "AdditionalImage2Url": "https://api.simrail.eu:8083/Thumbnails/Stations/PuA3.jpg",
     "DispatchedBy": [],
-    "Id": "e3678bca-d955-4770-84d1-560cbd1ea90b",
+    "Id": "6b006cf42b272395f1c54c2b",
     "PointId": "3452",
-    "SubStations": [],
-    "IgnoredStations": []
+    "SubStations": [
+      "Zarzeka"
+    ],
+    "IgnoredStations": [
+      "Gołąb",
+      "Puławy Chemia",
+      "Puławy Miasto"
+    ]
   },
   {
     "Name": "Puławy",
-    "Prefix": "3451_Pu",
+    "Prefix": "Pu",
     "DifficultyLevel": -1,
-    "Latitude": 51.4151131,
-    "Longitude": 22.0033625,
+    "Latitude": 51.41519678987881,
+    "Longitude": 22.003240917774065,
+    "MainImageUrl": "https://api.simrail.eu:8083/Thumbnails/Stations/Pu1m.jpg",
+    "AdditionalImage1Url": "https://api.simrail.eu:8083/Thumbnails/Stations/Pu2.jpg",
+    "AdditionalImage2Url": "https://api.simrail.eu:8083/Thumbnails/Stations/Pu3.jpg",
     "DispatchedBy": [],
-    "Id": "1f9337c8-ec72-47ae-9294-f589443b7bbb",
+    "Id": "6b06c4eff0404cf2b3c3b06a",
     "PointId": "3451",
-    "SubStations": [],
-    "IgnoredStations": []
+    "SubStations": [
+      "Klementowice"
+    ],
+    "IgnoredStations": [
+      "Puławy Chemia",
+      "Puławy Miasto",
+      "Końskowola"
+    ]
   },
   {
     "Name": "Klementowice",
@@ -2623,21 +2658,33 @@
     "Longitude": 22.1043857,
     "DispatchedBy": [],
     "Id": "bba3d4f6-e2f4-4139-9fa3-ace6ab9a6f99",
+    "RemoteControlled": "Pu",
     "PointId": "1734",
     "SubStations": [],
-    "IgnoredStations": []
+    "IgnoredStations": [
+      "Końskowola",
+      "Łopatki"
+    ]
   },
   {
     "Name": "Nałęczów",
-    "Prefix": "2791_Na",
+    "Prefix": "Na",
     "DifficultyLevel": -1,
-    "Latitude": 51.3188935,
-    "Longitude": 22.204373,
+    "Latitude": 51.318903112216034,
+    "Longitude": 22.204389558179567,
+    "MainImageUrl": "https://api.simrail.eu:8083/Thumbnails/Stations/Na1m.jpg",
+    "AdditionalImage1Url": "https://api.simrail.eu:8083/Thumbnails/Stations/Na2.jpg",
+    "AdditionalImage2Url": "https://api.simrail.eu:8083/Thumbnails/Stations/Na3.jpg",
     "DispatchedBy": [],
-    "Id": "88ae0ddd-fe69-4486-b13e-26625d9eed61",
+    "Id": "6b14043449df305594a2265a",
     "PointId": "2791",
-    "SubStations": [],
-    "IgnoredStations": []
+    "SubStations": [
+      "Sadurki"
+    ],
+    "IgnoredStations": [
+      "Łopatki",
+      "Czesławice"
+    ]
   },
   {
     "Name": "Sadurki",
@@ -2647,21 +2694,34 @@
     "Longitude": 22.290708,
     "DispatchedBy": [],
     "Id": "5112cea3-774e-42bc-ba8f-50e06ddb7344",
+    "RemoteControlled": "Na",
     "PointId": "3770",
     "SubStations": [],
-    "IgnoredStations": []
+    "IgnoredStations": [
+      "Czesławice",
+      "Miłocin Lubelski",
+      "Motycz Leśny"
+    ]
   },
   {
     "Name": "Motycz",
-    "Prefix": "2732_Mo",
+    "Prefix": "Mo",
     "DifficultyLevel": -1,
-    "Latitude": 51.2226229,
-    "Longitude": 22.4189371,
+    "Latitude": 51.222632912556676,
+    "Longitude": 22.418934288157942,
+    "MainImageUrl": "https://api.simrail.eu:8083/Thumbnails/Stations/Mo1m.jpg",
+    "AdditionalImage1Url": "https://api.simrail.eu:8083/Thumbnails/Stations/Mo2.jpg",
+    "AdditionalImage2Url": "https://api.simrail.eu:8083/Thumbnails/Stations/Mo3.jpg",
     "DispatchedBy": [],
-    "Id": "95b32a9b-347f-4b03-ac4b-80c2c53e9c19",
+    "Id": "6b06d870f0404cf2b3c3b06c",
     "PointId": "2732",
     "SubStations": [],
-    "IgnoredStations": []
+    "IgnoredStations": [
+      "Miłocin Lubelski",
+      "Motycz Leśny",
+      "Stasin Polny",
+      "Lublin Zachodni"
+    ]
   },
   {
     "Name": "Lublin Rury",
@@ -2671,21 +2731,34 @@
     "Longitude": 22.5314834,
     "DispatchedBy": [],
     "Id": "55f68e87-adbf-4fbb-b8c9-75697b314185",
-    "PointId": "2310",
+    "RemoteControlled": "Lb",
+    "PointId": "2320",
     "SubStations": [],
-    "IgnoredStations": []
+    "IgnoredStations": [
+      "Stasin Polny",
+      "Lublin Zachodni",
+      "Lublin Rury PZS R12"
+    ]
   },
   {
     "Name": "Lublin Główny",
-    "Prefix": "2310_Lb",
+    "Prefix": "Lb",
     "DifficultyLevel": -1,
-    "Latitude": 51.2324241,
-    "Longitude": 22.5721859,
+    "Latitude": 51.23248,
+    "Longitude": 22.57228,
+    "MainImageUrl": "https://api.simrail.eu:8083/Thumbnails/Stations/Lbl1m.jpg",
+    "AdditionalImage1Url": "https://api.simrail.eu:8083/Thumbnails/Stations/Lbl2.jpg",
+    "AdditionalImage2Url": "https://api.simrail.eu:8083/Thumbnails/Stations/Lbl3.jpg",
     "DispatchedBy": [],
-    "Id": "7b51d0a8-03f2-4c6b-ab80-13549bdc1f38",
+    "Id": "6b20063aca3627c480918024",
     "PointId": "2310",
-    "SubStations": [],
-    "IgnoredStations": []
+    "SubStations": [
+      "Lublin Rury"
+    ],
+    "IgnoredStations": [
+      "Lublin Rury PZS R12",
+      "Lublin Tatary LTA"
+    ]
   },
   {
     "Name": "Lublin Północny",
@@ -2695,7 +2768,8 @@
     "Longitude": 22.6042648,
     "DispatchedBy": [],
     "Id": "2bb403ec-069d-4535-9da5-e3068168b154",
-    "PointId": "2317",
+    "RemoteControlled": "Al",
+    "PointId": "5532",
     "SubStations": [],
     "IgnoredStations": []
   },
@@ -2713,63 +2787,99 @@
   },
   {
     "Name": "Adampol",
-    "Prefix": "7_Al",
+    "Prefix": "Al",
     "DifficultyLevel": -1,
-    "Latitude": 51.2417238,
-    "Longitude": 22.651161,
+    "Latitude": 51.241743580359774,
+    "Longitude": 22.651170915843725,
+    "MainImageUrl": "https://api.simrail.eu:8083/Thumbnails/Stations/Al1m.jpg",
+    "AdditionalImage1Url": "https://api.simrail.eu:8083/Thumbnails/Stations/Al2.jpg",
+    "AdditionalImage2Url": "https://api.simrail.eu:8083/Thumbnails/Stations/Al3.jpg",
     "DispatchedBy": [],
-    "Id": "dc5eefeb-d8c0-4e23-8a2b-11dc01cdabf8",
+    "Id": "6b06fc97f0404cf2b3c3b06e",
     "PointId": "7",
-    "SubStations": [],
-    "IgnoredStations": []
+    "SubStations": [
+      "Lublin Północny"
+    ],
+    "IgnoredStations": [
+      "Lublin Tatary LTB",
+      "Świdnik Miasto",
+      "Świdnik Wschód"
+    ]
   },
   {
     "Name": "Świdnik",
-    "Prefix": "4400_Sn",
+    "Prefix": "Sn",
     "DifficultyLevel": -1,
-    "Latitude": 51.2245039,
-    "Longitude": 22.6895831,
+    "Latitude": 51.22452354527897,
+    "Longitude": 22.68961366389634,
+    "MainImageUrl": "https://api.simrail.eu:8083/Thumbnails/Stations/Sn1m.jpg",
+    "AdditionalImage1Url": "https://api.simrail.eu:8083/Thumbnails/Stations/Sn2.jpg",
+    "AdditionalImage2Url": "https://api.simrail.eu:8083/Thumbnails/Stations/Sn3.jpg",
     "DispatchedBy": [],
-    "Id": "227c6eea-6534-4ebc-a852-f2b34cf396c4",
+    "Id": "6b0d6ec4ebcbf6f052ef7b50",
     "PointId": "4400",
     "SubStations": [],
-    "IgnoredStations": []
+    "IgnoredStations": [
+      "Świdnik Miasto",
+      "Świdnik Wschód"
+    ]
   },
   {
     "Name": "Minkowice",
-    "Prefix": "2660_Mn",
+    "Prefix": "Mn",
     "DifficultyLevel": -1,
-    "Latitude": 51.21525,
-    "Longitude": 22.7708873,
+    "Latitude": 51.2152643007849,
+    "Longitude": 22.770888277785854,
+    "MainImageUrl": "https://api.simrail.eu:8083/Thumbnails/Stations/Mn1m.jpg",
+    "AdditionalImage1Url": "https://api.simrail.eu:8083/Thumbnails/Stations/Mn2.jpg",
+    "AdditionalImage2Url": "https://api.simrail.eu:8083/Thumbnails/Stations/Mn3.jpg",
     "DispatchedBy": [],
-    "Id": "83780a39-98e6-4315-a753-b43a2170abb6",
+    "Id": "6b1056c126565a97ca0af0f8",
     "PointId": "2660",
     "SubStations": [],
-    "IgnoredStations": []
+    "IgnoredStations": [
+      "Świdnik Miasto",
+      "Świdnik Wschód",
+      "Podzamcze",
+      "Dominów"
+    ]
   },
   {
     "Name": "Jaszczów",
-    "Prefix": "1459_Jw",
+    "Prefix": "Jw",
     "DifficultyLevel": -1,
-    "Latitude": 51.1995589,
-    "Longitude": 22.9154908,
+    "Latitude": 51.199534455868225,
+    "Longitude": 22.915516180806605,
+    "MainImageUrl": "https://api.simrail.eu:8083/Thumbnails/Stations/Jw1m.jpg",
+    "AdditionalImage1Url": "https://api.simrail.eu:8083/Thumbnails/Stations/Jw2.jpg",
+    "AdditionalImage2Url": "https://api.simrail.eu:8083/Thumbnails/Stations/Jw3.jpg",
     "DispatchedBy": [],
-    "Id": "d0c91ab2-1330-468e-98b3-8d12555574d4",
+    "Id": "6b14045849df305594a2265c",
     "PointId": "1459",
     "SubStations": [],
-    "IgnoredStations": []
+    "IgnoredStations": [
+      "Podzamcze",
+      "Dominów",
+      "Biskupice"
+    ]
   },
   {
     "Name": "Trawniki",
-    "Prefix": "4551_T",
+    "Prefix": "T",
     "DifficultyLevel": -1,
-    "Latitude": 51.1363715,
-    "Longitude": 22.9925855,
+    "Latitude": 51.13405429098754,
+    "Longitude": 22.99731068684398,
+    "MainImageUrl": "https://api.simrail.eu:8083/Thumbnails/Stations/T1m.jpg",
+    "AdditionalImage1Url": "https://api.simrail.eu:8083/Thumbnails/Stations/T2.jpg",
+    "AdditionalImage2Url": "https://api.simrail.eu:8083/Thumbnails/Stations/T3.jpg",
     "DispatchedBy": [],
-    "Id": "aa8ad061-7af4-480d-aad3-37d74bafaca1",
+    "Id": "6b0d8de9ebcbf6f052ef7b52",
     "PointId": "4551",
     "SubStations": [],
-    "IgnoredStations": []
+    "IgnoredStations": [
+      "Biskupice",
+      "Wólka Kańska"
+    ]
   },
   {
     "Name": "Kanie",
@@ -2779,9 +2889,13 @@
     "Longitude": 23.1086943,
     "DispatchedBy": [],
     "Id": "f30f5b68-7039-4f49-9a39-c9d9f86f6155",
+    "RemoteControlled": "Rw",
     "PointId": "5534",
     "SubStations": [],
-    "IgnoredStations": []
+    "IgnoredStations": [
+      "Wólka Kańska",
+      "Zalesie Krasieńskie"
+    ]
   },
   {
     "Name": "Rejowiec Zachodni",
@@ -2791,9 +2905,12 @@
     "Longitude": 23.2019759,
     "DispatchedBy": [],
     "Id": "d93a0e59-173e-450d-ba28-a32d095d219b",
+    "RemoteControlled": "Rw",
     "PointId": "3573",
     "SubStations": [],
-    "IgnoredStations": []
+    "IgnoredStations": [
+      "Zalesie Krasieńskie"
+    ]
   },
   {
     "Name": "Rejowiec Południowy",
@@ -2803,33 +2920,46 @@
     "Longitude": 23.2167717,
     "DispatchedBy": [],
     "Id": "5e52ada5-9fd2-4908-8374-6ddeb6434680",
-    "PointId": "3573",
+    "RemoteControlled": "Rw",
+    "PointId": "3569",
     "SubStations": [],
     "IgnoredStations": []
   },
   {
     "Name": "Rejowiec",
-    "Prefix": "3568_Rw",
+    "Prefix": "Rw",
     "DifficultyLevel": -1,
-    "Latitude": 51.1188297,
-    "Longitude": 23.2286576,
+    "Latitude": 51.11880395646159,
+    "Longitude": 23.228728942507544,
+    "MainImageUrl": "https://api.simrail.eu:8083/Thumbnails/Stations/Rw1m.jpg",
+    "AdditionalImage1Url": "https://api.simrail.eu:8083/Thumbnails/Stations/Rw2.jpg",
+    "AdditionalImage2Url": "https://api.simrail.eu:8083/Thumbnails/Stations/Rw3.jpg",
     "DispatchedBy": [],
-    "Id": "7e3328c0-7956-4b1b-a79a-9f3e93a0d849",
+    "Id": "6b1d9d8187cb566d0bf748d5",
     "PointId": "3568",
-    "SubStations": [],
+    "SubStations": [
+      "Rejowiec Zachodni",
+      "Rejowiec Południowy",
+      "Kanie"
+    ],
     "IgnoredStations": []
   },
   {
     "Name": "Zawadówka",
-    "Prefix": "5256_Z",
+    "Prefix": "Z",
     "DifficultyLevel": -1,
-    "Latitude": 51.1257124,
-    "Longitude": 23.3461923,
+    "Latitude": 51.12569986506217,
+    "Longitude": 23.346244143836564,
+    "MainImageUrl": "https://api.simrail.eu:8083/Thumbnails/Stations/Z1m.jpg",
+    "AdditionalImage1Url": "https://api.simrail.eu:8083/Thumbnails/Stations/Z2.jpg",
+    "AdditionalImage2Url": "https://api.simrail.eu:8083/Thumbnails/Stations/Z3.jpg",
     "DispatchedBy": [],
-    "Id": "5b0b068a-0f98-417b-ad99-507649481c88",
+    "Id": "6b1170ef423d27254298bc14",
     "PointId": "5256",
     "SubStations": [],
-    "IgnoredStations": []
+    "IgnoredStations": [
+      "Chełm Miasto"
+    ]
   },
   {
     "Name": "Uherka",
@@ -2839,20 +2969,30 @@
     "Longitude": 23.4600512,
     "DispatchedBy": [],
     "Id": "b64f6de5-8d43-477a-82a7-0887a52c0189",
-    "PointId": "3923",
+    "RemoteControlled": "Cm",
+    "PointId": "4635",
     "SubStations": [],
-    "IgnoredStations": []
+    "IgnoredStations": [
+      "Chełm Miasto"
+    ]
   },
   {
     "Name": "Chełm",
-    "Prefix": "754_Cm",
+    "Prefix": "Cm",
     "DifficultyLevel": -1,
-    "Latitude": 51.1418899,
-    "Longitude": 23.5035136,
+    "Latitude": 51.14186137664857,
+    "Longitude": 23.503429457138978,
+    "MainImageUrl": "https://api.simrail.eu:8083/Thumbnails/Stations/Cm1m.jpg",
+    "AdditionalImage1Url": "https://api.simrail.eu:8083/Thumbnails/Stations/Cm2.jpg",
+    "AdditionalImage2Url": "https://api.simrail.eu:8083/Thumbnails/Stations/Cm3.jpg",
     "DispatchedBy": [],
-    "Id": "7ea588c0-4469-43ee-938b-20aaa2e98762",
-    "PointId": "754",
-    "SubStations": [],
-    "IgnoredStations": []
+    "Id": "6b12d19cf16f5826f6116fd6",
+    "PointId": "452",
+    "SubStations": [
+      "Uherka"
+    ],
+    "IgnoredStations": [
+      "Chełm Miasto"
+    ]
   }
 ]

@@ -20,6 +20,15 @@
     }
   },
   {
+    "id": 1695471766,
+    "lat": 51.424791,
+    "lon": 21.278821,
+    "tags": {
+      "name": "Antoniówka",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
     "id": 1836363894,
     "lat": 50.179049,
     "lon": 19.383406,
@@ -38,11 +47,31 @@
     }
   },
   {
+    "id": 1822321026,
+    "lat": 51.517825,
+    "lon": 21.725498,
+    "tags": {
+      "name": "Bąkowiec",
+      "name:ru": "Бонковец",
+      "name:uk": "Бонковец",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
     "id": 1651732417,
     "lat": 51.731996,
     "lon": 19.642349,
     "tags": {
       "name": "Bedoń",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 417908789,
+    "lat": 51.023405,
+    "lon": 20.83576,
+    "tags": {
+      "name": "Berezów",
       "operator": "PKP Polskie Linie Kolejowe"
     }
   },
@@ -93,7 +122,7 @@
     "tags": {
       "name": "Białystok",
       "name:ru": "Белосток",
-      "name:uk": "Бiлосток",
+      "name:uk": "Білосток",
       "operator": "PKP Polskie Linie Kolejowe"
     }
   },
@@ -131,6 +160,15 @@
     }
   },
   {
+    "id": 945158668,
+    "lat": 51.160561,
+    "lon": 22.947475,
+    "tags": {
+      "name": "Biskupice",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
     "id": 2183653692,
     "lat": 51.673683,
     "lon": 18.471086,
@@ -154,6 +192,15 @@
     }
   },
   {
+    "id": 9597716672,
+    "lat": 52.188977,
+    "lon": 20.640072,
+    "tags": {
+      "name": "Błonie Rokitno",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
     "id": 2181005144,
     "lat": 52.05858,
     "lon": 20.01041,
@@ -173,8 +220,8 @@
   },
   {
     "id": 48267476,
-    "lat": 49.977339,
-    "lon": 20.430973,
+    "lat": 49.977338,
+    "lon": 20.430951,
     "tags": {
       "name": "Bochnia",
       "name:de": "Salzberg",
@@ -193,6 +240,24 @@
       "name:pl": "Bogumin",
       "name:ru": "Богумин",
       "operator": "Správa železnic"
+    }
+  },
+  {
+    "id": 1643044602,
+    "lat": 50.950234,
+    "lon": 21.322066,
+    "tags": {
+      "name": "Boksycka",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 1873556893,
+    "lat": 51.825017,
+    "lon": 22.270261,
+    "tags": {
+      "name": "Borowina",
+      "operator": "PKP Polskie Linie Kolejowe"
     }
   },
   {
@@ -224,6 +289,14 @@
       "name:ru": "Бржецлав",
       "name:uk": "Бржецлав",
       "operator": "Správa železnic"
+    }
+  },
+  {
+    "id": 1602690591,
+    "lat": 51.021514,
+    "lon": 21.200299,
+    "tags": {
+      "name": "Brody Iłżeckie"
     }
   },
   {
@@ -321,10 +394,11 @@
   },
   {
     "id": 11442956158,
-    "lat": 49.589956,
-    "lon": 19.920445,
+    "lat": 49.589754,
+    "lon": 19.920337,
     "tags": {
-      "name": "Chabówka Stadion"
+      "name": "Chabówka Stadion",
+      "operator": "PKP Polskie Linie Kolejowe"
     }
   },
   {
@@ -345,6 +419,21 @@
     "lon": 19.286515,
     "tags": {
       "name": "Chechło",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 3457465320,
+    "lat": 51.138055,
+    "lon": 23.458321,
+    "tags": {
+      "name": "Chełm Miasto",
+      "name:en": "Chełm City",
+      "name:de": "Chełm Stadt",
+      "name:hu": "Chełm Város",
+      "name:ru": "Хелм Город",
+      "name:tr": "Chełm Şehir",
+      "name:uk": "Хoлм Mісто",
       "operator": "PKP Polskie Linie Kolejowe"
     }
   },
@@ -458,6 +547,15 @@
       "name": "Czekanów",
       "name:ru": "Чеканув",
       "name:uk": "Чеканув",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 2048507518,
+    "lat": 51.307644,
+    "lon": 22.263005,
+    "tags": {
+      "name": "Czesławice",
       "operator": "PKP Polskie Linie Kolejowe"
     }
   },
@@ -608,6 +706,15 @@
     }
   },
   {
+    "id": 1802786611,
+    "lat": 51.21232,
+    "lon": 22.843588,
+    "tags": {
+      "name": "Dominów",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
     "id": 2030626324,
     "lat": 51.436986,
     "lon": 20.4657,
@@ -669,6 +776,17 @@
       "name": "Frankfurt (Oder)",
       "name:pl": "Frankfurt nad Odrą",
       "operator": "DB InfraGO AG"
+    }
+  },
+  {
+    "id": 3444577777,
+    "lat": 51.494804,
+    "lon": 21.63006,
+    "tags": {
+      "name": "Garbatka-Letnisko",
+      "name:ru": "Гарбатка-Летниско",
+      "name:uk": "Гарбатка-Летнісько",
+      "operator": "PKP Polskie Linie Kolejowe"
     }
   },
   {
@@ -776,6 +894,27 @@
     }
   },
   {
+    "id": 6348562377,
+    "lat": 53.559462,
+    "lon": 14.839589,
+    "tags": {
+      "name": "Goleniów",
+      "name:de": "Gollnow",
+      "name:ru": "Голенюв",
+      "name:uk": "Голенюв",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 3457364088,
+    "lat": 51.505288,
+    "lon": 21.909948,
+    "tags": {
+      "name": "Gołąb",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
     "id": 2183742243,
     "lat": 51.19705,
     "lon": 19.544016,
@@ -790,6 +929,24 @@
     "lon": 20.061227,
     "tags": {
       "name": "Goszcza",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 3444471044,
+    "lat": 51.703825,
+    "lon": 22.096638,
+    "tags": {
+      "name": "Grabów Szlachecki",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 9994741613,
+    "lat": 51.42955,
+    "lon": 21.302039,
+    "tags": {
+      "name": "Groszowice Wrzosów",
       "operator": "PKP Polskie Linie Kolejowe"
     }
   },
@@ -817,6 +974,15 @@
     "tags": {
       "name": "Hodonín",
       "operator": "Správa železnic"
+    }
+  },
+  {
+    "id": 2667141399,
+    "lat": 51.754638,
+    "lon": 22.160937,
+    "tags": {
+      "name": "Hordzieżka",
+      "operator": "PKP Polskie Linie Kolejowe"
     }
   },
   {
@@ -891,8 +1057,8 @@
   },
   {
     "id": 599222835,
-    "lat": 50.21298,
-    "lon": 19.337076,
+    "lat": 50.212965,
+    "lon": 19.33709,
     "tags": {
       "name": "Jaworzno Ciężkowice",
       "name:ru": "Явожно-Ценжковице",
@@ -916,6 +1082,26 @@
     "lon": 19.320737,
     "tags": {
       "name": "Jedlicze koło Zgierza",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 3444677662,
+    "lat": 51.455123,
+    "lon": 21.40778,
+    "tags": {
+      "name": "Jedlnia Kościelna",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 1805179043,
+    "lat": 51.429662,
+    "lon": 21.327643,
+    "tags": {
+      "name": "Jedlnia-Letnisko",
+      "name:ru": "Едльня-Летниско",
+      "name:uk": "Єдльня-Летниско",
       "operator": "PKP Polskie Linie Kolejowe"
     }
   },
@@ -1000,8 +1186,8 @@
   },
   {
     "id": 551582982,
-    "lat": 49.871179,
-    "lon": 19.688619,
+    "lat": 49.871268,
+    "lon": 19.688534,
     "tags": {
       "name": "Kalwaria Zebrzydowska Lanckorona",
       "name:ru": "Кальвария Зебжидовская Ланцкорона",
@@ -1116,6 +1302,15 @@
     }
   },
   {
+    "id": 2462354653,
+    "lat": 50.889789,
+    "lon": 20.625327,
+    "tags": {
+      "name": "Kielce Piaski",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
     "id": 8261972249,
     "lat": 50.833507,
     "lon": 20.538675,
@@ -1178,11 +1373,31 @@
     }
   },
   {
+    "id": 1170899052,
+    "lat": 51.398466,
+    "lon": 22.048308,
+    "tags": {
+      "name": "Końskowola",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
     "id": 3455675995,
     "lat": 50.73828,
     "lon": 19.176676,
     "tags": {
       "name": "Korwinów",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 2210334301,
+    "lat": 50.921742,
+    "lon": 20.615332,
+    "tags": {
+      "name": "Kostomłoty",
+      "name:ru": "Костомлоты",
+      "name:uk": "Костомлоти",
       "operator": "PKP Polskie Linie Kolejowe"
     }
   },
@@ -1220,8 +1435,8 @@
   },
   {
     "id": 6519017988,
-    "lat": 50.082988,
-    "lon": 19.892615,
+    "lat": 50.082814,
+    "lon": 19.892319,
     "tags": {
       "name": "Kraków Bronowice",
       "operator": "PKP Polskie Linie Kolejowe"
@@ -1306,6 +1521,14 @@
     }
   },
   {
+    "id": 2102855315,
+    "lat": 51.795273,
+    "lon": 22.205644,
+    "tags": {
+      "name": "Krzywda"
+    }
+  },
+  {
     "id": 727366743,
     "lat": 52.877643,
     "lon": 16.019422,
@@ -1314,6 +1537,17 @@
       "name:de": "Kreuz",
       "name:ru": "Кжиж",
       "name:uk": "Кжиж",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 2211653020,
+    "lat": 50.967863,
+    "lon": 21.295348,
+    "tags": {
+      "name": "Kunów",
+      "name:ru": "Кунув",
+      "name:uk": "Кунув",
       "operator": "PKP Polskie Linie Kolejowe"
     }
   },
@@ -1334,6 +1568,15 @@
       "name": "Laskowice Pomorskie",
       "name:ru": "Ласковице Поморское",
       "name:uk": "Ласковіце Поморське",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 3444473275,
+    "lat": 51.668248,
+    "lon": 22.012568,
+    "tags": {
+      "name": "Leopoldów",
       "operator": "PKP Polskie Linie Kolejowe"
     }
   },
@@ -1373,17 +1616,6 @@
     "lon": 22.568964,
     "tags": {
       "name": "Lublin",
-      "name:ru": "Люблин Глувны",
-      "name:uk": "Люблін Головний",
-      "operator": "PKP Polskie Linie Kolejowe"
-    }
-  },
-  {
-    "id": 3457415162,
-    "lat": 51.231292,
-    "lon": 22.568964,
-    "tags": {
-      "name": "Lublin Główny",
       "name:ru": "Люблин Глувны",
       "name:uk": "Люблін Головний",
       "operator": "PKP Polskie Linie Kolejowe"
@@ -1431,6 +1663,17 @@
     }
   },
   {
+    "id": 2945844144,
+    "lat": 50.991662,
+    "lon": 20.798442,
+    "tags": {
+      "name": "Łączna",
+      "name:ru": "Лончна",
+      "name:uk": "Лончна",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
     "id": 1596777158,
     "lat": 52.533967,
     "lon": 21.687522,
@@ -1438,6 +1681,15 @@
       "name": "Łochów",
       "name:ru": "Лохув",
       "name:uk": "Лохув",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 481953104,
+    "lat": 51.329711,
+    "lon": 22.151529,
+    "tags": {
+      "name": "Łopatki",
       "operator": "PKP Polskie Linie Kolejowe"
     }
   },
@@ -1470,8 +1722,8 @@
   },
   {
     "id": 4154073847,
-    "lat": 51.766815,
-    "lon": 19.507437,
+    "lat": 51.766816,
+    "lon": 19.507436,
     "tags": {
       "name": "Łódź Niciarniana",
       "operator": "PKP Polskie Linie Kolejowe"
@@ -1567,6 +1819,28 @@
     }
   },
   {
+    "id": 3446483073,
+    "lat": 51.940482,
+    "lon": 22.392859,
+    "tags": {
+      "name": "Łuków",
+      "name:ru": "Лукув",
+      "name:uk": "Лукув",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 2210289640,
+    "lat": 51.924509,
+    "lon": 22.359806,
+    "tags": {
+      "name": "Łuków Łapiguz",
+      "name:ru": "Лукув Лапигуз",
+      "name:uk": "Лукув Лапігуз",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
     "id": 3232162495,
     "lat": 51.942242,
     "lon": 20.045634,
@@ -1582,7 +1856,20 @@
     "tags": {
       "name": "Maków Podhalański",
       "name:ru": "Макув Подхалянский",
-      "name:uk": "Маків Подгалянський"
+      "name:uk": "Маків Подгалянський",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 34071047,
+    "lat": 53.214561,
+    "lon": 18.029459,
+    "tags": {
+      "name": "Maksymilianowo",
+      "name:de": "Maxtal",
+      "name:ru": "Максимилианово",
+      "name:uk": "Максиміляново",
+      "operator": "PKP Polskie Linie Kolejowe"
     }
   },
   {
@@ -1609,6 +1896,15 @@
     }
   },
   {
+    "id": 3440916710,
+    "lat": 51.093334,
+    "lon": 20.979984,
+    "tags": {
+      "name": "Marcinków",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
     "id": 3455681328,
     "lat": 50.651115,
     "lon": 19.253194,
@@ -1618,7 +1914,7 @@
     }
   },
   {
-    "id": -163,
+    "id": -193,
     "lat": 50.1612,
     "lon": 18.9716,
     "tags": {
@@ -1665,11 +1961,29 @@
     }
   },
   {
+    "id": 1316021439,
+    "lat": 53.924126,
+    "lon": 14.454579,
+    "tags": {
+      "name": "Międzyzdroje",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
     "id": 2420827497,
     "lat": 52.125148,
     "lon": 20.668176,
     "tags": {
       "name": "Milanówek",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 2246269892,
+    "lat": 51.268926,
+    "lon": 22.312265,
+    "tags": {
+      "name": "Miłocin Lubelski",
       "operator": "PKP Polskie Linie Kolejowe"
     }
   },
@@ -1714,6 +2028,15 @@
     }
   },
   {
+    "id": 1867132475,
+    "lat": 51.237794,
+    "lon": 22.372163,
+    "tags": {
+      "name": "Motycz Leśny",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
     "id": 3455702508,
     "lat": 50.543475,
     "lon": 19.377314,
@@ -1737,17 +2060,6 @@
     "lon": 19.359726,
     "tags": {
       "name": "Myszków Światowit",
-      "operator": "PKP Polskie Linie Kolejowe"
-    }
-  },
-  {
-    "id": 2210300770,
-    "lat": 51.318044,
-    "lon": 22.213181,
-    "tags": {
-      "name": "Nałęczów",
-      "name:ru": "Наленчув",
-      "name:uk": "Наленчув",
       "operator": "PKP Polskie Linie Kolejowe"
     }
   },
@@ -1802,6 +2114,17 @@
       "name:de": "Neumarkt",
       "name:ru": "Новы-Тарг",
       "name:uk": "Новий Тарг"
+    }
+  },
+  {
+    "id": 1873556884,
+    "lat": 51.731623,
+    "lon": 22.135915,
+    "tags": {
+      "name": "Okrzeja",
+      "name:ru": "Окжея",
+      "name:uk": "Окшея",
+      "operator": "PKP Polskie Linie Kolejowe"
     }
   },
   {
@@ -1880,6 +2203,17 @@
     }
   },
   {
+    "id": 3441021752,
+    "lat": 50.932987,
+    "lon": 21.379657,
+    "tags": {
+      "name": "Ostrowiec Świętokrzyski",
+      "name:ru": "Островец Шветокжиски",
+      "name:uk": "Островець Св'єнтокшискі",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
     "id": 528526130,
     "lat": 51.649229,
     "lon": 17.805236,
@@ -1898,6 +2232,17 @@
     "tags": {
       "name": "Otrokovice",
       "operator": "cz:SŽDC"
+    }
+  },
+  {
+    "id": 2498471446,
+    "lat": 52.109558,
+    "lon": 21.263095,
+    "tags": {
+      "name": "Otwock",
+      "name:ru": "Отвоцк",
+      "name:uk": "Отвоцк",
+      "operator": "PKP Polskie Linie Kolejowe"
     }
   },
   {
@@ -1957,6 +2302,28 @@
     }
   },
   {
+    "id": 359821935,
+    "lat": 51.954851,
+    "lon": 21.534023,
+    "tags": {
+      "name": "Pilawa",
+      "name:ru": "Пилава",
+      "name:uk": "Пілава",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 3444648714,
+    "lat": 51.479776,
+    "lon": 21.462028,
+    "tags": {
+      "name": "Pionki",
+      "name:ru": "Пёнки",
+      "name:uk": "Пйонкі",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
     "id": 3444670301,
     "lat": 51.471933,
     "lon": 21.441257,
@@ -1970,7 +2337,8 @@
     "lat": 50.128526,
     "lon": 19.683184,
     "tags": {
-      "name": "Pisary"
+      "name": "Pisary",
+      "operator": "PKP Polskie Linie Kolejowe"
     }
   },
   {
@@ -1982,6 +2350,15 @@
       "name:de": "Pleschen",
       "name:ru": "Плешев",
       "name:uk": "Плешев",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 393652852,
+    "lat": 52.200057,
+    "lon": 20.701992,
+    "tags": {
+      "name": "Płochocin",
       "operator": "PKP Polskie Linie Kolejowe"
     }
   },
@@ -2012,6 +2389,15 @@
     "lon": 20.320871,
     "tags": {
       "name": "Podchojny",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 1802786616,
+    "lat": 51.209681,
+    "lon": 22.787416,
+    "tags": {
+      "name": "Podzamcze",
       "operator": "PKP Polskie Linie Kolejowe"
     }
   },
@@ -2177,13 +2563,11 @@
     }
   },
   {
-    "id": 2210299228,
-    "lat": 51.410457,
-    "lon": 22.011422,
+    "id": 3405890977,
+    "lat": 51.446509,
+    "lon": 21.968265,
     "tags": {
-      "name": "Puławy",
-      "name:ru": "Пулавы",
-      "name:uk": "Пулави",
+      "name": "Puławy Chemia",
       "operator": "PKP Polskie Linie Kolejowe"
     }
   },
@@ -2234,6 +2618,24 @@
       "name": "Radom Główny",
       "name:ru": "Радом Главный",
       "name:uk": "Радом Головний",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 12469843187,
+    "lat": 51.399075,
+    "lon": 21.173716,
+    "tags": {
+      "name": "Radom Wschodni",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 2127533073,
+    "lat": 51.415066,
+    "lon": 21.253402,
+    "tags": {
+      "name": "Rajec Poduchowny",
       "operator": "PKP Polskie Linie Kolejowe"
     }
   },
@@ -2300,6 +2702,15 @@
     }
   },
   {
+    "id": 4225456048,
+    "lat": 51.606347,
+    "lon": 21.922552,
+    "tags": {
+      "name": "Ryki",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
     "id": 3258261975,
     "lat": 52.349917,
     "lon": 14.815287,
@@ -2322,12 +2733,21 @@
   },
   {
     "id": 3438299348,
-    "lat": 50.042991,
-    "lon": 22.006086,
+    "lat": 50.042992,
+    "lon": 22.006059,
     "tags": {
       "name": "Rzeszów Główny",
       "name:ru": "Жешув Главный",
       "name:uk": "Жешув Глувни",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 3444446237,
+    "lat": 51.842843,
+    "lon": 22.295867,
+    "tags": {
+      "name": "Sarnów",
       "operator": "PKP Polskie Linie Kolejowe"
     }
   },
@@ -2388,6 +2808,25 @@
     }
   },
   {
+    "id": 2326502204,
+    "lat": 51.122153,
+    "lon": 20.917659,
+    "tags": {
+      "name": "Skarżysko Kościelne",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 3416514246,
+    "lat": 51.100436,
+    "lon": 20.859571,
+    "tags": {
+      "name": "Skarżysko Zachodnie",
+      "name:ru": "Скаржиско Западное",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
     "id": 3457876492,
     "lat": 51.116195,
     "lon": 20.882006,
@@ -2413,6 +2852,15 @@
     "lon": 19.405438,
     "tags": {
       "name": "Sklęczki",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 2446447295,
+    "lat": 51.540137,
+    "lon": 21.848415,
+    "tags": {
+      "name": "Skoki-Borowa",
       "operator": "PKP Polskie Linie Kolejowe"
     }
   },
@@ -2514,6 +2962,17 @@
     }
   },
   {
+    "id": 2210276355,
+    "lat": 51.741662,
+    "lon": 21.67249,
+    "tags": {
+      "name": "Sobolew",
+      "name:ru": "Соболев",
+      "name:uk": "Соболев",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
     "id": 1437647361,
     "lat": 52.215047,
     "lon": 20.238664,
@@ -2565,6 +3024,34 @@
     }
   },
   {
+    "id": 2174827375,
+    "lat": 51.051529,
+    "lon": 21.058051,
+    "tags": {
+      "name": "Starachowice",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 2326502205,
+    "lat": 51.015013,
+    "lon": 21.108455,
+    "tags": {
+      "name": "Starachowice Michałów"
+    }
+  },
+  {
+    "id": 2174827413,
+    "lat": 51.041909,
+    "lon": 21.078791,
+    "tags": {
+      "name": "Starachowice Wschodnie",
+      "name:ru": "Стараховице Восточные",
+      "name:uk": "Стараховиці Східні",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
     "id": 2517728018,
     "lat": 52.046683,
     "lon": 19.899975,
@@ -2591,6 +3078,32 @@
       "name:ru": "Старгард",
       "name:uk": "Старгард",
       "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 1864421396,
+    "lat": 51.213259,
+    "lon": 22.473699,
+    "tags": {
+      "name": "Stasin Polny",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 1602690582,
+    "lat": 51.00528,
+    "lon": 21.245658,
+    "tags": {
+      "name": "Staw Kunowski",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 2211654413,
+    "lat": 51.01086,
+    "lon": 21.151373,
+    "tags": {
+      "name": "Styków Iłżecki"
     }
   },
   {
@@ -2745,6 +3258,24 @@
     }
   },
   {
+    "id": 2172404564,
+    "lat": 51.2238,
+    "lon": 22.694919,
+    "tags": {
+      "name": "Świdnik Miasto",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 368773151,
+    "lat": 51.221044,
+    "lon": 22.714377,
+    "tags": {
+      "name": "Świdnik Wschód",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
     "id": 3254868376,
     "lat": 52.245251,
     "lon": 15.539962,
@@ -2761,6 +3292,18 @@
     "lon": 18.918389,
     "tags": {
       "name": "Świętochłowice",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 366700324,
+    "lat": 53.904445,
+    "lon": 14.266023,
+    "tags": {
+      "name": "Świnoujście",
+      "name:de": "Swinemünde",
+      "name:ru": "Свиноуйсьце",
+      "name:uk": "Свіноуйсьце",
       "operator": "PKP Polskie Linie Kolejowe"
     }
   },
@@ -2875,6 +3418,15 @@
     }
   },
   {
+    "id": 3416645555,
+    "lat": 50.967464,
+    "lon": 20.60216,
+    "tags": {
+      "name": "Tumlin",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
     "id": 3322950957,
     "lat": 51.360263,
     "lon": 17.467743,
@@ -2922,7 +3474,7 @@
     }
   },
   {
-    "id": -291,
+    "id": -348,
     "lat": 50.1117,
     "lon": 18.9914,
     "tags": {
@@ -3068,11 +3620,22 @@
     }
   },
   {
-    "id": -306,
+    "id": -363,
     "lat": 52.2207,
     "lon": 20.9651,
     "tags": {
       "name": "Warszawa Zachodnia peron 8"
+    }
+  },
+  {
+    "id": 3440927982,
+    "lat": 51.079707,
+    "lon": 21.01635,
+    "tags": {
+      "name": "Wąchock",
+      "name:ru": "Вонхоцк",
+      "name:uk": "Вонхоцк",
+      "operator": "PKP Polskie Linie Kolejowe"
     }
   },
   {
@@ -3089,7 +3652,7 @@
     "lat": 48.185994,
     "lon": 16.37512,
     "tags": {
-      "name": "Wien Hauptbahnhoh",
+      "name": "Wien Hauptbahnhof",
       "operator": "ÖBB-Infrastruktur AG"
     }
   },
@@ -3235,6 +3798,15 @@
     }
   },
   {
+    "id": 2172404587,
+    "lat": 51.128412,
+    "lon": 23.066406,
+    "tags": {
+      "name": "Wólka Kańska",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
     "id": 155479759,
     "lat": 51.097916,
     "lon": 17.037951,
@@ -3334,11 +3906,31 @@
     }
   },
   {
+    "id": 953065168,
+    "lat": 50.974447,
+    "lon": 20.663497,
+    "tags": {
+      "name": "Zagnańsk",
+      "name:ru": "Загнаньск",
+      "name:uk": "Загнанськ",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
     "id": 9841395652,
     "lat": 49.300768,
     "lon": 19.96304,
     "tags": {
       "name": "Zakopane",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 2172404566,
+    "lat": 51.121702,
+    "lon": 23.166461,
+    "tags": {
+      "name": "Zalesie Krasieńskie",
       "operator": "PKP Polskie Linie Kolejowe"
     }
   },
@@ -3373,8 +3965,8 @@
   },
   {
     "id": 3525511368,
-    "lat": 49.87154,
-    "lon": 18.621635,
+    "lat": 49.871098,
+    "lon": 18.622097,
     "tags": {
       "name": "Zebrzydowice",
       "name:ru": "Зебжидовице",
@@ -3384,8 +3976,8 @@
   },
   {
     "id": 2699871224,
-    "lat": 51.863942,
-    "lon": 19.422144,
+    "lat": 51.863951,
+    "lon": 19.422128,
     "tags": {
       "name": "Zgierz Jaracza",
       "operator": "PKP Polskie Linie Kolejowe"
@@ -3460,6 +4052,17 @@
     "lon": 19.272884,
     "tags": {
       "name": "Żarki-Letnisko",
+      "operator": "PKP Polskie Linie Kolejowe"
+    }
+  },
+  {
+    "id": 1801112091,
+    "lat": 51.482999,
+    "lon": 21.556545,
+    "tags": {
+      "name": "Żytkowice",
+      "name:ru": "Житковице",
+      "name:uk": "Житковіце",
       "operator": "PKP Polskie Linie Kolejowe"
     }
   }
