@@ -30,16 +30,24 @@ const className = "icon signal";
 
 /** px: the other signals this close on screen are offered in the popup, their markers overlap (DZ_E2 and DZ_A) */
 const OVERLAP_PX = 12;
+/**
+ * m: ...and only if they are this close on the ground too (neighbouring tracks are ~4.5 m apart). Zoomed out, a
+ * whole station fits in OVERLAP_PX; zooming in separates those markers anyway.
+ */
+const OVERLAP_M = 10;
 
 /** The signals whose markers overlap this one at the map's zoom (it among them), by name */
 function overlappingSignals(signal: SignalStatus, map: LeafletMap): SignalStatus[] {
-  const here = map.latLngToContainerPoint([signal.Location.Y, signal.Location.X]);
+  const location: [number, number] = [signal.Location.Y, signal.Location.X];
+  const here = map.latLngToContainerPoint(location);
   return dataProvider.signalsData$.value
-    .filter(
-      (s) =>
-        s.Name === signal.Name ||
-        here.distanceTo(map.latLngToContainerPoint([s.Location.Y, s.Location.X])) <= OVERLAP_PX,
-    )
+    .filter((s) => {
+      if (s.Name === signal.Name) return true;
+      const other: [number, number] = [s.Location.Y, s.Location.X];
+      return (
+        here.distanceTo(map.latLngToContainerPoint(other)) <= OVERLAP_PX && map.distance(location, other) <= OVERLAP_M
+      );
+    })
     .sort((a, b) => a.Name.localeCompare(b.Name));
 }
 
