@@ -1,0 +1,2268 @@
+{
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/%C5%81%C3%B3d%C5%BA-%C5%BBabieniec": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lodz-zabieniec/lz_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lodz-zabieniec/lz_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lodz-zabieniec/lz_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/%C5%81%C3%B3d%C5%BA-Kaliska": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lodz-kaliska/lk_track_layout_preview.jpg",
+          "full": "/stations/poland/electronical/lodz-kaliska/lk_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lodz-kaliska/lk_track_layout_cctv_preview.jpg",
+          "full": "/stations/poland/electronical/lodz-kaliska/lk_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lodz-kaliska/lk_speeds_preview.jpg",
+          "full": "/stations/poland/electronical/lodz-kaliska/lk_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/%C5%81%C3%B3d%C5%BA-Lublinek": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lodz-lublinek/llb_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lodz-lublinek/llb_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lodz-lublinek/llb_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/%C5%81%C3%B3d%C5%BA-Widzew": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lodz-widzew/lm-ld_track_layout.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lodz-widzew/lw_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lodz-widzew/lm-ld_track_layout_cctv.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lodz-widzew/lw_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lodz-widzew/lm-ld_speeds.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lodz-widzew/lw_speeds.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "etcs",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lodz-widzew/lm-ld_track_layout.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lodz-widzew/lw_etcs.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/%C5%81ask": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lask/ls_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lask/ls_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lask/ls_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/%C5%81azy-%C5%81b": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lazy-lb/lb_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lazy-lb/lb_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lazy-lb/lb_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/%C5%81owicz-G%C5%82%C3%B3wny": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lowicz-glowny/lg_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lowicz-glowny/lg_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lowicz-glowny/lg_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/%C5%BBakowice-Po%C5%82udniowe": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/zakowice-poludniowe/sn_track_layout.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/zakowice-poludniowe/zp_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/zakowice-poludniowe/sn_track_layout_cctv.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/zakowice-poludniowe/zp_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/zakowice-poludniowe/sn_speeds.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/zakowice-poludniowe/zp_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Be%C5%82ch%C3%B3w": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/belchow/be_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/belchow/be_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/belchow/be_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/D%C4%85browa-G%C3%B3rnicza": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/dabrowa-gornicza/dg_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/dabrowa-gornicza/dg_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/dabrowa-gornicza/dg_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/G%C3%B3ra-W%C5%82odowska": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/gora-wlodowska/gw_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/gora-wlodowska/gw_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/gora-wlodowska/gw_speeds.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "etcs",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/gora-wlodowska/gw-etcs.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Ga%C5%82k%C3%B3wek": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/galkowek/g_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/galkowek/g_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/galkowek/g_speeds.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "etcs",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/galkowek/g_etcs.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Gajewniki": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/gajewniki/ga_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/gajewniki/ga_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/gajewniki/ga_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Grodzisk-Mazowiecki": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/grodzisk-mazowiecki/gr_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/grodzisk-mazowiecki/gr_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/grodzisk-mazowiecki/gr_speeds.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "etcs",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/grodzisk-mazowiecki/gr-etcs.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Katowice-Zawodzie": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/katowice-zawodzie/kz_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/katowice-zawodzie/kz_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/katowice-zawodzie/kz_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Knap%C3%B3wka": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/knapowka/kn_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/knapowka/kn_speeds.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "etcs",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/knapowka/kn-etcs.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Koluszki": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/koluszki/kl_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/koluszki/kl_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/koluszki/kl_speeds.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "etcs",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/koluszki/kl_etcs.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Koryt%C3%B3w": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/korytow/kr_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/korytow/kr_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/korytow/kr_speeds.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "etcs",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/korytow/kr-etcs.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Krak%C3%B3w-Batowice": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/krakow-batowice/kb_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/krakow-batowice/kb_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/krakow-batowice/kb_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Krak%C3%B3w-Przedmie%C5%9Bcie": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/krakow-przedmiescie/kpm_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/krakow-przedmiescie/kpm_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/LCS-%C5%BByrard%C3%B3w": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-zyrardow/rm_track_layout.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-zyrardow/zr_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-zyrardow/rm_track_layout_cctv.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-zyrardow/zr_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-zyrardow/rm_speeds.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-zyrardow/zr_speeds.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "etcs",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-zyrardow/rm_etcs.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-zyrardow/zr_etcs.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/LCS-D%C4%99blin": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-deblin/db_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-deblin/db_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/LCS-G%C5%82owno": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-glowno/gn_track_layout.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-glowno/dm_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-glowno/gn_track_layout_cctv.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-glowno/dm_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-glowno/gn_speeds.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-glowno/dm_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/LCS-Jackowice": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-jackowice/jc_track_layout.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-jackowice/zl_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-jackowice/jc_track_layout_cctv.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-jackowice/zl_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-jackowice/jc_speeds.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-jackowice/zl_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/LCS-Lublin-G%C5%82%C3%B3wny": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-lublin-glowny/lb_track_layout.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/LCS-Na%C5%82%C4%99cz%C3%B3w": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-naleczow/sd_track_layout.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-naleczow/na_track_layout.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/LCS-Olszamowice": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-olszamowice/pi_track_layout.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-olszamowice/ol_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-olszamowice/pi_track_layout_cctv.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-olszamowice/ol_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-olszamowice/pi_speeds.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-olszamowice/ol_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/LCS-Pruszk%C3%B3w": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-pruszkow/jz_track_layout.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-pruszkow/pr_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-pruszkow/jz_track_layout_cctv.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-pruszkow/pr_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-pruszkow/jz_speeds.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-pruszkow/pr_speeds.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "etcs",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-pruszkow/jz_etcs.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-pruszkow/pr_etcs.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/LCS-Pu%C5%82awy": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-pulawy/pu_track_layout.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-pulawy/km_track_layout.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/LCS-Pu%C5%82awy-Azoty": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-pulawy-azoty/za_track_layout.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-pulawy-azoty/pa_track_layout.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/LCS-Strza%C5%82ki": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-strzalki/st_track_layout.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-strzalki/br_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-strzalki/st_track_layout_cctv.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-strzalki/br_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-strzalki/st_speeds.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-strzalki/br_speeds.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "etcs",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-strzalki/st-etcs.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-strzalki/br-etcs.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/LCS-Witonia": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-witonia/oz_track_layout.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-witonia/wi-le_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-witonia/oz_track_layout_cctv.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-witonia/wi-le_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-witonia/oz_speeds.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-witonia/wi-le_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/LCS-Zgierz": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/zgierz/lz_track_layout.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/zgierz/zg_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/zgierz/lz_track_layout_cctv.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/zgierz/zg_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/zgierz/lz_speeds.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/zgierz/zg_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/LCS-Zgierz-P%C3%B3%C5%82noc": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-zgierz-polnoc/zp-zk_track_layout.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-zgierz-polnoc/ch_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-zgierz-polnoc/zp-zk_track_layout_cctv.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-zgierz-polnoc/ch_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-zgierz-polnoc/zp-zk_speeds.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-zgierz-polnoc/ch_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Miech%C3%B3w": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/miechow/mi_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/miechow/mi_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/miechow/mi_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Minkowice": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/minkowice/mn_track_layout.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Motycz": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/motycz/mo_track_layout.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/P%C5%82y%C4%87wia": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/plycwia/pl_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/plycwia/pl_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/plycwia/pl_speeds.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "etcs",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/plycwia/pl_etcs.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Pabianice": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/pabianice/pc_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/pabianice/pc_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/pabianice/pc_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Psary": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/psary/ps_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/psary/ps_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/psary/ps_speeds.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "etcs",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/psary/ps-etcs.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Rog%C3%B3w": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/rogow/rg_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/rogow/rg_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/rogow/rg_speeds.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "etcs",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/rogow/rg_etcs.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Skierniewice": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/skierniewice/sk_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/skierniewice/sk_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/skierniewice/sk_speeds.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "etcs",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/skierniewice/sk_etcs.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Sosnowiec-G%C5%82%C3%B3wny": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/sosnowiec-glowny/sg_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/sosnowiec-glowny/sg_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/sosnowiec-glowny/sg_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Sosnowiec-Po%C5%82udniowy": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/sosnowiec-poludniowy/spl_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/sosnowiec-poludniowy/spl_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/sosnowiec-poludniowy/spl_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Stara-Wie%C5%9B": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/stara-wies/sw_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/stara-wies/sw_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/stara-wies/sw_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Szeligi": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/szeligi/se_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/szeligi/se_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/szeligi/se_speeds.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "etcs",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/szeligi/se-etcs.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Tunel": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/tunel/tl_track_layout.jpg",
+          "full": "/stations/poland/electronical/tunel/tl_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/tunel/tl_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/tunel/tl_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/W%C5%82oszczowa-P%C3%B3%C5%82noc": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/wloszczowa-polnoc/wp_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/wloszczowa-polnoc/wp_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/wloszczowa-polnoc/wp_speeds.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "etcs",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/wloszczowa-polnoc/wp-etcs.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Warszawa-W%C5%82ochy": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/warszawa-wlochy/wl_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/warszawa-wlochy/wl_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/warszawa-wlochy/wl_speeds.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "etcs",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/warszawa-wlochy/wl_etcs.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Zawad%C3%B3wka": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/zawadowka/zw_track_layout.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Electronical-interlocking/Zdu%C5%84ska-Wola": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/zdunska-wola/zw_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/zdunska-wola/zw_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/zdunska-wola/zw_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/%C5%81%C3%B3d%C5%BA-Chojny": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/lodz-chojny/lch_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/lodz-chojny/lch_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/lodz-chojny/lch_track_layout_cctv_preview.jpg",
+          "full": "/stations/poland/relay/lodz-chojny/lch_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/lodz-chojny/lch_speeds_preview.jpg",
+          "full": "/stations/poland/relay/lodz-chojny/lch_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/%C5%81azy-%C5%81a": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/lazy-la/la_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/lazy-la/la_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/lazy-la/la_track_layout_cctv_preview.jpg",
+          "full": "/stations/poland/relay/lazy-la/la_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/lazy-la/la_speeds_preview.jpg",
+          "full": "/stations/poland/relay/lazy-la/la_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/%C5%81azy-%C5%81c": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/lazy-lc/lc_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/lazy-lc/lc_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/lazy-lc/lc_speeds_preview.jpg",
+          "full": "/stations/poland/relay/lazy-lc/lc_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/%C5%81owicz-Przedmie%C5%9Bcie": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/lowicz-przedmiescie/lp_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/lowicz-przedmiescie/lp_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/lowicz-przedmiescie/lp_track_layout_cctv_preview.jpg",
+          "full": "/stations/poland/relay/lowicz-przedmiescie/lp_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/lowicz-przedmiescie/lp_speeds_preview.jpg",
+          "full": "/stations/poland/relay/lowicz-przedmiescie/lp_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/B%C4%99dzin": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/bedzin/b_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/bedzin/b_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/bedzin/b_track_layout_cctv_preview.jpg",
+          "full": "/stations/poland/relay/bedzin/b_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/bedzin/b_speeds_preview.jpg",
+          "full": "/stations/poland/relay/bedzin/b_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/Baby": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/baby/b_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/baby/b_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/baby/b_track_layout_cctv_preview.jpg",
+          "full": "/stations/poland/relay/baby/b_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/baby/b_speeds_preview.jpg",
+          "full": "/stations/poland/relay/baby/b_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/Bukowno": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/bukowno/bo_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/bukowno/bo_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/bukowno/bo_track_layout_cctv_preview.jpg",
+          "full": "/stations/poland/relay/bukowno/bo_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/bukowno/bo_speeds_preview.jpg",
+          "full": "/stations/poland/relay/bukowno/bo_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/D%C4%85browa-G%C3%B3rnicza-Huta-Katowice": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/dabrowa-gornicza-huta-katowice/dghk_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/dabrowa-gornicza-huta-katowice/dghk_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/dabrowa-gornicza-huta-katowice/dghk_track_layout_cctv_preview.jpg",
+          "full": "/stations/poland/relay/dabrowa-gornicza-huta-katowice/dghk_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/dabrowa-gornicza-huta-katowice/dghk_speeds_preview.jpg",
+          "full": "/stations/poland/relay/dabrowa-gornicza-huta-katowice/dghk_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/D%C4%85browa-G%C3%B3rnicza-Wschodnia": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/dabrowa-gornicza-wschodnia/dw_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/dabrowa-gornicza-wschodnia/dw_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/dabrowa-gornicza-wschodnia/dw_track_layout_cctv_preview.jpg",
+          "full": "/stations/poland/relay/dabrowa-gornicza-wschodnia/dw_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/dabrowa-gornicza-wschodnia/dw_speeds_preview.jpg",
+          "full": "/stations/poland/relay/dabrowa-gornicza-wschodnia/dw_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/D%C4%85browa-G%C3%B3rnicza-Z%C4%85bkowice": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/dabrowa-gornicza-zabkowice/dz_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/dabrowa-gornicza-zabkowice/dz_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/dabrowa-gornicza-zabkowice/dz_track_layout_cctv_preview.jpg",
+          "full": "/stations/poland/relay/dabrowa-gornicza-zabkowice/dz_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/dabrowa-gornicza-zabkowice/dz_speeds_preview.jpg",
+          "full": "/stations/poland/relay/dabrowa-gornicza-zabkowice/dz_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/Dorota": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/dorota/dra_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/dorota/dra_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/dorota/dra_speeds_preview.jpg",
+          "full": "/stations/poland/relay/dorota/dra_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/Idzikowice": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/idzikowice/id_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/idzikowice/id_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/idzikowice/id_track_layout_cctv_preview.jpg",
+          "full": "/stations/poland/relay/idzikowice/id_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/idzikowice/id_speeds_preview.jpg",
+          "full": "/stations/poland/relay/idzikowice/id_speeds.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "etcs",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/idzikowice/id_etcs_preview.jpg",
+          "full": "/stations/poland/relay/idzikowice/id_etcs.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/Juliusz": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/juliusz/ju_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/juliusz/ju_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/juliusz/ju_speeds_preview.jpg",
+          "full": "/stations/poland/relay/juliusz/ju_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/Katowice": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/katowice/ko_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/katowice/ko_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/katowice/ko_track_layout_cctv_preview.jpg",
+          "full": "/stations/poland/relay/katowice/ko_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/katowice/ko_speeds_preview.jpg",
+          "full": "/stations/poland/relay/katowice/ko_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/Koz%C5%82%C3%B3w": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/kozlow/kz_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/kozlow/kz_track_layout.jpg"
+        },
+        {
+          "preview": "/stations/poland/relay/kozlow/kz2_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/kozlow/kz_track_layout_cctv_preview.jpg",
+          "full": "/stations/poland/relay/kozlow/kz_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/kozlow/kz_speeds_preview.jpg",
+          "full": "/stations/poland/relay/kozlow/kz_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/LCS-Adampol": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/adampol/al_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/adampol/al_track_layout.jpg"
+        },
+        {
+          "preview": "/stations/poland/relay/adampol/lpn_track_layout.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/LCS-Glinnik": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-glinnik/gl_track_layout.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-glinnik/st_track_layout.png"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-glinnik/gl_track_layout_cctv.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-glinnik/st_track_layout_cctv.png"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/lcs-glinnik/gl_speeds.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/lcs-glinnik/st_speeds.png"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/LCS-Starzyny": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/lcs-starzyny/sp_track_layout.jpg"
+        },
+        {
+          "preview": "/stations/poland/relay/lcs-starzyny/str_track_layout_preview.png",
+          "full": "/stations/poland/relay/lcs-starzyny/str_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/lcs-starzyny/sp_track_layout_cctv.jpg"
+        },
+        {
+          "preview": "/stations/poland/relay/lcs-starzyny/str_track_layout_preview.png",
+          "full": "/stations/poland/relay/lcs-starzyny/str_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/lcs-starzyny/sp_speeds.jpg"
+        },
+        {
+          "preview": "/stations/poland/relay/lcs-starzyny/str_speeds_preview.png",
+          "full": "/stations/poland/relay/lcs-starzyny/str_speeds.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "etcs",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/lcs-starzyny/sp_etcs.jpg"
+        },
+        {
+          "preview": "/stations/poland/relay/lcs-starzyny/str_etcs_preview.png",
+          "full": "/stations/poland/relay/lcs-starzyny/str_etcs.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/Nied%C5%BAwied%C5%BA": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/niedzwiedz/nd_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/niedzwiedz/nd_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/niedzwiedz/nd_track_layout_cctv_preview.jpg",
+          "full": "/stations/poland/relay/niedzwiedz/nd_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/niedzwiedz/nd_speeds_preview.jpg",
+          "full": "/stations/poland/relay/niedzwiedz/nd_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/Opoczno-Po%C5%82udnie": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/opoczno-poludnie/op_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/opoczno-poludnie/op_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/opoczno-poludnie/op_track_layout_cctv_preview.jpg",
+          "full": "/stations/poland/relay/opoczno-poludnie/op_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/opoczno-poludnie/op_speeds_preview.jpg",
+          "full": "/stations/poland/relay/opoczno-poludnie/op_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/Raciborowice": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/raciborowice/rc_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/raciborowice/rc_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/raciborowice/rc_speeds_preview.jpg",
+          "full": "/stations/poland/relay/raciborowice/rc_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/Retkinia": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/retkinia/rt1_track_layout.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/retkinia/rt2_track_layout_preview.png",
+          "full": "/stations/poland/electronical/retkinia/rt2_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/retkinia/rt1_track_layout_cctv.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/retkinia/rt2_track_layout_cctv_preview.png"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/electronical/retkinia/rt1_track_layout.jpg"
+        },
+        {
+          "preview": "/stations/poland/electronical/retkinia/rt2_speeds_preview.png",
+          "full": "/stations/poland/electronical/retkinia/rt2_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/Rokiciny": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/rokiciny/rk_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/rokiciny/rk_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/rokiciny/rk_track_layout_cctv_preview.jpg",
+          "full": "/stations/poland/relay/rokiciny/rk_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/rokiciny/rk_speeds_preview.jpg",
+          "full": "/stations/poland/relay/rokiciny/rk_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/S%C5%82awk%C3%B3w": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/slawkow/sl_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/slawkow/sl_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/slawkow/sl_track_layout_cctv_preview.jpg",
+          "full": "/stations/poland/relay/slawkow/sl_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/slawkow/sl_speeds_preview.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/S%C5%82omniki": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/slomniki/sm_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/slomniki/sm_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/slomniki/sm_track_layout_cctv_preview.jpg",
+          "full": "/stations/poland/relay/slomniki/sm_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/slomniki/sm_speeds_preview.jpg",
+          "full": "/stations/poland/relay/slomniki/sm_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/Sosnowiec-Kazimierz": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/sosnowiec-kazimierz/skz_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/sosnowiec-kazimierz/skz_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/sosnowiec-kazimierz/skz_track_layout_cctv_preview.jpg",
+          "full": "/stations/poland/relay/sosnowiec-kazimierz/skz_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/sosnowiec-kazimierz/skz_speeds_preview.jpg",
+          "full": "/stations/poland/relay/sosnowiec-kazimierz/skz_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/Zast%C3%B3w": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/zastow/zs_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/zastow/zs_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/zastow/zs_track_layout_cctv_preview.jpg",
+          "full": "/stations/poland/relay/zastow/zs_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/zastow/zs_speeds_preview.jpg",
+          "full": "/stations/poland/relay/zastow/zs_speeds.jpg"
+        }
+      ]
+    }
+  ],
+  "https://wiki.simrail.eu/en/Stations/Poland/Relay-interlocking/Zawiercie": [
+    {
+      "tab": "basic",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/zawiercie/zw_track_layout_preview.jpg",
+          "full": "/stations/poland/relay/zawiercie/zw_track_layout.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "cctv",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/zawiercie/zw_track_layout_cctv_preview.jpg",
+          "full": "/stations/poland/relay/zawiercie/zw_track_layout_cctv.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "speeds",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/zawiercie/zw_speeds_preview.jpg",
+          "full": "/stations/poland/relay/zawiercie/zw_speeds.jpg"
+        }
+      ]
+    },
+    {
+      "tab": "etcs",
+      "images": [
+        {
+          "preview": "/stations/poland/relay/zawiercie/zw_etcs_preview.jpg",
+          "full": "/stations/poland/relay/zawiercie/zw_etcs.jpg"
+        }
+      ]
+    }
+  ]
+}

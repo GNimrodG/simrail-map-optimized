@@ -8,6 +8,7 @@
     "build": "yarn generate-version && tsc && vite build",
     "generate-version": "node scripts/generate-version.js",
     "generate-osm-data": "node scripts/generate-osm-data.js",
+    "generate-track-layouts": "node scripts/generate-track-layouts.js",
     "lint": "eslint . --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview"
   },

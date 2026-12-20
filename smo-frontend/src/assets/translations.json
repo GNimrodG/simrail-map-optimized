@@ -376,10 +376,24 @@
           "Button": "Show timetable",
           "Title": "{{stationName}} - Timetable",
           "Unavailabe": "Timetable unavailable",
+          "Short": "Timetable",
+          "UnavailableShort": "No timetable",
           "SearchPlaceholder": "Search for train"
         },
         "WikiLink": "SimRail Wiki",
-        "SpawnList": "Spawning trains ({{count}})"
+        "TrackLayouts": "Track layouts",
+        "TrackLayoutsTitle": "{{stationName}} - Track layouts",
+        "TrackLayoutsSource": "Source: SimRail Wiki",
+        "TrackLayoutsPart": "Part {{number}}",
+        "TrackLayoutsZoomHint": "Scroll or pinch to zoom, drag to move, double-click to zoom in or reset",
+        "TrackLayoutTabs": {
+          "basic": "Basic",
+          "cctv": "CCTV positions",
+          "speeds": "Switch speeds",
+          "etcs": "ETCS levels"
+        },
+        "SpawnList": "Spawning trains ({{count}})",
+        "SpawnListShort": "Spawns ({{count}})"
       },
       "BugReport": "Report a bug!",
       "SimRailApiWarning": {
@@ -930,10 +944,24 @@
           "Button": "Fahrplan anzeigen",
           "Title": "{{stationName}} - Fahrplan",
           "Unavailabe": "Fahrplan nicht verfügbar",
+          "Short": "Fahrplan",
+          "UnavailableShort": "Kein Fahrplan",
           "SearchPlaceholder": "Nach Zug suchen"
         },
         "WikiLink": "SimRail Wiki",
-        "SpawnList": "Erscheinende Züge ({{count}})"
+        "TrackLayouts": "Gleispläne",
+        "TrackLayoutsTitle": "{{stationName}} - Gleispläne",
+        "TrackLayoutsSource": "Quelle: SimRail Wiki",
+        "TrackLayoutsPart": "Teil {{number}}",
+        "TrackLayoutsZoomHint": "Scrollen oder Pinch-Geste zum Zoomen, Ziehen zum Verschieben, Doppelklick zum Vergrößern oder Zurücksetzen",
+        "TrackLayoutTabs": {
+          "basic": "Basis",
+          "cctv": "CCTV-Positionen",
+          "speeds": "Weichengeschwindigkeiten",
+          "etcs": "ETCS-Level"
+        },
+        "SpawnList": "Erscheinende Züge ({{count}})",
+        "SpawnListShort": "Spawns ({{count}})"
       },
       "BugReport": "Einen Fehler melden!",
       "SimRailApiWarning": {
@@ -1485,10 +1513,24 @@
           "Button": "Menetrend megjelenítése",
           "Title": "{{stationName}} - Menetrend",
           "Unavailabe": "Menetrend nem elérhető",
+          "Short": "Menetrend",
+          "UnavailableShort": "Nincs menetrend",
           "SearchPlaceholder": "Vonat keresése"
         },
         "WikiLink": "SimRail Wiki",
-        "SpawnList": "Megjelenő vonatok ({{count}})"
+        "TrackLayouts": "Vágányrajzok",
+        "TrackLayoutsTitle": "{{stationName}} - Vágányrajzok",
+        "TrackLayoutsSource": "Forrás: SimRail Wiki",
+        "TrackLayoutsPart": "{{number}}. rész",
+        "TrackLayoutsZoomHint": "Görgetéssel vagy csippentéssel nagyíthatsz, húzással mozgathatod, dupla kattintással nagyítasz vagy visszaállítod",
+        "TrackLayoutTabs": {
+          "basic": "Alap",
+          "cctv": "CCTV kamerák",
+          "speeds": "Váltósebességek",
+          "etcs": "ETCS szintek"
+        },
+        "SpawnList": "Megjelenő vonatok ({{count}})",
+        "SpawnListShort": "Spawnok ({{count}})"
       },
       "BugReport": "Hiba jelentése!",
       "SimRailApiWarning": {
@@ -2044,10 +2086,24 @@
           "Button": "Zaman çizelgesini göster",
           "Title": "{{stationName}} - Zaman Çizelgesi",
           "Unavailabe": "Zaman çizelgesi mevcut değil",
+          "Short": "Tarife",
+          "UnavailableShort": "Tarife yok",
           "SearchPlaceholder": "Tren ara"
         },
         "WikiLink": "SimRail Wiki",
-        "SpawnList": "Belirecek trenler ({{count}})"
+        "TrackLayouts": "Hat planları",
+        "TrackLayoutsTitle": "{{stationName}} - Hat planları",
+        "TrackLayoutsSource": "Kaynak: SimRail Wiki",
+        "TrackLayoutsPart": "Bölüm {{number}}",
+        "TrackLayoutsZoomHint": "Yakınlaştırmak için kaydırın veya iki parmakla sıkıştırın, taşımak için sürükleyin, yakınlaştırmak veya sıfırlamak için çift tıklayın",
+        "TrackLayoutTabs": {
+          "basic": "Temel",
+          "cctv": "CCTV konumları",
+          "speeds": "Makas hızları",
+          "etcs": "ETCS seviyeleri"
+        },
+        "SpawnList": "Belirecek trenler ({{count}})",
+        "SpawnListShort": "Spawnlar ({{count}})"
       },
       "BugReport": "Hata bildir!",
       "SimRailApiWarning": {
@@ -2601,10 +2657,24 @@
           "Button": "Pokaż rozkład jazdy",
           "Title": "{{stationName}} - Rozkład jazdy",
           "Unavailabe": "Rozkład jazdy niedostępny",
+          "Short": "Rozkład",
+          "UnavailableShort": "Brak rozkładu",
           "SearchPlaceholder": "Szukaj pociągu"
         },
         "WikiLink": "SimRail Wiki",
-        "SpawnList": "Pojawiające się pociągi ({{count}})"
+        "TrackLayouts": "Schematy torowe",
+        "TrackLayoutsTitle": "{{stationName}} - Schematy torowe",
+        "TrackLayoutsSource": "Źródło: SimRail Wiki",
+        "TrackLayoutsPart": "Część {{number}}",
+        "TrackLayoutsZoomHint": "Przewiń lub uszczypnij, aby powiększyć, przeciągnij, aby przesunąć, kliknij dwukrotnie, aby powiększyć lub zresetować",
+        "TrackLayoutTabs": {
+          "basic": "Podstawowy",
+          "cctv": "Pozycje kamer CCTV",
+          "speeds": "Prędkości na rozjazdach",
+          "etcs": "Poziomy ETCS"
+        },
+        "SpawnList": "Pojawiające się pociągi ({{count}})",
+        "SpawnListShort": "Spawny ({{count}})"
       },
       "BugReport": "Zgłoś błąd!",
       "SimRailApiWarning": {
@@ -3155,10 +3225,24 @@
           "Button": "Показать расписание",
           "Title": "{{stationName}} - Расписание",
           "Unavailabe": "Расписание недоступно",
+          "Short": "Расписание",
+          "UnavailableShort": "Нет расписания",
           "SearchPlaceholder": "Поиск поезда"
         },
         "WikiLink": "SimRail Вики",
-        "SpawnList": "Появляющиеся поезда ({{count}})"
+        "TrackLayouts": "Путевые схемы",
+        "TrackLayoutsTitle": "{{stationName}} - Путевые схемы",
+        "TrackLayoutsSource": "Источник: SimRail Вики",
+        "TrackLayoutsPart": "Часть {{number}}",
+        "TrackLayoutsZoomHint": "Прокрутите или сведите пальцы для масштаба, перетащите для перемещения, двойной щелчок — увеличить или сбросить",
+        "TrackLayoutTabs": {
+          "basic": "Основная",
+          "cctv": "Позиции камер",
+          "speeds": "Скорости по стрелкам",
+          "etcs": "Уровни ETCS"
+        },
+        "SpawnList": "Появляющиеся поезда ({{count}})",
+        "SpawnListShort": "Спавны ({{count}})"
       },
       "BugReport": "Сообщить об ошибке!",
       "SimRailApiWarning": {
@@ -3709,10 +3793,24 @@
           "Button": "Показати розклад",
           "Title": "{{stationName}} - Розклад",
           "Unavailabe": "Розклад недоступний",
+          "Short": "Розклад",
+          "UnavailableShort": "Немає розкладу",
           "SearchPlaceholder": "Пошук поїзда"
         },
         "WikiLink": "SimRail Вікі",
-        "SpawnList": "Поїзди, що з'являються ({{count}})"
+        "TrackLayouts": "Колійні схеми",
+        "TrackLayoutsTitle": "{{stationName}} - Колійні схеми",
+        "TrackLayoutsSource": "Джерело: SimRail Вікі",
+        "TrackLayoutsPart": "Частина {{number}}",
+        "TrackLayoutsZoomHint": "Прокрутіть або зведіть пальці для масштабу, перетягніть для переміщення, подвійне клацання — збільшити або скинути",
+        "TrackLayoutTabs": {
+          "basic": "Основна",
+          "cctv": "Позиції камер",
+          "speeds": "Швидкості на стрілках",
+          "etcs": "Рівні ETCS"
+        },
+        "SpawnList": "Поїзди, що з'являються ({{count}})",
+        "SpawnListShort": "Спавни ({{count}})"
       },
       "BugReport": "Повідомити про помилку!",
       "SimRailApiWarning": {

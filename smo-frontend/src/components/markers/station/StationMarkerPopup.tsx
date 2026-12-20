@@ -1,6 +1,7 @@
 import { useLocalStorage } from "@mantine/hooks";
 import Box from "@mui/joy/Box";
 import Button from "@mui/joy/Button";
+import ButtonGroup from "@mui/joy/ButtonGroup";
 import Chip from "@mui/joy/Chip";
 import Modal from "@mui/joy/Modal";
 import ModalClose from "@mui/joy/ModalClose";
@@ -28,13 +29,22 @@ import { getSignalsForStation, goToSignal, loadStationGeometry } from "../../../
 import SelectedStationTimetableContext from "../../../utils/selected-station-timetable-context";
 import { getStationPointNames, openSpawnList } from "../../../utils/spawn-list";
 import { splitTrailingNumber } from "../../../utils/text";
+import { getTrackLayouts } from "../../../utils/track-layouts";
 import { OsmTagged, Station, UserProfileResponse } from "../../../utils/types";
+import BookOpenIcon from "../../icons/book-open-solid.svg?react";
+import ClockIcon from "../../icons/clock-solid.svg?react";
+import DiagramIcon from "../../icons/diagram-project-solid.svg?react";
+import DrawPolygonIcon from "../../icons/draw-polygon-solid.svg?react";
+import EyeSlashIcon from "../../icons/eye-slash-solid.svg?react";
+import ImageIcon from "../../icons/image-solid.svg?react";
 import InfoIcon from "../../icons/InfoIcon";
+import SpawnIcon from "../../icons/spawn.svg?react";
 import Loading from "../../Loading";
 import SteamProfileDisplay from "../../profile/SteamProfileDisplay";
 import XboxProfileDisplay from "../../profile/XboxProfileDisplay";
 import SignalSpeedDisplay from "../../utils/SignalSpeedDisplay";
 import RemoteControlStationDisplay from "./RemoteControlStationDisplay";
+import WikiTrackLayouts from "./WikiTrackLayouts";
 
 const StationLayout = lazyChunk(() => import("../../StationLayout"));
 
@@ -59,6 +69,26 @@ export interface StationMarkerPopupProps {
 
 const STATION_AREA_MAP = new Map<string, L.Polygon>();
 
+/** Two buttons in a row: their labels stay on one line, a narrow popup widens instead */
+const GROUP_SX = { "width": "100%", "& .MuiButton-root": { whiteSpace: "nowrap" } };
+
+/** A solid button colour outside the theme's palettes (white text, a darker shade on hover; disabled stays grey). */
+const solidColor = (background: string, hover: string) => ({
+  "&:not(.Mui-disabled)": { backgroundColor: background, color: "#fff" },
+  "&:not(.Mui-disabled):hover": { backgroundColor: hover },
+});
+
+/** Each of the popup's functions in its own colour */
+const BUTTON_COLORS = {
+  stationLayout: solidColor("#4f46e5", "#4338ca"),
+  showStationArea: solidColor("#15803d", "#166534"),
+  hideStationArea: solidColor("#b91c1c", "#991b1b"),
+  timetable: solidColor("#0f766e", "#115e59"),
+  spawnList: solidColor("#c2410c", "#9a3412"),
+  trackLayouts: solidColor("#7e22ce", "#6b21a8"),
+  wiki: solidColor("#475569", "#334155"),
+};
+
 const StationMarkerPopup: FunctionComponent<StationMarkerPopupProps> = ({
   station,
   userData,
@@ -72,6 +102,9 @@ const StationMarkerPopup: FunctionComponent<StationMarkerPopupProps> = ({
   const signals = useMemo(() => getSignalsForStation(station), [station]);
 
   const [stationLayoutModalOpen, setStationLayoutModalOpen] = useState(false);
+  const wikiUrl: string | undefined = WikiLinks[station.Name];
+  const trackLayouts = useMemo(() => getTrackLayouts(wikiUrl), [wikiUrl]);
+  const [trackLayoutsOpen, setTrackLayoutsOpen] = useState(false);
   const [stationLayoutVariant, setStationLayoutVariant] = useState<string | null>(null);
   const [stationLayoutShowTexts, setStationLayoutShowTexts] = useLocalStorage({
     key: "station-layout-show-texts",
@@ -261,6 +294,8 @@ const StationMarkerPopup: FunctionComponent<StationMarkerPopupProps> = ({
           <Button
             fullWidth
             variant="solid"
+            startDecorator={<DiagramIcon />}
+            sx={BUTTON_COLORS.stationLayout}
             onClick={() => {
               startTransition(() => {
                 setStationLayoutVariant(layoutOptions[0]);
@@ -273,55 +308,77 @@ const StationMarkerPopup: FunctionComponent<StationMarkerPopupProps> = ({
 
         {!!signals.length &&
           (stationArea ? (
-            <Button fullWidth variant="solid" color="danger" onClick={hideStationArea}>
+            <Button
+              fullWidth
+              variant="solid"
+              startDecorator={<EyeSlashIcon />}
+              sx={BUTTON_COLORS.hideStationArea}
+              onClick={hideStationArea}>
               {t("HideStationArea")}
             </Button>
           ) : (
-            <Button fullWidth variant="solid" color="success" onClick={showStationArea}>
+            <Button
+              fullWidth
+              variant="solid"
+              startDecorator={<DrawPolygonIcon />}
+              sx={BUTTON_COLORS.showStationArea}
+              onClick={showStationArea}>
               {t("ShowStationArea")}
             </Button>
           ))}
 
-        <Button
-          fullWidth
-          loading={timetableLoading}
-          disabled={!stationTimetable?.length}
-          variant="solid"
-          color="neutral"
-          onClick={() => startTransition(() => setSelectedStationTimetable(station.Name))}>
-          {t(stationTimetable && !stationTimetable.length ? "Timetable.Unavailabe" : "Timetable.Button")}
-        </Button>
-
-        {upcomingSpawnCount > 0 && (
+        <ButtonGroup variant="solid" buttonFlex={1} sx={GROUP_SX}>
           <Button
-            fullWidth
-            variant="solid"
-            color="neutral"
-            onClick={() => {
-              openSpawnList(station.Name);
-              onClosePopup();
-            }}>
-            {t("SpawnList", { count: upcomingSpawnCount })}
+            loading={timetableLoading}
+            disabled={!stationTimetable?.length}
+            startDecorator={<ClockIcon />}
+            sx={BUTTON_COLORS.timetable}
+            onClick={() => startTransition(() => setSelectedStationTimetable(station.Name))}>
+            {t(stationTimetable && !stationTimetable.length ? "Timetable.UnavailableShort" : "Timetable.Short")}
           </Button>
-        )}
+          {upcomingSpawnCount > 0 && (
+            <Button
+              startDecorator={<SpawnIcon />}
+              sx={BUTTON_COLORS.spawnList}
+              onClick={() => {
+                openSpawnList(station.Name);
+                onClosePopup();
+              }}>
+              {t("SpawnListShort", { count: upcomingSpawnCount })}
+            </Button>
+          )}
+        </ButtonGroup>
 
-        {WikiLinks[station.Name] && (
-          <Button
-            fullWidth
-            variant="solid"
-            color="neutral"
-            component="a"
-            href={WikiLinks[station.Name]}
-            target="_blank"
-            sx={{
-              textTransform: "none",
-              color: (theme) => theme.palette.text.primary + " !important",
-            }}
-            rel="noopener noreferrer">
-            {t("WikiLink")}
-          </Button>
+        {wikiUrl && (
+          <ButtonGroup variant="solid" buttonFlex={1} sx={GROUP_SX}>
+            {trackLayouts && (
+              <Button
+                startDecorator={<ImageIcon />}
+                sx={BUTTON_COLORS.trackLayouts}
+                onClick={() => setTrackLayoutsOpen(true)}>
+                {t("TrackLayouts")}
+              </Button>
+            )}
+            <Button
+              component="a"
+              startDecorator={<BookOpenIcon />}
+              href={wikiUrl}
+              target="_blank"
+              sx={{ ...BUTTON_COLORS.wiki, textTransform: "none" }}
+              rel="noopener noreferrer">
+              {t("WikiLink")}
+            </Button>
+          </ButtonGroup>
         )}
       </Stack>
+      {wikiUrl && trackLayouts && trackLayoutsOpen && (
+        <WikiTrackLayouts
+          stationName={station.Name}
+          wikiUrl={wikiUrl}
+          tabs={trackLayouts}
+          onClose={() => setTrackLayoutsOpen(false)}
+        />
+      )}
       {/* Station Layout Modal */}
       <Modal
         hideBackdrop
