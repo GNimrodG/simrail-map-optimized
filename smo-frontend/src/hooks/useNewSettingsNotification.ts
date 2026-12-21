@@ -1,7 +1,7 @@
 import { useLocalStorage } from "@mantine/hooks";
 import { useState } from "react";
-import { getCookieConsentValue } from "react-cookie-consent";
 
+import { ERROR_REPORTING_PURPOSE, hasConsent } from "../utils/consent";
 import { ALL_SETTINGS_KEYS } from "./useSetting";
 
 const STORAGE_KEY = "settings-seen-keys";
@@ -21,9 +21,8 @@ export function useNewSettingsNotification() {
   const markAsSeen = () => {
     setDismissed(true);
 
-    // Only store in localStorage if cookies are accepted
-    const cookiesAccepted = getCookieConsentValue("smo_data_unknown_gdpr_consent") === "true";
-    if (!cookiesAccepted) {
+    // Only store in localStorage if the visitor accepted the cookies (error reporting in the consent dialog)
+    if (!hasConsent(ERROR_REPORTING_PURPOSE)) {
       return;
     }
 

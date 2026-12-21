@@ -12,6 +12,7 @@ import Control from "react-leaflet-custom-control";
 import useBehaviorSubj from "../hooks/useBehaviorSubj";
 import { useSetting } from "../hooks/useSetting";
 import { lazyChunk } from "../utils/chunk-reload";
+import { canOpenConsentSettings } from "../utils/consent";
 import { dataProvider } from "../utils/data-manager";
 import { goToSignal } from "../utils/geom-utils";
 import MapLinesContext from "../utils/map-lines-context";
@@ -144,6 +145,8 @@ const MainMap: FunctionComponent = () => {
         // eslint-disable-next-line @typescript-eslint/no-explicit-any
         (globalThis as any).feedback && `<a onclick="globalThis.feedback()" href="#">${t("BugReport")}</a>`,
         `<a href="/privacy-policy.html" target="_blank">${t("PrivacyPolicy.Title")}</a>`,
+        canOpenConsentSettings() &&
+          `<a onclick="globalThis.zaraz.showConsentModal(); return false" href="#">${t("PrivacyPolicy.CookieSettings")}</a>`,
         'This website is not affiliated with the <a href="https://simrail.eu" target="_blank">SimRail</a> team.',
       ]
         .filter(Boolean)

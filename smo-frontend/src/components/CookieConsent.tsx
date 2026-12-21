@@ -1,11 +1,8 @@
-import { Button } from "@mui/joy";
-import { useTheme } from "@mui/joy/styles";
 import { type FunctionComponent, useEffect } from "react";
-import ReactCookieConsent, { getCookieConsentValue } from "react-cookie-consent";
-import { Trans, useTranslation } from "react-i18next";
 
 import i18n from "../i18n";
 import { isReloadingForNewBuild } from "../utils/chunk-reload";
+import { ERROR_REPORTING_PURPOSE, hasConsent, onConsentChange, removeLegacyConsentCookie } from "../utils/consent";
 import { isSentryLoaded$ } from "../utils/data-manager";
 import { reportUsageSnapshot } from "../utils/usage-stats";
 import { VERSION } from "../version";
@@ -89,51 +86,20 @@ function initializeSentry() {
   });
 }
 
+/** Loads Sentry once the visitor allows error reporting in the consent dialog (on load or when they change it) */
 const CookieConsent: FunctionComponent = () => {
-  const theme = useTheme();
-  const { t } = useTranslation();
-
   useEffect(() => {
-    if (getCookieConsentValue("smo_data_unknown_gdpr_consent") === "true") {
-      initializeSentry();
-    }
+    removeLegacyConsentCookie();
+
+    const update = () => {
+      if (hasConsent(ERROR_REPORTING_PURPOSE)) initializeSentry();
+    };
+
+    update();
+    return onConsentChange(update);
   }, []);
 
-  return (
-    <ReactCookieConsent
-      disableStyles
-      buttonText={t("PrivacyPolicy.AcceptButton")}
-      declineButtonText={t("PrivacyPolicy.DeclineButton")}
-      enableDeclineButton
-      cookieName="smo_data_unknown_gdpr_consent"
-      style={{
-        background: theme.palette.background.level2,
-        zIndex: 1000,
-        position: "fixed",
-        bottom: 0,
-        width: "100%",
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "center",
-        gap: theme.spacing(2),
-        paddingTop: theme.spacing(1),
-        paddingLeft: theme.spacing(1),
-        paddingRight: theme.spacing(1),
-        paddingBottom: theme.spacing(3),
-      }}
-      ButtonComponent={Button}
-      customButtonProps={{ color: "success" }}
-      customDeclineButtonProps={{ color: "danger", sx: { mr: 1 } }}
-      onAccept={initializeSentry}>
-      <Trans
-        i18nKey="PrivacyPolicy.Description"
-        components={[
-          <a key="privacy-policy-link" href="/privacy-policy.html" style={{ color: theme.palette.primary.plainColor }}>
-            privacy policy
-          </a>,
-        ]}></Trans>
-    </ReactCookieConsent>
-  );
+  return null;
 };
 
 export default CookieConsent;

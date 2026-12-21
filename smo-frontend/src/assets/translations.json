@@ -546,9 +546,7 @@
       },
       "PrivacyPolicy": {
         "Title": "Privacy Policy",
-        "Description": "This website uses cookies and third-party services to ensure the best user experience and for analytics. See our <0>privacy policy</0> for more information.",
-        "AcceptButton": "Accept",
-        "DeclineButton": "Decline"
+        "CookieSettings": "Cookie settings"
       },
       "CrossingSignMarker": {
         "W6": "W6: sound the horn (Rp1)",
@@ -1115,9 +1113,7 @@
       },
       "PrivacyPolicy": {
         "Title": "Datenschutzrichtlinie",
-        "Description": "Diese Website verwendet Cookies und Drittanbieterdienste, um die beste Benutzererfahrung zu gewährleisten und für Analysen. Weitere Informationen finden Sie in unserer <0>Datenschutzrichtlinie</0>.",
-        "AcceptButton": "Akzeptieren",
-        "DeclineButton": "Ablehnen"
+        "CookieSettings": "Cookie-Einstellungen"
       },
       "CrossingSignMarker": {
         "W6": "W6: Achtungssignal (Rp1) geben",
@@ -1688,9 +1684,7 @@
       },
       "PrivacyPolicy": {
         "Title": "Adatvédelmi irányelvek",
-        "Description": "Ez a weboldal sütiket és harmadik fél szolgáltatásokat használ a legjobb felhasználói élmény biztosítása és elemzés céljából. További információkért olvassa el <0>adatvédelmi irányelveinket</0>.",
-        "AcceptButton": "Elfogadom",
-        "DeclineButton": "Elutasítom"
+        "CookieSettings": "Sütibeállítások"
       },
       "CrossingSignMarker": {
         "W6": "W6: adjon „Vigyázz” hangjelzést (Rp1)",
@@ -2259,9 +2253,7 @@
       },
       "PrivacyPolicy": {
         "Title": "Gizlilik Politikası",
-        "Description": "Bu web sitesi, en iyi kullanıcı deneyimini sağlamak ve analiz yapmak için çerezler ve üçüncü taraf hizmetleri kullanır. Daha fazla bilgi için <0>gizlilik politikamızı</0> okuyun.",
-        "AcceptButton": "Kabul Et",
-        "DeclineButton": "Reddet"
+        "CookieSettings": "Çerez ayarları"
       },
       "CrossingSignMarker": {
         "W6": "W6: \"Dikkat\" sesli işaretini verin (Rp1)",
@@ -2827,9 +2819,7 @@
       },
       "PrivacyPolicy": {
         "Title": "Polityka Prywatności",
-        "Description": "Ta strona internetowa używa plików cookie i usług stron trzecich, aby zapewnić najlepsze wrażenia użytkownika i analizować ruch. Przeczytaj naszą <0>politykę prywatności</0>, aby uzyskać więcej informacji.",
-        "AcceptButton": "Akceptuję",
-        "DeclineButton": "Odrzucam"
+        "CookieSettings": "Ustawienia plików cookie"
       },
       "CrossingSignMarker": {
         "W6": "W6: podać sygnał „Baczność” (Rp1)",
@@ -3395,9 +3385,7 @@
       },
       "PrivacyPolicy": {
         "Title": "Политика конфиденциальности",
-        "Description": "Этот веб-сайт использует файлы cookie и сторонние сервисы для обеспечения наилучшего пользовательского опыта и аналитики. См. нашу <0>политику конфиденциальности</0> для получения дополнительной информации.",
-        "AcceptButton": "Принять",
-        "DeclineButton": "Отклонить"
+        "CookieSettings": "Настройки cookie"
       },
       "CrossingSignMarker": {
         "W6": "W6: подать сигнал «Внимание» (Rp1)",
@@ -3963,9 +3951,7 @@
       },
       "PrivacyPolicy": {
         "Title": "Політика конфіденційності",
-        "Description": "Цей веб-сайт використовує файли cookie та сторонні сервіси для забезпечення найкращого користувацького досвіду та аналітики. Дивіться нашу <0>політику конфіденційності</0> для отримання додаткової інформації.",
-        "AcceptButton": "Прийняти",
-        "DeclineButton": "Відхилити"
+        "CookieSettings": "Налаштування cookie"
       },
       "CrossingSignMarker": {
         "W6": "W6: подати сигнал «Увага» (Rp1)",
