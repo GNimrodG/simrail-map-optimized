@@ -19,7 +19,7 @@ const HEIGHT = 32; // px, the strip's height: every train at the same scale, a l
 const SCALE = HEIGHT / PICTURE_HEIGHT; // px per metre
 
 function cargoName(vehicle: string) {
-  const cargo = afterFirst(vehicle, "@");
+  const cargo = afterFirst(vehicle, "@")?.trim(); // (the game sometimes sends a trailing space)
   return cargo ? ` - ${cargo.replaceAll("_", " ").replace(/([a-z])([A-Z])/g, "$1 $2")}` : "";
 }
 

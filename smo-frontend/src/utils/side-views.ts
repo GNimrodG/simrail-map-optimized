@@ -38,7 +38,7 @@ export function sideViewNames(vehicle: string): string[] {
     .replace(/:[A-Z][A-Za-z_]*(:[\d.]+)?(@.+)?$/, "") // brake mode, load and cargo (":R", ":P:0", ":RR_Mg", ":G:35.8@WoodLogs")
     .replace(" Variant", "");
   const full = vehicle.includes("/80s/") && !name.endsWith(" 80s") ? `${name} 80s` : name;
-  const cargo = afterFirst(vehicle, "@");
+  const cargo = afterFirst(vehicle, "@")?.trim(); // (the game sometimes sends a trailing space)
   const type = name.split(/[_ :]/)[0];
   return [...new Set([...(cargo ? [`${full}@${cargo}`] : []), full, type, type.split("-")[0]])];
 }

@@ -20,7 +20,7 @@ export function getThumbnailUrl(vehicle: string): string {
  */
 export function getThumbnailUrls(vehicle: string): string[] {
   const url = getThumbnailUrl(vehicle);
-  const cargo = afterFirst(vehicle, "@");
+  const cargo = afterFirst(vehicle, "@")?.trim(); // (the game sometimes sends a trailing space)
   const type = afterLast(vehicle, "/").split(/[_ :]/)[0];
   const urls = [url, `/assets/thumbnails/vehicles/${type}.webp`];
   if (cargo) {
