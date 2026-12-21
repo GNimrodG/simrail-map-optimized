@@ -35,7 +35,7 @@ export function loadSideViews(): Promise<Manifest> {
  */
 export function sideViewNames(vehicle: string): string[] {
   const name = afterLast(vehicle, "/")
-    .replace(/:[A-Z]+(:[\d.]+)?(@.+)?$/, "") // brake mode, load and cargo (":R", ":P:0", ":G:35.8@WoodLogs")
+    .replace(/:[A-Z][A-Za-z_]*(:[\d.]+)?(@.+)?$/, "") // brake mode, load and cargo (":R", ":P:0", ":RR_Mg", ":G:35.8@WoodLogs")
     .replace(" Variant", "");
   const full = vehicle.includes("/80s/") && !name.endsWith(" 80s") ? `${name} 80s` : name;
   const cargo = afterFirst(vehicle, "@");

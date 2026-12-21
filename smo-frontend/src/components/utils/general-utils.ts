@@ -6,7 +6,7 @@ import { afterFirst, afterLast, beforeFirst } from "../../utils/text";
  */
 export function getThumbnailUrl(vehicle: string): string {
   const name = afterLast(vehicle, "/")
-    .replace(/:[A-Z]+(:[\d.]+)?(@.+)?$/, "") // brake mode, load and cargo (":R", ":P:0", ":GP:0", ":G:35.8@WoodLogs")
+    .replace(/:[A-Z][A-Za-z_]*(:[\d.]+)?(@.+)?$/, "") // brake mode, load and cargo (":R", ":P:0", ":GP:0", ":RR_Mg", ":G:35.8@WoodLogs")
     .replace(" Variant", "")
     .replace(/^ED250.+$/, "ED250-018");
   // the coaches in their 1980s livery are separate models ("11xa/80s/111A_… Variant", sometimes "… Variant 80s")
