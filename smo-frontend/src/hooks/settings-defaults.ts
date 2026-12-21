@@ -24,6 +24,8 @@ export const SETTINGS = {
   railwayLayerProvider: "railmap" as RailwayLayerProvider,
   disableSlidingMarkers: false,
   showTrainHeadings: true,
+  /** Bot trains' markers show their leading locomotive or unit from the front instead of the robot */
+  showLocomotivesInMarkers: false,
   layerOpacities: {
     "orm-infra": 1,
     "orm-maxspeed": 1,

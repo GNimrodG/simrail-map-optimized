@@ -71,6 +71,10 @@
           "Label": "Show train headings",
           "Description": "Show an arrow on train markers pointing in their direction of travel."
         },
+        "showLocomotivesInMarkers": {
+          "Label": "Show locomotives in train markers",
+          "Description": "Bot trains' markers show the front of their leading locomotive or unit instead of the robot icon."
+        },
         "rotateSignalIcons": {
           "Label": "Rotate signal icons to their real orientation",
           "Description": "The top of a signal icon points in the direction of travel the signal applies to. Turn it off for north-aligned icons."
@@ -636,6 +640,10 @@
         "showTrainHeadings": {
           "Label": "Fahrtrichtung der Züge anzeigen",
           "Description": "Zeigt einen Pfeil an den Zugmarkierungen, der in die Fahrtrichtung zeigt."
+        },
+        "showLocomotivesInMarkers": {
+          "Label": "Lokomotiven in den Zugmarkierungen anzeigen",
+          "Description": "Die Markierungen der Bot-Züge zeigen die Front ihrer führenden Lokomotive oder ihres Triebzugs statt des Roboter-Symbols."
         },
         "rotateSignalIcons": {
           "Label": "Signalsymbole nach ihrer echten Ausrichtung drehen",
@@ -1203,6 +1211,10 @@
         "showTrainHeadings": {
           "Label": "Vonatok haladási irányának mutatása",
           "Description": "Nyíl megjelenítése a vonatjelölőkön, amely a haladási irányba mutat."
+        },
+        "showLocomotivesInMarkers": {
+          "Label": "Mozdonyok mutatása a vonatjelölőkön",
+          "Description": "A botok vonatainak jelölői a robot ikon helyett az első mozdony vagy motorvonat elejét mutatják."
         },
         "rotateSignalIcons": {
           "Label": "Jelzőikonok forgatása a valós irányukba",
@@ -1775,6 +1787,10 @@
           "Label": "Tren yönlerini göster",
           "Description": "Tren işaretçilerinde hareket yönünü gösteren bir ok gösterin."
         },
+        "showLocomotivesInMarkers": {
+          "Label": "Tren işaretçilerinde lokomotifleri göster",
+          "Description": "Bot trenlerin işaretçileri, robot simgesi yerine öndeki lokomotifin veya dizinin önünü gösterir."
+        },
         "rotateSignalIcons": {
           "Label": "Sinyal simgelerini gerçek yönlerine döndür",
           "Description": "Sinyal simgesinin üstü, sinyalin geçerli olduğu seyir yönünü gösterir. Kuzeye hizalı simgeler için kapatın."
@@ -2344,6 +2360,10 @@
           "Label": "Pokaż kierunek jazdy pociągów",
           "Description": "Wyświetla strzałkę na markerach pociągów, wskazującą kierunek jazdy."
         },
+        "showLocomotivesInMarkers": {
+          "Label": "Pokaż lokomotywy na markerach pociągów",
+          "Description": "Markery pociągów botów pokazują przód lokomotywy lub zespołu trakcyjnego na czele zamiast ikony robota."
+        },
         "rotateSignalIcons": {
           "Label": "Obracaj ikony sygnalizatorów zgodnie z ich rzeczywistym ustawieniem",
           "Description": "Góra ikony sygnalizatora wskazuje kierunek jazdy, którego dotyczy sygnalizator. Wyłącz, aby ikony były skierowane na północ."
@@ -2910,6 +2930,10 @@
           "Label": "Показывать направление движения поездов",
           "Description": "Показывать стрелку на маркерах поездов, указывающую направление движения."
         },
+        "showLocomotivesInMarkers": {
+          "Label": "Показывать локомотивы на маркерах поездов",
+          "Description": "Маркеры поездов ботов показывают переднюю часть головного локомотива или моторвагонного поезда вместо значка робота."
+        },
         "rotateSignalIcons": {
           "Label": "Поворачивать значки светофоров по их реальной ориентации",
           "Description": "Верх значка светофора указывает направление движения, к которому относится светофор. Отключите для значков, ориентированных на север."
@@ -3475,6 +3499,10 @@
         "showTrainHeadings": {
           "Label": "Показувати напрямок руху поїздів",
           "Description": "Показувати стрілку на маркерах поїздів, що вказує напрямок руху."
+        },
+        "showLocomotivesInMarkers": {
+          "Label": "Показувати локомотиви на маркерах поїздів",
+          "Description": "Маркери поїздів ботів показують передню частину головного локомотива або моторвагонного поїзда замість значка робота."
         },
         "rotateSignalIcons": {
           "Label": "Повертати значки світлофорів за їхньою реальною орієнтацією",

@@ -145,6 +145,16 @@
   height: 100%;
 }
 
+/* a bot train's leading vehicle from the front: fills the circle (on a light backdrop, the trains are mostly dark) */
+.icon.bot.front-view {
+  padding: 0;
+  background-color: var(--joy-palette-neutral-100);
+}
+
+.icon.bot.front-view img {
+  object-fit: cover;
+}
+
 .icon.bot svg {
   fill: var(--joy-palette-text-primary);
 }

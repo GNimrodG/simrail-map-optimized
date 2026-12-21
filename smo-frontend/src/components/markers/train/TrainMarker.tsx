@@ -5,6 +5,7 @@ import { Marker, Popup, useMap } from "react-leaflet";
 import { useIsDocumentFocused } from "../../../hooks/useIsDocumentFocused";
 import { useProfileData } from "../../../hooks/useProfileData";
 import { useSetting } from "../../../hooks/useSetting";
+import { useFrontView } from "../../../utils/front-views";
 import { getTargetZoom } from "../../../utils/leaflet-zoom";
 import SelectedTrainContext from "../../../utils/selected-train-context";
 import { Train } from "../../../utils/types";
@@ -29,6 +30,7 @@ function getIcon(
   inBorderStationArea: boolean,
   isSelected: boolean,
   avatar?: string,
+  frontView?: string | null,
 ) {
   if (avatar) {
     return new DivIcon({
@@ -42,12 +44,12 @@ function getIcon(
   }
 
   return new DivIcon({
-    html: `${BotIcon}<span class="tooltip">${trainNo}</span>${HEADING_ARROW}`,
+    html: `${frontView ? `<img src="${frontView}" alt="" />` : BotIcon}<span class="tooltip">${trainNo}</span>${HEADING_ARROW}`,
     iconSize: [40, 40],
     popupAnchor: [0, -20],
-    className: `icon train bot ${colorClass} ${inBorderStationArea ? "non-playable" : ""} ${
-      isSelected ? "selected" : ""
-    }`,
+    className: `icon train bot ${frontView ? "front-view" : ""} ${colorClass} ${
+      inBorderStationArea ? "non-playable" : ""
+    } ${isSelected ? "selected" : ""}`,
   });
 }
 
@@ -61,6 +63,7 @@ const TrainMarker: FunctionComponent<TrainMarkerProps> = ({ train, layerId }) =>
   const [showTrainHeadings] = useSetting("showTrainHeadings");
   const [reduceBackgroundUpdates] = useSetting("reduceBackgroundUpdates");
   const [layerOpacities] = useSetting("layerOpacities");
+  const [showFrontViews] = useSetting("showLocomotivesInMarkers");
   const opacity = layerOpacities[layerId] ?? layerOpacities.trains ?? 1;
 
   const trainMarkerColor = useMemo(() => getColorTrainMarker(train.TrainData.Velocity), [train.TrainData.Velocity]);
@@ -76,9 +79,12 @@ const TrainMarker: FunctionComponent<TrainMarkerProps> = ({ train, layerId }) =>
   );
 
   const avatar = userData?.Avatar || userData?.PersonaName || train.TrainData.ControlledByXboxID || undefined;
+  // the leading vehicle's front instead of the robot (players keep their avatars)
+  const frontView = useFrontView(train.Vehicles[0], showFrontViews && !avatar);
   const icon = useMemo(
-    () => getIcon(train.TrainNoLocal, trainMarkerColor, train.TrainData.InBorderStationArea, isSelected, avatar),
-    [train.TrainNoLocal, trainMarkerColor, train.TrainData.InBorderStationArea, isSelected, avatar],
+    () =>
+      getIcon(train.TrainNoLocal, trainMarkerColor, train.TrainData.InBorderStationArea, isSelected, avatar, frontView),
+    [train.TrainNoLocal, trainMarkerColor, train.TrainData.InBorderStationArea, isSelected, avatar, frontView],
   );
 
   useEffect(() => {

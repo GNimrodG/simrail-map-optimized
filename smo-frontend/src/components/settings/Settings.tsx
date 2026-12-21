@@ -92,6 +92,7 @@ const Settings: FunctionComponent = () => {
           <SettingCheckbox settingKey="useAltTracking" />
           <SettingCheckbox settingKey="disableSlidingMarkers" />
           <SettingCheckbox settingKey="showTrainHeadings" />
+          <SettingCheckbox settingKey="showLocomotivesInMarkers" />
           <SettingCheckbox settingKey="rotateSignalIcons" />
           <SettingCheckbox settingKey="whistleSignWarnings" />
           <SettingCheckbox settingKey="disableLowSpeedWarning" />
