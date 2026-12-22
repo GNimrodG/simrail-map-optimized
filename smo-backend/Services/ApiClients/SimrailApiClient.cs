@@ -86,13 +86,15 @@ public sealed class SimrailApiClient : IDisposable
     /// <param name="logger">The logger instance for logging API operations and errors.</param>
     /// <param name="maxRetries">The maximum number of retry attempts for failed requests. Default is 3.</param>
     /// <param name="baseRetryDelay">The base delay between retry attempts. Default is 2 seconds. Uses exponential backoff.</param>
-    public SimrailApiClient(ILogger<SimrailApiClient> logger, int maxRetries = 3, TimeSpan? baseRetryDelay = null)
+    /// <param name="httpHandler">The handler that sends the requests. Default is a new <see cref="HttpClientHandler" />.</param>
+    public SimrailApiClient(ILogger<SimrailApiClient> logger, int maxRetries = 3, TimeSpan? baseRetryDelay = null,
+        HttpMessageHandler? httpHandler = null)
     {
         _logger = logger;
         _maxRetries = maxRetries;
         _baseRetryDelay = baseRetryDelay ?? TimeSpan.FromSeconds(2);
 
-        _httpClient = new()
+        _httpClient = new(httpHandler ?? new HttpClientHandler())
         {
             Timeout = TimeSpan.FromSeconds(30) // Set reasonable timeout
         };
@@ -358,7 +360,7 @@ public sealed class SimrailApiClient : IDisposable
     /// <param name="stoppingToken">The cancellation token to observe.</param>
     /// <returns>A tuple containing the server time in unix epoch format and the response date.</returns>
     /// <exception cref="SimrailApiErrorException">Thrown when the API returns an error status code.</exception>
-    /// <exception cref="SimrailApiParseException">Thrown when the response cannot be parsed as a long or the Date header is missing.</exception>
+    /// <exception cref="SimrailApiParseException">Thrown when the response isn't a valid time (the API answers -1 at times) or the Date header is missing.</exception>
     public async Task<(long time, DateTime date)> GetTimeAsync(string serverCode, CancellationToken stoppingToken)
     {
         using var response = await ExecuteWithRetryAsync(
@@ -378,6 +380,10 @@ public sealed class SimrailApiClient : IDisposable
 
         if (!long.TryParse(content, out var time))
             throw new SimrailApiParseException($"Failed to parse time response as long: '{content}'");
+
+        // the API answers -1 at times, with a success status: used as a time it would be 1970
+        if (time <= 0)
+            throw new SimrailApiParseException($"Invalid server time: '{content}'");
 
         return !response.Headers.Date.HasValue
             ? throw new SimrailApiParseException("Response Date header is missing")

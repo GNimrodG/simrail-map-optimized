@@ -6,6 +6,8 @@
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
         <IsPackable>false</IsPackable>
+        <!-- the package would copy an AI skill file into the repository on every build -->
+        <FluentAssertionsSkill>false</FluentAssertionsSkill>
     </PropertyGroup>
 
     <ItemGroup>
