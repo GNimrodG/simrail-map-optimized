@@ -70,6 +70,33 @@ public class BaseServerDataServiceTests
     }
 
     [Fact]
+    public void ServerListUpdate_FetchesMissingServers_ExceptSwitchedOffOnes()
+    {
+        var fetched = new System.Collections.Concurrent.ConcurrentQueue<string>();
+        using var done = new ManualResetEventSlim();
+        var sut = new FakeService(CreateServers(), code =>
+        {
+            fetched.Enqueue(code);
+            return $"new-{code}";
+        });
+        SetData(sut, typeof(BaseDataService<Dictionary<string, string>>),
+            new Dictionary<string, string> { ["en1"] = "old-en1" });
+        sut.PerServerDataReceived += _ => done.Set();
+
+        static ServerStatus Server(string code, bool isActive) =>
+            new() { ServerCode = code, ServerName = code, ServerRegion = "EU", IsActive = isActive };
+
+        // the switched off one comes first, so it would be fetched before (or with) the active one
+        typeof(BaseServerDataService<string>)
+            .GetMethod("OnServerDataReceived", BindingFlags.NonPublic | BindingFlags.Instance)!
+            .Invoke(sut, [new[] { Server("int9", false), Server("en1", true), Server("pl1", true) }]);
+
+        done.Wait(TimeSpan.FromSeconds(5)).Should().BeTrue();
+        SpinWait.SpinUntil(() => fetched.Count > 1, 200);
+        fetched.Should().Equal("pl1");
+    }
+
+    [Fact]
     public async Task AllServersFailing_ReturnsNull_SoTheRunIsSkipped()
     {
         var sut = new FakeService(CreateServers("en1", "pl1"),

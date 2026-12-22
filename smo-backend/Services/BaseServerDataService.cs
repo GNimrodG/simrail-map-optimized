@@ -45,7 +45,8 @@ public abstract class BaseServerDataService<T>(
 
             var tasks = new List<Task>();
 
-            foreach (var serverCode in data.Select(server => server.ServerCode))
+            // servers that are switched off may have no valid data (their time is -1), so they'd be retried on every update
+            foreach (var serverCode in data.Where(server => server.IsActive).Select(server => server.ServerCode))
             {
                 if (Data.ContainsKey(serverCode)) continue;
 
