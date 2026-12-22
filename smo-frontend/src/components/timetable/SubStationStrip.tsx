@@ -36,7 +36,18 @@ const SubStationItem: FunctionComponent<{ item: SubStationEntry; passed: boolean
         size="sm"
         variant={stops ? "soft" : "plain"}
         color={stops ? "primary" : "neutral"}
-        slotProps={{ label: { sx: { display: "flex", flexWrap: "wrap", alignItems: "center", columnGap: 0.75 } } }}
+        slotProps={{
+          label: {
+            sx: {
+              "display": "flex",
+              "flexWrap": "wrap",
+              "alignItems": "center",
+              "columnGap": 0.75,
+              // the outlined PH/PT has a negative margin, the label would cut off its border
+              "& .MuiTypography-root": { mx: 0 },
+            },
+          },
+        }}
         sx={{
           // wraps instead of widening the list on narrow screens
           maxWidth: "100%",
