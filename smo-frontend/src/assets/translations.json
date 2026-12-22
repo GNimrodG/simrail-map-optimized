@@ -130,6 +130,7 @@
         "autoZoom": {
           "Label": "Auto-Zoom (Beta)"
         },
+        "ResetToDefault": "Reset to default",
         "autoZoomLimits": {
           "Label": "Auto-Zoom Limits",
           "Description": "Controls how many objects are needed to trigger auto-zoom. If the two values are too close, the map will start zooming in and out frequently."
@@ -709,6 +710,7 @@
         "autoZoom": {
           "Label": "Auto-Zoom (Beta)"
         },
+        "ResetToDefault": "Auf Standard zurücksetzen",
         "autoZoomLimits": {
           "Label": "Auto-Zoom-Grenzen",
           "Description": "Steuerung, wie viele Objekte benötigt werden, um den Auto-Zoom auszulösen. Wenn die beiden Werte zu nah beieinander liegen, wird die Karte häufig ein- und auszoomen."
@@ -1289,6 +1291,7 @@
         "autoZoom": {
           "Label": "Automatikus nagyítás (Beta)"
         },
+        "ResetToDefault": "Alaphelyzet",
         "autoZoomLimits": {
           "Label": "Automatikus nagyítás korlátai",
           "Description": "Szabályozza, hogy hány objektum szükséges az automatikus nagyításhoz. Ha a két érték túl közel van egymáshoz, a térkép gyakran nagyít és kicsinyít."
@@ -1873,6 +1876,7 @@
         "autoZoom": {
           "Label": "Otomatik Yakınlaştır (Beta)"
         },
+        "ResetToDefault": "Varsayılana sıfırla",
         "autoZoomLimits": {
           "Label": "Otomatik Yakınlaştırma Sınırları",
           "Description": "Otomatik yakınlaştırmanın tetiklenmesi için kaç nesne gerektiğini kontrol eder. İki değer birbirine çok yakınsa, harita sık sık yakınlaşıp uzaklaşmaya başlar."
@@ -2455,6 +2459,7 @@
         "autoZoom": {
           "Label": "Automatyczne przybliżanie (Beta)"
         },
+        "ResetToDefault": "Resetuj",
         "autoZoomLimits": {
           "Label": "Limity automatycznego przybliżania",
           "Description": "Kontroluje, ile obiektów jest wymaganych do automatycznego przybliżenia. Jeśli oba wartości są zbyt blisko siebie, mapa często przybliża i oddala."
@@ -3034,6 +3039,7 @@
         "autoZoom": {
           "Label": "Авто-масштаб (Бета)"
         },
+        "ResetToDefault": "Сбросить по умолчанию",
         "autoZoomLimits": {
           "Label": "Пределы авто-масштаба",
           "Description": "Управляет количеством объектов, необходимых для запуска авто-масштаба. Если два значения слишком близки, карта начнёт часто масштабироваться."
@@ -3613,6 +3619,7 @@
         "autoZoom": {
           "Label": "Авто-масштаб (Бета)"
         },
+        "ResetToDefault": "Скинути до типових",
         "autoZoomLimits": {
           "Label": "Межі авто-масштабу",
           "Description": "Керує кількістю об'єктів, необхідних для запуску авто-масштабу. Якщо два значення занадто близькі, карта почне часто масштабуватися."

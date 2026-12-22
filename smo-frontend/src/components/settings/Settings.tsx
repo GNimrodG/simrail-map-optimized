@@ -98,7 +98,7 @@ const Settings: FunctionComponent = () => {
           <SettingCheckbox settingKey="disableLowSpeedWarning" />
           <SettingCheckbox settingKey="disableServerRestartWarning" />
           <SettingCheckbox settingKey="reduceBackgroundUpdates" />
-          <SettingSlider settingKey="autoZoomLimits" min={100} max={300} step={1} minDistance={20} />
+          <SettingSlider settingKey="autoZoomLimits" min={100} max={300} step={1} minDistance={20} resettable />
           <SettingCheckbox settingKey="translateStationNames" />
         </Stack>
       </Stack>
