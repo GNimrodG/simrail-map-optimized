@@ -72,6 +72,7 @@ const StationMarker: FunctionComponent<StationMarkerProps> = ({ station, layerId
             station={station}
             userData={userData}
             onClosePopup={() => markerRef.current?.closePopup()}
+            onContentChange={() => markerRef.current?.getPopup()?.update()}
             stationOsmData={osmData}
           />
         )}

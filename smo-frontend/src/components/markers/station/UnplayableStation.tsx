@@ -48,6 +48,7 @@ const UnplayableStation: FunctionComponent<UnplayableStationProps> = ({ station 
             station={station}
             userData={null}
             onClosePopup={() => markerRef.current?.closePopup()}
+            onContentChange={() => markerRef.current?.getPopup()?.update()}
             stationOsmData={osmData}
           />
         )}

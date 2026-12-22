@@ -15,7 +15,16 @@ import Tabs from "@mui/joy/Tabs";
 import Tooltip from "@mui/joy/Tooltip";
 import Typography from "@mui/joy/Typography";
 import L from "leaflet";
-import { type FunctionComponent, Suspense, useCallback, useContext, useMemo, useState, useTransition } from "react";
+import {
+  type FunctionComponent,
+  Suspense,
+  useCallback,
+  useContext,
+  useLayoutEffect,
+  useMemo,
+  useState,
+  useTransition,
+} from "react";
 import { Trans, useTranslation } from "react-i18next";
 import { useMap } from "react-leaflet";
 
@@ -64,6 +73,8 @@ export interface StationMarkerPopupProps {
   station: Station;
   userData: UserProfileResponse | null;
   onClosePopup: () => void;
+  /** Has to measure the popup again: Leaflet only sizes it to the content it opens with */
+  onContentChange: () => void;
   stationOsmData: OsmTagged | null;
 }
 
@@ -93,6 +104,7 @@ const StationMarkerPopup: FunctionComponent<StationMarkerPopupProps> = ({
   station,
   userData,
   onClosePopup,
+  onContentChange,
   stationOsmData,
 }) => {
   const { t, i18n } = useTranslation("translation", { keyPrefix: "StationMarkerPopup" });
@@ -123,6 +135,9 @@ const StationMarkerPopup: FunctionComponent<StationMarkerPopupProps> = ({
         .length ?? 0
     );
   }, [spawnList, station.Name]);
+
+  // after every render: the spawn list, the timetable and the dispatcher's profile arrive after the popup opened
+  useLayoutEffect(() => onContentChange());
 
   const showStationArea = useCallback(() => {
     loadStationGeometry()
