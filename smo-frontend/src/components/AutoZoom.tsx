@@ -18,6 +18,12 @@ const MAX_STEP = 1;
 /** Steps smaller than this are skipped (the map snaps to 0.1 zoom levels anyway). */
 const MIN_STEP = 0.1;
 
+/** After a zoom, the limit that would zoom back is this much further away... */
+const REVERSE_MARGIN = 100;
+
+/** ...and returns to its place over this long. */
+const REVERSE_MARGIN_MS = 60_000;
+
 /** The fastest train speed (km/h) the importance below is scaled to. */
 const MAX_SPEED = 200;
 
@@ -28,6 +34,9 @@ const MAX_SPEED = 200;
  *
  * The zoom is computed towards the middle of the limits in one step (the visible amount grows with the area, so with
  * the square of the scale), instead of nudging it, which used to overshoot the limits and zoom in and out endlessly.
+ *
+ * That's only an estimate: around a station a small zoom can add or remove a whole group of signals, so that no zoom
+ * level fits the limits. The limit for zooming back is therefore widened for a while after each zoom.
  */
 const AutoZoomHandler = () => {
   const map = useMap();
@@ -44,6 +53,8 @@ const AutoZoomHandler = () => {
     let lastZoomEnd = 0;
     const onZoomEnd = () => (lastZoomEnd = performance.now());
     map.on("zoomend", onZoomEnd);
+
+    let lastAutoZoom = { direction: 0, at: -Infinity };
 
     const check = () => {
       if (isZooming(map) || performance.now() - lastZoomEnd < SETTLE_MS) return;
@@ -67,7 +78,11 @@ const AutoZoomHandler = () => {
       const visible = visibleTrains * 4 + visibleStations * 4 + visibleSignals;
       const total = visible + slowness;
       const [low, high] = autoZoomLimits;
-      if (total >= low && total <= high) return;
+      const sinceAutoZoom = performance.now() - lastAutoZoom.at;
+      const margin = REVERSE_MARGIN * Math.max(1 - sinceAutoZoom / REVERSE_MARGIN_MS, 0);
+      const zoomOutBelow = lastAutoZoom.direction > 0 ? low - margin : low;
+      const zoomInAbove = lastAutoZoom.direction < 0 ? high + margin : high;
+      if (total >= zoomOutBelow && total <= zoomInAbove) return;
 
       // the visible amount that puts the total in the middle of the limits
       const wanted = Math.max((low + high) / 2 - slowness, 1);
@@ -77,7 +92,10 @@ const AutoZoomHandler = () => {
       if (Math.abs(clamped) < MIN_STEP) return;
 
       const zoom = Math.min(Math.max(getTargetZoom(map) + clamped, map.getMinZoom()), map.getMaxZoom());
-      if (zoom !== map.getZoom()) map.setZoom(zoom);
+      if (zoom === map.getZoom()) return;
+
+      lastAutoZoom = { direction: Math.sign(clamped), at: performance.now() };
+      map.setZoom(zoom);
     };
 
     const interval = setInterval(check, CHECK_INTERVAL_MS);
