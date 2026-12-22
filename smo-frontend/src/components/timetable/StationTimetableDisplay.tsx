@@ -66,6 +66,23 @@ function isTrainAtPrevStation(
   );
 }
 
+/**
+ * The two controlled stations (the main one and its sub-stations) the train is between: the last one it left and the
+ * next one, null when it isn't between two. The timetable index is the first point the train hasn't left yet.
+ */
+function getBetweenStations(
+  entry: SimplifiedTimtableEntry,
+  trainIndex: number | undefined,
+): EntryRenderState["betweenStations"] {
+  if (trainIndex === undefined || !entry.subStationEntries?.length) return null;
+
+  const points = [entry, ...entry.subStationEntries].sort((a, b) => a.index - b.index);
+  const from = points.findLast((point) => point.index < trainIndex);
+  const to = points.find((point) => point.index >= trainIndex);
+
+  return from && to ? { from: from.stationName, to: to.stationName } : null;
+}
+
 const StationTimetableDisplay: FunctionComponent<StationTimetableDisplayProps> = ({
   timetable,
   onClose,
@@ -199,24 +216,37 @@ const StationTimetableDisplay: FunctionComponent<StationTimetableDisplayProps> =
         (train.TrainData.VDDelayedTimetableIndex >= minIndex ||
           indexes.includes(train.TrainData.VDDelayedTimetableIndex));
 
+      const betweenStations = isInsideStation
+        ? null
+        : getBetweenStations(entry, train?.TrainData.VDDelayedTimetableIndex);
+
       const isCurrentStationTheNextStation =
-        isTrainAtPrevStation(train, entry, trainDelays) ||
-        (!!train?.TrainData.SignalInFront &&
-          train.TrainData.DistanceToSignalInFront >= 2000 &&
-          localStationNames.has(findStationForSignal(train.TrainData.SignalInFront.split("@")[0])?.Name ?? "") &&
-          train.TrainData.VDDelayedTimetableIndex < minIndex);
+        !betweenStations &&
+        (isTrainAtPrevStation(train, entry, trainDelays) ||
+          (!!train?.TrainData.SignalInFront &&
+            train.TrainData.DistanceToSignalInFront >= 2000 &&
+            localStationNames.has(findStationForSignal(train.TrainData.SignalInFront.split("@")[0])?.Name ?? "") &&
+            train.TrainData.VDDelayedTimetableIndex < minIndex));
       const isPrevStationTheNextStation =
+        !betweenStations &&
         !isCurrentStationTheNextStation &&
         train?.TrainData.VDDelayedTimetableIndex === entry.index - 1 &&
         !trainDelays?.[entry.index - 1];
 
+      // a train on its way to another controlled station isn't done here, even if it left the main one
       const past =
         !isInsideStation &&
+        !betweenStations &&
         ((departureDelay !== null && !isPredictedDelay) ||
           (train && train.TrainData.VDDelayedTimetableIndex > entry.index) ||
           (!train && passedBasedOnDepartureTime));
 
-      const delayed = !past && !isInsideStation && passedBasedOnDepartureTime && !!train;
+      const delayed =
+        !past &&
+        !isInsideStation &&
+        passedBasedOnDepartureTime &&
+        !!train &&
+        train.TrainData.VDDelayedTimetableIndex <= entry.index;
 
       const prevStations = entry.previousStation?.includes(",\n")
         ? entry.previousStation.split(",\n")
@@ -253,6 +283,7 @@ const StationTimetableDisplay: FunctionComponent<StationTimetableDisplayProps> =
         isInsideStation,
         isCurrentStationTheNextStation,
         isPrevStationTheNextStation,
+        betweenStations,
         past,
         delayed,
         prevStations,

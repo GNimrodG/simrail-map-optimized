@@ -23,7 +23,9 @@ import TimeDiffDisplay from "../utils/TimeDiffDisplay";
 import TimeDisplay from "../utils/TimeDisplay";
 import TrainTypeDisplay from "../utils/TrainTypeDisplay";
 import UnusualCargoDisplay from "../utils/UnusualCargoDisplay";
+import BetweenStationsChip from "./BetweenStationsChip";
 import type { EntryRenderState } from "./StationTimetableTableView";
+import SubStationStrip from "./SubStationStrip";
 import TrainTimetableModal from "./TrainTimetableModal";
 
 export interface StationTimetableCardsViewProps {
@@ -68,6 +70,7 @@ const StationTimetableCardsView: FunctionComponent<StationTimetableCardsViewProp
           isInsideStation,
           isCurrentStationTheNextStation,
           isPrevStationTheNextStation,
+          betweenStations,
           past,
           delayed,
           prevStations,
@@ -95,6 +98,7 @@ const StationTimetableCardsView: FunctionComponent<StationTimetableCardsViewProp
                 </Chip>,
               ]
             : []),
+          ...(betweenStations ? [<BetweenStationsChip key="status-between" stations={betweenStations} />] : []),
           ...(isPrevStationTheNextStation
             ? [
                 <Tooltip
@@ -420,6 +424,8 @@ const StationTimetableCardsView: FunctionComponent<StationTimetableCardsViewProp
                   )}
                 </Stack>
               </Stack>
+
+              <SubStationStrip entry={entry} trainIndex={train?.TrainData.VDDelayedTimetableIndex} past={past} />
 
               {(infoChips.length > 0 || scheduleDetails.length > 0) && <Divider />}
 

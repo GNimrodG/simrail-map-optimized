@@ -4,6 +4,16 @@ import UnplayableStations from "../assets/unplayable-stations.json";
 import { dataProvider } from "../utils/data-manager";
 import { SimplifiedTimtableEntry } from "../utils/types";
 
+/**
+ * The neighbouring stations to show: without the station's own sub-stations and the ignored ones, and without the
+ * stopping points unless nothing else is left.
+ */
+const filterNeighbours = (names: (string | null | undefined)[], ownStations: string[]): string => {
+  const outside = [...new Set(names)].filter((x): x is string => !!x && !ownStations.includes(x));
+  const dispatched = outside.filter((x) => UnplayableStations.some((station) => station.Name === x));
+  return (dispatched.length > 0 ? dispatched : outside).join(",\n");
+};
+
 const useStationTimetableEntries = (mainStation: string) => {
   // the last fetched timetable and the station it's for: the previous station's stays while the next one loads
   const [result, setResult] = useState<{ station: string; entries: SimplifiedTimtableEntry[] | null } | null>(null);
@@ -15,8 +25,13 @@ const useStationTimetableEntries = (mainStation: string) => {
   }, [mainStation]);
 
   const ignoredStations = useMemo(() => {
-    return UnplayableStations.find((station) => station.Name === mainStation)?.IgnoredStations || [];
-  }, [mainStation]);
+    // the sub-stations' too: the stopping points beyond a sub-station are only in its own list, without them the next
+    // station of a local train would be a stopping point
+    const ignored = UnplayableStations.filter(
+      (station) => station.Name === mainStation || subStations.includes(station.Name),
+    ).flatMap((station) => station.IgnoredStations ?? []);
+    return [...new Set(ignored)].filter((name) => name !== mainStation && !subStations.includes(name));
+  }, [mainStation, subStations]);
 
   const stationNames = useMemo(
     () => [mainStation, ...subStations, ...ignoredStations],
@@ -74,35 +89,17 @@ const useStationTimetableEntries = (mainStation: string) => {
 
         // Update station connections
         if (prevStations.length > 0) {
-          const existingPrev = mainStationEntry.previousStation || "";
-          const uniquePrev = [...new Set([existingPrev, ...prevStations])];
-
-          let filteredPrev = uniquePrev.filter(
-            // filter out stopping points
-            (x) => !!x && !ignoredStations.includes(x) && UnplayableStations.some((station) => station.Name === x),
+          mainStationEntry.previousStation = filterNeighbours(
+            [mainStationEntry.previousStation, ...prevStations],
+            stationNames,
           );
-
-          if (filteredPrev.length === 0) {
-            filteredPrev = uniquePrev.filter((x) => !!x && !ignoredStations.includes(x));
-          }
-
-          mainStationEntry.previousStation = filteredPrev.join(",\n");
         }
 
         if (nextStations.length > 0) {
-          const existingNext = mainStationEntry.nextStation || "";
-          const uniqueNext = [...new Set([existingNext, ...nextStations])];
-
-          let filteredNext = uniqueNext.filter(
-            // filter out stopping points
-            (x) => !!x && !ignoredStations.includes(x) && UnplayableStations.some((station) => station.Name === x),
+          mainStationEntry.nextStation = filterNeighbours(
+            [mainStationEntry.nextStation, ...nextStations],
+            stationNames,
           );
-
-          if (filteredNext.length === 0) {
-            filteredNext = uniqueNext.filter((x) => !!x && !ignoredStations.includes(x));
-          }
-
-          mainStationEntry.nextStation = filteredNext.join(",\n");
         }
 
         // Remove subStationEntries if they are ignored
@@ -113,7 +110,7 @@ const useStationTimetableEntries = (mainStation: string) => {
 
       return processedEntries;
     },
-    [ignoredStations],
+    [ignoredStations, stationNames],
   );
 
   useEffect(() => {

@@ -1,4 +1,5 @@
 import { useMediaQuery } from "@mantine/hooks";
+import Box from "@mui/joy/Box";
 import Chip from "@mui/joy/Chip";
 import Sheet from "@mui/joy/Sheet";
 import Stack from "@mui/joy/Stack";
@@ -22,7 +23,9 @@ import TimeDiffDisplay from "../utils/TimeDiffDisplay";
 import TimeDisplay from "../utils/TimeDisplay";
 import TrainTypeDisplay from "../utils/TrainTypeDisplay";
 import UnusualCargoDisplay from "../utils/UnusualCargoDisplay";
+import BetweenStationsChip from "./BetweenStationsChip";
 import type { EntryRenderState } from "./StationTimetableTableView";
+import SubStationStrip from "./SubStationStrip";
 import TrainTimetableModal from "./TrainTimetableModal";
 
 export interface StationTimetableGroupedViewProps {
@@ -207,6 +210,7 @@ const StationTimetableGroupedView: FunctionComponent<StationTimetableGroupedView
                   passedEarly,
                   isInsideStation,
                   isCurrentStationTheNextStation,
+                  betweenStations,
                   past,
                   delayed,
                   shouldLeave,
@@ -344,6 +348,15 @@ const StationTimetableGroupedView: FunctionComponent<StationTimetableGroupedView
                         </Tooltip>
                       )}
                       <UnusualCargoDisplay cargo={getEntryUnusualCargo(entry)} displayMode="chip" />
+                      {!!entry.subStationEntries?.length && (
+                        <Box sx={{ flexBasis: "100%" }}>
+                          <SubStationStrip
+                            entry={entry}
+                            trainIndex={train?.TrainData.VDDelayedTimetableIndex}
+                            past={past}
+                          />
+                        </Box>
+                      )}
                     </Stack>
                     <Stack direction="row" spacing={0.5} alignItems="center" flexWrap="wrap" useFlexGap>
                       {passedEarly && (
@@ -356,6 +369,7 @@ const StationTimetableGroupedView: FunctionComponent<StationTimetableGroupedView
                           {t("Delayed")}
                         </Chip>
                       )}
+                      {betweenStations && <BetweenStationsChip stations={betweenStations} />}
                       {isInsideStation && (
                         <Chip size="sm" variant="solid" color="primary">
                           {t("InsideStation.Short")}

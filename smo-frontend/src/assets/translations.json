@@ -512,6 +512,15 @@
           "Full": "This train is currently inside the station.",
           "ShortGlobal": "AT STATION"
         },
+        "BetweenStations": {
+          "Short": "BETWEEN",
+          "Full": "This train is between two stations controlled from here: {{from}} → {{to}}."
+        },
+        "SubStation": {
+          "NonStop": "non-stop",
+          "Stops": "{{stationName}}: stops here",
+          "Passes": "{{stationName}}: runs through without stopping"
+        },
         "N/A": "N/A",
         "PanToTrain": "Go to train",
         "NextStationLabel": "Next station",
@@ -1082,6 +1091,15 @@
           "Short": "HIER",
           "Full": "Dieser Zug befindet sich derzeit im Bahnhof.",
           "ShortGlobal": "IM BAHNHOF"
+        },
+        "BetweenStations": {
+          "Short": "ZWISCHEN",
+          "Full": "Dieser Zug ist zwischen zwei von hier gesteuerten Stationen: {{from}} → {{to}}."
+        },
+        "SubStation": {
+          "NonStop": "Durchfahrt",
+          "Stops": "{{stationName}}: hält hier",
+          "Passes": "{{stationName}}: Durchfahrt ohne Halt"
         },
         "N/A": "k.A.",
         "PanToTrain": "Zum Zug gehen",
@@ -1658,6 +1676,15 @@
           "Full": "Ez a vonat jelenleg az állomáson tartózkodik.",
           "ShortGlobal": "ÁLLOMÁSON"
         },
+        "BetweenStations": {
+          "Short": "KÖZÖTT",
+          "Full": "Ez a vonat két innen irányított állomás között van: {{from}} → {{to}}."
+        },
+        "SubStation": {
+          "NonStop": "áthalad",
+          "Stops": "{{stationName}}: itt megáll",
+          "Passes": "{{stationName}}: megállás nélkül áthalad"
+        },
         "N/A": "n/a",
         "PanToTrain": "Vonathoz navigálás",
         "NextStationLabel": "Következő állomás",
@@ -2231,6 +2258,15 @@
           "Full": "Bu tren şu anda istasyonda.",
           "ShortGlobal": "İSTASYON"
         },
+        "BetweenStations": {
+          "Short": "ARADA",
+          "Full": "Bu tren buradan kontrol edilen iki istasyon arasında: {{from}} → {{to}}."
+        },
+        "SubStation": {
+          "NonStop": "durmaz",
+          "Stops": "{{stationName}}: burada durur",
+          "Passes": "{{stationName}}: durmadan geçer"
+        },
         "N/A": "n/a",
         "PanToTrain": "Trene git",
         "NextStationLabel": "Sonraki İstasyon",
@@ -2800,6 +2836,15 @@
           "Short": "W STACJI",
           "Full": "Pociąg znajduje się w stacji.",
           "ShortGlobal": "STACJA"
+        },
+        "BetweenStations": {
+          "Short": "MIĘDZY",
+          "Full": "Pociąg jest między dwiema stacjami sterowanymi stąd: {{from}} → {{to}}."
+        },
+        "SubStation": {
+          "NonStop": "bez postoju",
+          "Stops": "{{stationName}}: zatrzymuje się",
+          "Passes": "{{stationName}}: przejeżdża bez zatrzymania"
         },
         "N/A": "n/d",
         "PanToTrain": "Przejdź do pociągu",
@@ -3371,6 +3416,15 @@
           "Full": "Этот поезд сейчас на станции.",
           "ShortGlobal": "НА СТАНЦИИ"
         },
+        "BetweenStations": {
+          "Short": "МЕЖДУ",
+          "Full": "Этот поезд между двумя станциями, управляемыми отсюда: {{from}} → {{to}}."
+        },
+        "SubStation": {
+          "NonStop": "без остановки",
+          "Stops": "{{stationName}}: останавливается",
+          "Passes": "{{stationName}}: проследует без остановки"
+        },
         "N/A": "Н/Д",
         "PanToTrain": "Перейти к поезду",
         "NextStationLabel": "Следующая станция",
@@ -3940,6 +3994,15 @@
           "Short": "ТУТ",
           "Full": "Цей поїзд зараз на станції.",
           "ShortGlobal": "НА СТАНЦІЇ"
+        },
+        "BetweenStations": {
+          "Short": "МІЖ",
+          "Full": "Цей поїзд між двома станціями, керованими звідси: {{from}} → {{to}}."
+        },
+        "SubStation": {
+          "NonStop": "без зупинки",
+          "Stops": "{{stationName}}: зупиняється",
+          "Passes": "{{stationName}}: прямує без зупинки"
         },
         "N/A": "Н/Д",
         "PanToTrain": "Перейти до поїзда",
