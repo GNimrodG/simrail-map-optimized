@@ -1,7 +1,7 @@
 import { CrossingSign } from "./types";
 
-/** The signs where the driver gives the "Attention" signal (Rp1): W6, and W6b before a level crossing */
-export type WhistleSignType = Extract<CrossingSign["type"], "W6" | "W6b">;
+/** The signs where the driver gives the "Attention" signal (Rp1): W6, W6b before a level crossing, W7 at track works */
+export type WhistleSignType = Extract<CrossingSign["type"], "W6" | "W6b" | "W7">;
 export type WhistleSign = CrossingSign & { type: WhistleSignType };
 
 export interface UpcomingWhistleSign {
@@ -27,7 +27,7 @@ const MAX_BEARING_TURN = 25; // degrees
 const BESIDE_TRACK = 15; // m
 
 export function isWhistleSign(sign: CrossingSign): sign is WhistleSign {
-  return sign.type === "W6" || sign.type === "W6b";
+  return sign.type === "W6" || sign.type === "W6b" || sign.type === "W7";
 }
 
 function angleBetween(a: number, b: number): number {
@@ -39,7 +39,7 @@ export function getWarningDistance(velocity: number): number {
 }
 
 /**
- * The next W6/W6b sign the train passes, when it's within the warning distance; null without one, or when the train's
+ * The next W6/W6b/W7 sign the train passes, when it's within the warning distance; null without one, or when the train's
  * direction isn't known yet (it hasn't moved).
  */
 export function findUpcomingWhistleSign(

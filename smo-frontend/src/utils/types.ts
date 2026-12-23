@@ -289,13 +289,13 @@ export interface Crossing {
 
 /**
  * A sign before a level crossing: W6a crossing ahead, W6b give signal Rp1 ("Attention") with a crossing ahead, W6
- * give signal Rp1
+ * give signal Rp1, W7 give signal Rp1 where people work on the track
  */
 export interface CrossingSign {
   id: string;
   lat: number;
   lon: number;
-  type: "W6" | "W6a" | "W6b";
+  type: "W6" | "W6a" | "W6b" | "W7";
   /** The direction of travel the sign is for, degrees clockwise from north */
   heading: number;
 }

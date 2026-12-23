@@ -12,16 +12,18 @@ import { CrossingSign } from "../utils/types";
 import { findUpcomingWhistleSign, isWhistleSign, WhistleSignType } from "../utils/whistle-signs";
 import W6Icon from "./markers/icons/crossing-sign-w6.svg?raw";
 import W6bIcon from "./markers/icons/crossing-sign-w6b.svg?raw";
+import W7Icon from "./markers/icons/crossing-sign-w7.svg?raw";
 
 const SIGNS = (CrossingSignsData as CrossingSign[]).filter(isWhistleSign);
 
 const ICONS: Record<WhistleSignType, { svg: string; height: string }> = {
   W6: { svg: W6Icon, height: "2.4rem" },
   W6b: { svg: W6bIcon, height: "4.8rem" },
+  W7: { svg: W7Icon, height: "2.4rem" },
 };
 
 /**
- * Warns about the next W6 / W6b sign (the driver gives the "Attention" signal there) ahead of the followed train, with
+ * Warns about the next W6 / W6b / W7 sign (the driver gives the "Attention" signal there) ahead of the followed train, with
  * the distance to it, like a navigation app warns about a speed camera. Enabled by the "whistleSignWarnings" setting.
  */
 const WhistleSignWarning: FunctionComponent = () => {

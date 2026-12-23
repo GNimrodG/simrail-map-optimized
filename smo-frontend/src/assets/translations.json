@@ -196,7 +196,7 @@
         },
         "whistleSignWarnings": {
           "Label": "Warn about whistle signs ahead of the followed train",
-          "Description": "Like a navigation app's speed camera warning: shows the distance to the next W6 / W6b sign, where the driver sounds the horn (Rp1)."
+          "Description": "Like a navigation app's speed camera warning: shows the distance to the next W6 / W6b / W7 sign, where the driver sounds the horn (Rp1)."
         }
       },
       "ServerTrainList": {
@@ -571,11 +571,13 @@
       "CrossingSignMarker": {
         "W6": "W6: sound the horn (Rp1)",
         "W6a": "W6a: level crossing ahead",
-        "W6b": "W6b: level crossing ahead, sound the horn (Rp1)"
+        "W6b": "W6b: level crossing ahead, sound the horn (Rp1)",
+        "W7": "W7: track works, sound the horn (Rp1)"
       },
       "WhistleSignWarning": {
         "W6": "Sound the horn (W6)",
         "W6b": "Level crossing ahead: sound the horn (W6b)",
+        "W7": "Track works: sound the horn (W7)",
         "Distance": "in {{distance}} m"
       },
       "A11y": {
@@ -782,7 +784,7 @@
         },
         "whistleSignWarnings": {
           "Label": "Vor Pfeiftafeln vor dem verfolgten Zug warnen",
-          "Description": "Wie die Blitzerwarnung einer Navi-App: zeigt die Entfernung zur nächsten W6- / W6b-Tafel, an der der Triebfahrzeugführer das Achtungssignal (Rp1) gibt."
+          "Description": "Wie die Blitzerwarnung einer Navi-App: zeigt die Entfernung zur nächsten W6- / W6b- / W7-Tafel, an der der Triebfahrzeugführer das Achtungssignal (Rp1) gibt."
         }
       },
       "ServerTrainList": {
@@ -1158,11 +1160,13 @@
       "CrossingSignMarker": {
         "W6": "W6: Achtungssignal (Rp1) geben",
         "W6a": "W6a: Bahnübergang voraus",
-        "W6b": "W6b: Achtungssignal (Rp1) geben, Bahnübergang voraus"
+        "W6b": "W6b: Achtungssignal (Rp1) geben, Bahnübergang voraus",
+        "W7": "W7: Achtungssignal (Rp1) geben, Gleisarbeiten"
       },
       "WhistleSignWarning": {
         "W6": "Achtungssignal geben (W6)",
         "W6b": "Bahnübergang: Achtungssignal geben (W6b)",
+        "W7": "Gleisarbeiten: Achtungssignal geben (W7)",
         "Distance": "in {{distance}} m"
       },
       "A11y": {
@@ -1369,7 +1373,7 @@
         },
         "whistleSignWarnings": {
           "Label": "Figyelmeztetés a követett vonat előtti sípjelzőkre",
-          "Description": "Mint egy navigációs app traffipax-figyelmeztetése: mutatja a távolságot a következő W6 / W6b jelzőig, ahol a mozdonyvezető „Vigyázz” hangjelzést (Rp1) ad."
+          "Description": "Mint egy navigációs app traffipax-figyelmeztetése: mutatja a távolságot a következő W6 / W6b / W7 jelzőig, ahol a mozdonyvezető „Vigyázz” hangjelzést (Rp1) ad."
         }
       },
       "ServerTrainList": {
@@ -1749,11 +1753,13 @@
       "CrossingSignMarker": {
         "W6": "W6: adjon „Vigyázz” hangjelzést (Rp1)",
         "W6a": "W6a: vasúti átjáró következik",
-        "W6b": "W6b: adjon „Vigyázz” hangjelzést (Rp1), vasúti átjáró következik"
+        "W6b": "W6b: adjon „Vigyázz” hangjelzést (Rp1), vasúti átjáró következik",
+        "W7": "W7: adjon „Vigyázz” hangjelzést (Rp1), pályamunka"
       },
       "WhistleSignWarning": {
         "W6": "„Vigyázz” hangjelzés (W6)",
         "W6b": "Vasúti átjáró: „Vigyázz” hangjelzés (W6b)",
+        "W7": "Pályamunka: „Vigyázz” hangjelzés (W7)",
         "Distance": "{{distance}} m múlva"
       },
       "A11y": {
@@ -1960,7 +1966,7 @@
         },
         "whistleSignWarnings": {
           "Label": "Takip edilen trenin önündeki düdük levhaları için uyar",
-          "Description": "Navigasyon uygulamasının radar uyarısı gibi: makinistin \"Dikkat\" sesli işaretini (Rp1) verdiği bir sonraki W6 / W6b levhasına olan mesafeyi gösterir."
+          "Description": "Navigasyon uygulamasının radar uyarısı gibi: makinistin \"Dikkat\" sesli işaretini (Rp1) verdiği bir sonraki W6 / W6b / W7 levhasına olan mesafeyi gösterir."
         }
       },
       "ServerTrainList": {
@@ -2338,11 +2344,13 @@
       "CrossingSignMarker": {
         "W6": "W6: \"Dikkat\" sesli işaretini verin (Rp1)",
         "W6a": "W6a: ileride hemzemin geçit",
-        "W6b": "W6b: \"Dikkat\" sesli işaretini verin (Rp1), ileride hemzemin geçit"
+        "W6b": "W6b: \"Dikkat\" sesli işaretini verin (Rp1), ileride hemzemin geçit",
+        "W7": "W7: \"Dikkat\" sesli işaretini verin (Rp1), hat çalışması"
       },
       "WhistleSignWarning": {
         "W6": "\"Dikkat\" sesli işaretini verin (W6)",
         "W6b": "Hemzemin geçit: \"Dikkat\" sesli işaretini verin (W6b)",
+        "W7": "Hat çalışması: \"Dikkat\" sesli işaretini verin (W7)",
         "Distance": "{{distance}} m sonra"
       },
       "A11y": {
@@ -2548,8 +2556,8 @@
           "Description": "Maksymalna liczba pociągów wyświetlanych na grupę na większych ekranach z rozwiniętym widokiem."
         },
         "whistleSignWarnings": {
-          "Label": "Ostrzegaj o wskaźnikach W6 / W6b przed śledzonym pociągiem",
-          "Description": "Jak ostrzeżenie o fotoradarze w nawigacji: pokazuje odległość do najbliższego wskaźnika W6 / W6b, przy którym maszynista podaje sygnał „Baczność” (Rp1)."
+          "Label": "Ostrzegaj o wskaźnikach W6 / W6b / W7 przed śledzonym pociągiem",
+          "Description": "Jak ostrzeżenie o fotoradarze w nawigacji: pokazuje odległość do najbliższego wskaźnika W6 / W6b / W7, przy którym maszynista podaje sygnał „Baczność” (Rp1)."
         }
       },
       "ServerTrainList": {
@@ -2924,11 +2932,13 @@
       "CrossingSignMarker": {
         "W6": "W6: podać sygnał „Baczność” (Rp1)",
         "W6a": "W6a: przejazd kolejowy",
-        "W6b": "W6b: podać sygnał „Baczność” (Rp1), przejazd kolejowy"
+        "W6b": "W6b: podać sygnał „Baczność” (Rp1), przejazd kolejowy",
+        "W7": "W7: podać sygnał „Baczność” (Rp1), roboty torowe"
       },
       "WhistleSignWarning": {
         "W6": "Podać sygnał „Baczność” (W6)",
         "W6b": "Przejazd: podać sygnał „Baczność” (W6b)",
+        "W7": "Roboty torowe: podać sygnał „Baczność” (W7)",
         "Distance": "za {{distance}} m"
       },
       "A11y": {
@@ -3135,7 +3145,7 @@
         },
         "whistleSignWarnings": {
           "Label": "Предупреждать о свистковых знаках перед отслеживаемым поездом",
-          "Description": "Как предупреждение о камере в навигаторе: показывает расстояние до следующего знака W6 / W6b, где машинист подаёт сигнал «Внимание» (Rp1)."
+          "Description": "Как предупреждение о камере в навигаторе: показывает расстояние до следующего знака W6 / W6b / W7, где машинист подаёт сигнал «Внимание» (Rp1)."
         }
       },
       "ServerTrainList": {
@@ -3510,11 +3520,13 @@
       "CrossingSignMarker": {
         "W6": "W6: подать сигнал «Внимание» (Rp1)",
         "W6a": "W6a: впереди переезд",
-        "W6b": "W6b: подать сигнал «Внимание» (Rp1), впереди переезд"
+        "W6b": "W6b: подать сигнал «Внимание» (Rp1), впереди переезд",
+        "W7": "W7: подать сигнал «Внимание» (Rp1), путевые работы"
       },
       "WhistleSignWarning": {
         "W6": "Подать сигнал «Внимание» (W6)",
         "W6b": "Переезд: подать сигнал «Внимание» (W6b)",
+        "W7": "Путевые работы: подать сигнал «Внимание» (W7)",
         "Distance": "через {{distance}} м"
       },
       "A11y": {
@@ -3721,7 +3733,7 @@
         },
         "whistleSignWarnings": {
           "Label": "Попереджати про свисткові знаки перед поїздом, за яким стежите",
-          "Description": "Як попередження про камеру в навігаторі: показує відстань до наступного знака W6 / W6b, де машиніст подає сигнал «Увага» (Rp1)."
+          "Description": "Як попередження про камеру в навігаторі: показує відстань до наступного знака W6 / W6b / W7, де машиніст подає сигнал «Увага» (Rp1)."
         }
       },
       "ServerTrainList": {
@@ -4096,11 +4108,13 @@
       "CrossingSignMarker": {
         "W6": "W6: подати сигнал «Увага» (Rp1)",
         "W6a": "W6a: попереду переїзд",
-        "W6b": "W6b: подати сигнал «Увага» (Rp1), попереду переїзд"
+        "W6b": "W6b: подати сигнал «Увага» (Rp1), попереду переїзд",
+        "W7": "W7: подати сигнал «Увага» (Rp1), колійні роботи"
       },
       "WhistleSignWarning": {
         "W6": "Подати сигнал «Увага» (W6)",
         "W6b": "Переїзд: подати сигнал «Увага» (W6b)",
+        "W7": "Колійні роботи: подати сигнал «Увага» (W7)",
         "Distance": "через {{distance}} м"
       },
       "A11y": {
