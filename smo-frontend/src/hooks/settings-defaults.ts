@@ -31,6 +31,7 @@ export const SETTINGS = {
     "orm-maxspeed": 1,
     "orm-signals": 1,
     "orm-electrification": 1,
+    "railmap-gradient": 1,
     "bot-stations": 1,
     "user-stations": 1,
     "bot-trains": 1,

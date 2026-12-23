@@ -174,6 +174,7 @@ const Settings: FunctionComponent = () => {
           <LayerOpacitySlider layerId="orm-maxspeed" layerType="Background" />
           <LayerOpacitySlider layerId="orm-signals" layerType="Background" />
           <LayerOpacitySlider layerId="orm-electrification" layerType="Background" />
+          <LayerOpacitySlider layerId="railmap-gradient" layerType="Background" />
           <LayerOpacitySlider layerId="bot-stations" layerType="Overlay" legacyLayerId="stations" />
           <LayerOpacitySlider layerId="user-stations" layerType="Overlay" legacyLayerId="stations" />
           <LayerOpacitySlider layerId="bot-trains" layerType="Overlay" legacyLayerId="trains" />

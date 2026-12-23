@@ -17,12 +17,18 @@
           "trains": "Trains",
           "signals": "Signals"
         },
+        "GradientLegend": {
+          "Title": "Gradient (‰)",
+          "Flat": "flat",
+          "Uphill": "uphill"
+        },
         "Background": {
           "orm-infra": "OpenRailwayMap - Infrastructure",
           "orm-maxspeed": "OpenRailwayMap - Maxspeed",
           "orm-signals": "OpenRailwayMap - Signals",
           "railmap-infra": "SimRail Railmap - Infrastructure",
           "railmap-maxspeed": "SimRail Railmap - Maxspeed",
+          "railmap-gradient": "SimRail Railmap - Gradient",
           "orm-electrification": "OpenRailwayMap - Electrification"
         },
         "Overlay": {
@@ -597,12 +603,18 @@
           "trains": "Züge",
           "signals": "Signale"
         },
+        "GradientLegend": {
+          "Title": "Neigung (‰)",
+          "Flat": "eben",
+          "Uphill": "bergauf"
+        },
         "Background": {
           "orm-infra": "OpenRailwayMap - Infrastruktur",
           "orm-maxspeed": "OpenRailwayMap - Höchstgeschwindigkeit",
           "orm-signals": "OpenRailwayMap - Signale",
           "railmap-infra": "SimRail Railmap - Infrastruktur",
           "railmap-maxspeed": "SimRail Railmap - Höchstgeschwindigkeit",
+          "railmap-gradient": "SimRail Railmap - Neigung",
           "orm-electrification": "OpenRailwayMap - Elektrifizierung"
         },
         "Overlay": {
@@ -1178,12 +1190,18 @@
           "trains": "Vonatok",
           "signals": "Jelzők"
         },
+        "GradientLegend": {
+          "Title": "Lejtés (‰)",
+          "Flat": "sík",
+          "Uphill": "emelkedő"
+        },
         "Background": {
           "orm-infra": "OpenRailwayMap - Infrastruktúra",
           "orm-maxspeed": "OpenRailwayMap - Maximális sebesség",
           "orm-signals": "OpenRailwayMap - Jelzők",
           "railmap-infra": "SimRail Railmap - Infrastruktúra",
           "railmap-maxspeed": "SimRail Railmap - Maximális sebesség",
+          "railmap-gradient": "SimRail Railmap - Lejtés",
           "orm-electrification": "OpenRailwayMap - Villamosítás"
         },
         "Overlay": {
@@ -1763,12 +1781,18 @@
           "trains": "Trenler",
           "signals": "Sinyaller"
         },
+        "GradientLegend": {
+          "Title": "Eğim (‰)",
+          "Flat": "düz",
+          "Uphill": "yokuş yukarı"
+        },
         "Background": {
           "orm-infra": "OpenRailwayMap - Altyapı",
           "orm-maxspeed": "OpenRailwayMap - Maksimum Hız",
           "orm-signals": "OpenRailwayMap - Sinyalizasyon",
           "railmap-infra": "SimRail Railmap - Altyapı",
           "railmap-maxspeed": "SimRail Railmap - Maksimum Hız",
+          "railmap-gradient": "SimRail Railmap - Eğim",
           "orm-electrification": "OpenRailwayMap - Elektrik Altyapısı"
         },
         "Overlay": {
@@ -2346,12 +2370,18 @@
           "trains": "Pociągi",
           "signals": "Sygnały"
         },
+        "GradientLegend": {
+          "Title": "Pochylenie (‰)",
+          "Flat": "poziom",
+          "Uphill": "pod górę"
+        },
         "Background": {
           "orm-infra": "OpenRailwayMap - Infrastruktura",
           "orm-maxspeed": "OpenRailwayMap - Maksymalna Prędkość",
           "orm-signals": "OpenRailwayMap - Sygnalizacja",
           "railmap-infra": "SimRail Railmap - Infrastruktura",
           "railmap-maxspeed": "SimRail Railmap - Maksymalna Prędkość",
+          "railmap-gradient": "SimRail Railmap - Pochylenie",
           "orm-electrification": "OpenRailwayMap - Elektryfikacja"
         },
         "Overlay": {
@@ -2926,12 +2956,18 @@
           "trains": "Поезда",
           "signals": "Сигналы"
         },
+        "GradientLegend": {
+          "Title": "Уклон (‰)",
+          "Flat": "площадка",
+          "Uphill": "подъём"
+        },
         "Background": {
           "orm-infra": "OpenRailwayMap - Инфраструктура",
           "orm-maxspeed": "OpenRailwayMap - Макс. скорость",
           "orm-signals": "OpenRailwayMap - Сигналы",
           "railmap-infra": "SimRail Railmap - Инфраструктура",
           "railmap-maxspeed": "SimRail Railmap - Макс. скорость",
+          "railmap-gradient": "SimRail Railmap - Уклон",
           "orm-electrification": "OpenRailwayMap - Электрификация"
         },
         "Overlay": {
@@ -3506,12 +3542,18 @@
           "trains": "Поїзди",
           "signals": "Сигнали"
         },
+        "GradientLegend": {
+          "Title": "Ухил (‰)",
+          "Flat": "площадка",
+          "Uphill": "підйом"
+        },
         "Background": {
           "orm-infra": "OpenRailwayMap - Інфраструктура",
           "orm-maxspeed": "OpenRailwayMap - Макс. швидкість",
           "orm-signals": "OpenRailwayMap - Сигнали",
           "railmap-infra": "SimRail Railmap - Інфраструктура",
           "railmap-maxspeed": "SimRail Railmap - Макс. швидкість",
+          "railmap-gradient": "SimRail Railmap - Ухил",
           "orm-electrification": "OpenRailwayMap - Електрифікація"
         },
         "Overlay": {

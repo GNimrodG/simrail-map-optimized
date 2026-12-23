@@ -24,6 +24,7 @@ import AutoFollowMe from "./AutoFollowMe";
 import AutoZoomHandler from "./AutoZoom";
 import BackgroundUpdatesNotification from "./BackgroundUpdatesNotification";
 import ErrorBoundary from "./ErrorBoundary";
+import GradientLegend from "./GradientLegend";
 import LayerMenu from "./LayerMenu";
 import Loading from "./Loading";
 import LowSpeedWarning from "./LowSpeedWarning";
@@ -80,6 +81,7 @@ const MainMap: FunctionComponent = () => {
   const isConnected = useBehaviorSubj(dataProvider.isConnected$);
 
   const [visibleLayers, setVisibleLayers] = useSetting("visibleLayers");
+  const showGradientLegend = visibleLayers.includes("railmap-gradient");
   const [layerOpacities] = useSetting("layerOpacities");
   const [whistleSignWarnings] = useSetting("whistleSignWarnings");
 
@@ -265,10 +267,14 @@ const MainMap: FunctionComponent = () => {
           <SettingsModal />
         </Stack>
 
-        {/* Selected Route */}
+        {/* Selected Route, the gradient layer's legend */}
         <Control prepend position="bottomright">
-          {(mapLines || selectedRoute) && (
+          {(mapLines || selectedRoute || showGradientLegend) && (
             <Stack spacing={1} alignItems="flex-end">
+              {showGradientLegend && (
+                <GradientLegend tileClassName={alternativeTheme ? "alternativelayers" : "defaultmap"} />
+              )}
+
               {selectedRoute && (
                 <SelectedRouteControl
                   title={t("SelectedRoute")}
