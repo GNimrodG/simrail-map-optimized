@@ -705,4 +705,22 @@ public class TtlCacheTests
             File.Delete(tempFile);
         }
     }
+
+    /// <summary>
+    ///     Verifies that setting the same value again restarts its expiry (the last train consists rely on it).
+    /// </summary>
+    [Fact]
+    public async Task Set_SameValueAgain_RestartsExpiry()
+    {
+        using var cache = new TtlCache<string, string>(TimeSpan.FromSeconds(2));
+
+        cache.Set("renewed", "x");
+        cache.Set("untouched", "x");
+        await Task.Delay(1200);
+        cache.Set("renewed", "x");
+        await Task.Delay(1200);
+
+        Assert.True(cache.ContainsKey("renewed"));
+        Assert.False(cache.ContainsKey("untouched"));
+    }
 }

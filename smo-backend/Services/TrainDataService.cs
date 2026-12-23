@@ -27,8 +27,9 @@ public partial class TrainDataService(
         .CreateGauge("smo_player_train_count", "Number of trains on the server that are controlled by a player",
             "server");
 
+    // most trains run daily: two days keep a consist until the next run even if the train is late or skips a day
     private readonly TtlCache<string, string[]> _lastConsistCache =
-        new(TimeSpan.FromHours(24), "LastConsistCache", 50000);
+        new(TimeSpan.FromHours(48), "LastConsistCache", 50000);
 
     private readonly int _phaseTimingLogThresholdMs = StdUtils.GetEnvVar("TRAIN_PHASE_TIMING_LOG_THRESHOLD_MS", 250);
 
@@ -124,30 +125,21 @@ public partial class TrainDataService(
 
         foreach (var train in data.Data)
         {
-            if (string.IsNullOrWhiteSpace(train.TrainNoLocal) || train.Vehicles.Length == 0)
-            {
-                if (train.Type == "user")
-                    playerTrainCount++;
+            if (train.Type == "user")
+                playerTrainCount++;
 
-                continue;
-            }
+            if (string.IsNullOrWhiteSpace(train.TrainNoLocal) || train.Vehicles.Length == 0) continue;
 
             var cacheKey = GetConsistCacheKey(data.ServerCode, train.TrainNoLocal);
 
-            if (_lastConsistCache.TryGetValue(cacheKey, out var existingConsist) &&
-                existingConsist.Length == train.Vehicles.Length &&
-                existingConsist.SequenceEqual(train.Vehicles))
-            {
-                if (train.Type == "user")
-                    playerTrainCount++;
-
-                continue;
-            }
-
-            _lastConsistCache.Set(cacheKey, train.Vehicles);
-
-            if (train.Type == "user")
-                playerTrainCount++;
+            // set even when it's the same, to restart its expiry: most trains run with the same consist every day, and
+            // without this they were forgotten a day after they were first seen (the known array is kept, to not hold
+            // on to a new one on every fetch)
+            var consist = _lastConsistCache.TryGetValue(cacheKey, out var existingConsist) &&
+                          existingConsist.SequenceEqual(train.Vehicles)
+                ? existingConsist
+                : train.Vehicles;
+            _lastConsistCache.Set(cacheKey, consist);
         }
 
         postProcessSw.Stop();

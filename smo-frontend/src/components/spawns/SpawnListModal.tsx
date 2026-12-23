@@ -59,7 +59,7 @@ const matches = (names: string[]) => (entry: SpawnListEntry) =>
 
 /**
  * The consist of a train: a summary with the vehicles in a tooltip, or the locomotive from the timetable when the
- * consist is unknown.
+ * consist is unknown (without the info icon, there's nothing to hover for).
  */
 const ConsistChip: FunctionComponent<{ entry: SpawnListEntry }> = ({ entry }) => {
   const { t } = useTranslation("translation", { keyPrefix: "SpawnList" });
@@ -67,7 +67,7 @@ const ConsistChip: FunctionComponent<{ entry: SpawnListEntry }> = ({ entry }) =>
 
   if (!entry.consist || !summary)
     return (
-      <Chip size="sm" variant="soft" startDecorator={<InfoIcon />}>
+      <Chip size="sm" variant="soft">
         {entry.locoType}
       </Chip>
     );
