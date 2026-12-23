@@ -1,5 +1,5 @@
 import Sheet from "@mui/joy/Sheet";
-import { type FunctionComponent, Suspense, useContext, useEffect, useMemo, useState } from "react";
+import { type FunctionComponent, Suspense, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { useMap } from "react-leaflet";
 import { debounceTime, fromEvent, throttleTime } from "rxjs";
 
@@ -14,6 +14,9 @@ import SelectedTrainContext from "../utils/selected-train-context";
 import Loading from "./Loading";
 
 const TrainMarkerPopup = lazyChunk(() => import("./markers/train/TrainMarkerPopup"));
+
+/** A selected train missing from the server's trains this long has despawned (not just one update without it). */
+const DESPAWN_GRACE_MS = 10_000;
 
 const SelectedTrainInfo: FunctionComponent = () => {
   const map = useMap();
@@ -39,6 +42,33 @@ const SelectedTrainInfo: FunctionComponent = () => {
     selectedTrainData?.TrainData.ControlledBySteamID,
     selectedTrainData?.TrainData.ControlledByXboxID,
   );
+
+  // The selection ends when its train despawns: its panel is gone by then, so nothing else could end it (and a
+  // followed train would come back selected under the same number). A train that hasn't been on the map yet (opened
+  // from the spawn list or a link) stays selected until it spawns.
+  const selectedTrainNo = selectedTrain?.trainNo;
+  const isSelectedTrainPresent = !!selectedTrainData;
+  const hasTrains = trains.length > 0;
+  const seenTrainNo = useRef<string | null>(null);
+  useEffect(() => {
+    if (!selectedTrainNo) return;
+
+    if (isSelectedTrainPresent) {
+      seenTrainNo.current = selectedTrainNo;
+      return;
+    }
+
+    // no trains at all: the data isn't there (connecting, a server restart), not this train
+    if (seenTrainNo.current !== selectedTrainNo || !hasTrains) return;
+
+    const timeout = setTimeout(() => {
+      seenTrainNo.current = null;
+      setSelectedTrain(null);
+      if (showLineToNextSignal) setMapLines(null);
+    }, DESPAWN_GRACE_MS);
+
+    return () => clearTimeout(timeout);
+  }, [selectedTrainNo, isSelectedTrainPresent, hasTrains, setSelectedTrain, setMapLines, showLineToNextSignal]);
 
   // Pause following when dragging the map and resume after a delay
   useEffect(() => {
