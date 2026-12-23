@@ -19,7 +19,8 @@
       "osmName": "Kielce Główne"
     },
     "Lublin": {
-      "osmName": "Lublin Główny"
+      "exclude": true,
+      "note": "Xbox name of Lublin Główny, which is a station on the map"
     },
     "Mąkołowiec": {
       "lat": 50.1612,

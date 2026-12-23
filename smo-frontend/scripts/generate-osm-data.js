@@ -4,7 +4,8 @@
 //   A stopping point is a point of the timetables where trains make commercial stops, that isn't a station
 //   shown on the map already (playable, unplayable or a sub-station). Positions come from OSM
 //   (railway=halt/station with the same name). When several share a name, the one closest to the
-//   stations next to it in the timetables is used.
+//   stations next to it in the timetables is used. The ones only in the timetables of the Xbox servers (an older
+//   version of the game's timetables) are marked with xboxOnly, the map hides them on the other servers.
 // - src/assets/station-osm-tags.json: the OSM name translations and operator of the stations on the map
 //   (playable and unplayable), matched by name or else by railway:ref = station prefix, near the station
 //   (railway=station/halt/yard/service_station/junction, technical and freight stations are mostly the latter).
@@ -89,6 +90,7 @@ for (const station of readJson(join(ASSETS, "unplayable-stations.json"))) {
 
 // Timetables (the same on most servers, so only the distinct ones are kept)
 const timetables = new Map();
+const pcPoints = new Set(); // the points in the timetables of the servers that aren't Xbox ones
 
 for (const server of servers) {
   for (const station of (await getJson(`${SIMRAIL_PANEL}/stations-open?serverCode=${server}`)).data) {
@@ -99,6 +101,7 @@ for (const server of servers) {
 
   for (const timetable of await getJson(`${SIMRAIL_API}/getAllTimetables?serverCode=${server}`)) {
     const points = timetable.timetable.map((e) => ({ name: e.nameOfPoint, stopType: e.stopType }));
+    if (!server.startsWith("xbx")) points.forEach((p) => pcPoints.add(p.name));
     timetables.set(`${timetable.trainNoLocal}|${points.map((p) => p.name).join("|")}`, points);
   }
 }
@@ -194,12 +197,13 @@ const ambiguousStoppingPoints = [];
 for (const [name, neighbourNames] of [...stoppingPoints].sort(byName)) {
   const override = stoppingPointOverrides[name];
   if (override?.exclude) continue;
+  const xboxOnly = pcPoints.has(name) ? {} : { xboxOnly: true };
 
   const anchors = [...neighbourNames].map((n) => stations.get(n).position);
   const nearestAnchorKm = (pos) => (anchors.length ? Math.min(...anchors.map((a) => distanceKm(a, pos))) : 0);
 
   if (override?.lat != null && override?.lon != null) {
-    stoppingPointsResult.push({ id: -(stoppingPointsResult.length + 1), lat: override.lat, lon: override.lon, tags: { name } });
+    stoppingPointsResult.push({ id: -(stoppingPointsResult.length + 1), lat: override.lat, lon: override.lon, ...xboxOnly, tags: { name } });
     continue;
   }
 
@@ -229,6 +233,7 @@ for (const [name, neighbourNames] of [...stoppingPoints].sort(byName)) {
     id: best.c.id,
     lat: +best.c.lat.toFixed(6),
     lon: +best.c.lon.toFixed(6),
+    ...xboxOnly,
     tags: { name, ...osmTags(best.c, name) },
   });
 }

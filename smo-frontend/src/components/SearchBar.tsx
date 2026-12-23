@@ -1,13 +1,15 @@
 import Autocomplete, { createFilterOptions } from "@mui/joy/Autocomplete";
-import { type FunctionComponent, useContext, useMemo } from "react";
+import { type FunctionComponent, useContext, useMemo, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { useMap } from "react-leaflet";
 
 import useBehaviorSubj from "../hooks/useBehaviorSubj";
+import { useSetting } from "../hooks/useSetting";
 import { dataProvider } from "../utils/data-manager";
-import { goToSignal, goToStation } from "../utils/geom-utils";
+import { goToSignal, goToStation, goToStoppingPoint } from "../utils/geom-utils";
+import { isStoppingPointOnServer } from "../utils/osm-utils";
 import SelectedTrainContext from "../utils/selected-train-context";
-import { SignalStatus, Station, Train } from "../utils/types";
+import { SignalStatus, Station, StoppingPoint, Train } from "../utils/types";
 import { getSpeedColorForSignal, normalizeString } from "../utils/ui";
 import ListboxComponent from "./utils/ListBoxComponent";
 
@@ -30,6 +32,18 @@ const SearchBar: FunctionComponent = () => {
   const signals = useBehaviorSubj(dataProvider.signalsData$);
   const unplayableStations = useBehaviorSubj(dataProvider.unplayableStations$);
 
+  const [selectedServer] = useSetting("selectedServer");
+  const [stoppingPoints, setStoppingPoints] = useState<StoppingPoint[]>([]);
+
+  // loaded when the search is first used, to keep the list out of the initial download
+  const loadStoppingPoints = () => {
+    if (stoppingPoints.length) return;
+
+    import("../assets/stopping-points.json")
+      .then(({ default: stops }) => setStoppingPoints(stops as StoppingPoint[]))
+      .catch((e) => console.error("Failed to load the stopping points for the search", e));
+  };
+
   // each group sorted on its own: the trains change every second, sorting the thousands of signals with them took
   // ~15 ms each time
   const trainOptions = useMemo(
@@ -51,6 +65,14 @@ const SearchBar: FunctionComponent = () => {
       ] as ListItem[],
     [stations, unplayableStations],
   );
+  const stoppingPointOptions = useMemo(
+    () =>
+      stoppingPoints
+        .filter((stop) => isStoppingPointOnServer(stop, selectedServer))
+        .map((stop): ListItem => ({ type: "StoppingPoints", data: stop }))
+        .toSorted((a, b) => nameCollator.compare(getLabel(a), getLabel(b))),
+    [stoppingPoints, selectedServer],
+  );
   const signalOptions = useMemo(
     () =>
       (signals
@@ -59,13 +81,18 @@ const SearchBar: FunctionComponent = () => {
     [signals],
   );
   const options = useMemo(
-    () => [...trainOptions, ...stationOptions, ...signalOptions],
-    [trainOptions, stationOptions, signalOptions],
+    () => [...trainOptions, ...stationOptions, ...stoppingPointOptions, ...signalOptions],
+    [trainOptions, stationOptions, stoppingPointOptions, signalOptions],
   );
 
   const panToStation = (station: Station) => {
     setSelectedTrain(selectedTrain ? { ...selectedTrain, follow: false } : null);
     goToStation(station, map);
+  };
+
+  const panToStoppingPoint = (stop: StoppingPoint) => {
+    setSelectedTrain(selectedTrain ? { ...selectedTrain, follow: false } : null);
+    goToStoppingPoint(stop, map);
   };
 
   const panToSignal = (signal: SignalStatus) => {
@@ -99,6 +126,7 @@ const SearchBar: FunctionComponent = () => {
       groupBy={(option) => t(getGroupTranslationKey(option.type))}
       getOptionLabel={(option) => getLabel(option)}
       value={null}
+      onFocus={loadStoppingPoints}
       onChange={(_e, v) => {
         switch (v?.type) {
           case "Trains":
@@ -106,6 +134,9 @@ const SearchBar: FunctionComponent = () => {
             break;
           case "Stations":
             panToStation(v.data);
+            break;
+          case "StoppingPoints":
+            panToStoppingPoint(v.data);
             break;
           case "Signals":
             panToSignal(v.data);
@@ -121,13 +152,18 @@ function getGroupTranslationKey(type: ListItem["type"]) {
     case "Trains":
     case "Stations":
       return `Layers.Groups.${type.toLowerCase()}`;
+    case "StoppingPoints":
+      return "Layers.Overlay.stoppingpoints";
     case "Signals":
       return "Layers.Overlay.signals";
   }
 }
 
 type ListItem =
-  { type: "Trains"; data: Train } | { type: "Stations"; data: Station } | { type: "Signals"; data: SignalStatus };
+  | { type: "Trains"; data: Train }
+  | { type: "Stations"; data: Station }
+  | { type: "StoppingPoints"; data: StoppingPoint }
+  | { type: "Signals"; data: SignalStatus };
 
 function getLabel(option: ListItem) {
   switch (option.type) {
@@ -135,6 +171,8 @@ function getLabel(option: ListItem) {
       return `${option.data.TrainNoLocal} (${option.data.TrainName})`;
     case "Stations":
       return option.data.Name + (option.data.Prefix ? ` (${option.data.Prefix})` : "");
+    case "StoppingPoints":
+      return option.data.tags.name;
     case "Signals":
       return option.data.Name;
   }
@@ -146,6 +184,8 @@ function getColor(option: ListItem) {
       return option.data.TrainData.ControlledBySteamID?.[0] ? "neutral" : "success";
     case "Stations":
       return option.data.DifficultyLevel === -1 || option.data.DispatchedBy?.[0] ? "neutral" : "success";
+    case "StoppingPoints":
+      return "neutral";
     case "Signals": {
       const train = dataProvider.trainsData$.value?.find((t) => option.data.Trains?.includes(t.TrainNoLocal));
       return option.data.Trains && train

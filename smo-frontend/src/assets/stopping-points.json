@@ -172,6 +172,7 @@
     "id": 2183653692,
     "lat": 51.673683,
     "lon": 18.471086,
+    "xboxOnly": true,
     "tags": {
       "name": "Błaszki",
       "name:de": "Schwarzau",
@@ -405,6 +406,7 @@
     "id": 3725887739,
     "lat": 49.925801,
     "lon": 18.311407,
+    "xboxOnly": true,
     "tags": {
       "name": "Chałupki",
       "name:de": "Annaberg",
@@ -511,6 +513,7 @@
     "id": 476211469,
     "lat": 52.883763,
     "lon": 20.590765,
+    "xboxOnly": true,
     "tags": {
       "name": "Ciechanów",
       "name:ru": "Чеханув",
@@ -592,6 +595,7 @@
     "id": 3277530800,
     "lat": 52.800216,
     "lon": 22.343485,
+    "xboxOnly": true,
     "tags": {
       "name": "Czyżew",
       "name:ru": "Чижев",
@@ -963,6 +967,7 @@
     "id": 2517728018,
     "lat": 52.046683,
     "lon": 19.899975,
+    "xboxOnly": true,
     "tags": {
       "name": "Grudze"
     }
@@ -1271,6 +1276,7 @@
     "id": 1953748941,
     "lat": 50.874308,
     "lon": 20.617932,
+    "xboxOnly": true,
     "tags": {
       "name": "Kielce",
       "name:pl": "Kielce Główne",
@@ -1504,6 +1510,7 @@
     "id": 2210347131,
     "lat": 50.587563,
     "lon": 20.140605,
+    "xboxOnly": true,
     "tags": {
       "name": "Krzcięcice"
     }
@@ -1611,17 +1618,6 @@
     }
   },
   {
-    "id": 3457415162,
-    "lat": 51.231292,
-    "lon": 22.568964,
-    "tags": {
-      "name": "Lublin",
-      "name:ru": "Люблин Глувны",
-      "name:uk": "Люблін Головний",
-      "operator": "PKP Polskie Linie Kolejowe"
-    }
-  },
-  {
     "id": 6814014754,
     "lat": 51.218934,
     "lon": 22.508927,
@@ -1655,6 +1651,7 @@
     "id": 3293181207,
     "lat": 52.989917,
     "lon": 22.883513,
+    "xboxOnly": true,
     "tags": {
       "name": "Łapy",
       "name:ru": "Лапы",
@@ -1677,6 +1674,7 @@
     "id": 1596777158,
     "lat": 52.533967,
     "lon": 21.687522,
+    "xboxOnly": true,
     "tags": {
       "name": "Łochów",
       "name:ru": "Лохув",
@@ -2098,6 +2096,7 @@
     "id": 592635067,
     "lat": 52.425283,
     "lon": 20.723992,
+    "xboxOnly": true,
     "tags": {
       "name": "Nowy Dwór Mazowiecki",
       "name:ru": "Новы Двур Мазовецки",
@@ -2131,6 +2130,7 @@
     "id": 703660050,
     "lat": 51.216507,
     "lon": 17.364619,
+    "xboxOnly": true,
     "tags": {
       "name": "Oleśnica Rataje",
       "operator": "PKP Polskie Linie Kolejowe"
@@ -2603,6 +2603,7 @@
     "id": 3444788281,
     "lat": 51.390922,
     "lon": 21.155382,
+    "xboxOnly": true,
     "tags": {
       "name": "Radom",
       "name:ru": "Радом Главный",
@@ -2693,6 +2694,7 @@
     "id": 2480151502,
     "lat": 50.089104,
     "lon": 18.547972,
+    "xboxOnly": true,
     "tags": {
       "name": "Rybnik",
       "name:de": "Rybnik Hauptbahnhof",
@@ -3215,6 +3217,7 @@
     "id": 3280154778,
     "lat": 52.870256,
     "lon": 22.541466,
+    "xboxOnly": true,
     "tags": {
       "name": "Szepietowo",
       "name:ru": "Щепетово",
@@ -3430,6 +3433,7 @@
     "id": 3322950957,
     "lat": 51.360263,
     "lon": 17.467743,
+    "xboxOnly": true,
     "tags": {
       "name": "Twardogóra",
       "name:ru": "Твардогура",
@@ -3504,6 +3508,7 @@
     "id": 842079165,
     "lat": 50.786229,
     "lon": 16.285234,
+    "xboxOnly": true,
     "tags": {
       "name": "Wałbrzych Miasto",
       "name:ru": "Валбжих Място",
@@ -3536,6 +3541,7 @@
     "id": 4337814886,
     "lat": 52.277278,
     "lon": 21.170461,
+    "xboxOnly": true,
     "tags": {
       "name": "Warszawa Mokry Ług",
       "operator": "PKP Polskie Linie Kolejowe"
@@ -3563,6 +3569,7 @@
     "id": 3401904483,
     "lat": 52.257108,
     "lon": 21.158478,
+    "xboxOnly": true,
     "tags": {
       "name": "Warszawa Rembertów",
       "name:de": "Warschau-Rembertau",
@@ -3728,6 +3735,7 @@
     "id": 3484686486,
     "lat": 50.83779,
     "lon": 20.014548,
+    "xboxOnly": true,
     "tags": {
       "name": "Włoszczowa",
       "name:ru": "Влощова",
@@ -3739,6 +3747,7 @@
     "id": 506544368,
     "lat": 50.008234,
     "lon": 18.476348,
+    "xboxOnly": true,
     "tags": {
       "name": "Wodzisław Śląski",
       "name:de": "Loslau",
@@ -3819,6 +3828,7 @@
     "id": 302223767,
     "lat": 51.116296,
     "lon": 16.998395,
+    "xboxOnly": true,
     "tags": {
       "name": "Wrocław Mikołajów",
       "operator": "PKP Polskie Linie Kolejowe"
@@ -3848,6 +3858,7 @@
     "id": 364367833,
     "lat": 52.326914,
     "lon": 17.555245,
+    "xboxOnly": true,
     "tags": {
       "name": "Września",
       "name:de": "Wreschen",
@@ -3996,6 +4007,7 @@
     "id": 3266122070,
     "lat": 52.311815,
     "lon": 21.157664,
+    "xboxOnly": true,
     "tags": {
       "name": "Zielonka",
       "name:ru": "Зелонка",
@@ -4007,6 +4019,7 @@
     "id": 4337814887,
     "lat": 52.291452,
     "lon": 21.154021,
+    "xboxOnly": true,
     "tags": {
       "name": "Zielonka Bankowa",
       "operator": "PKP Polskie Linie Kolejowe"

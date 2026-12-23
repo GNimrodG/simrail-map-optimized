@@ -268,6 +268,11 @@ export interface OsmNode extends OsmTagged {
   lon: number;
 }
 
+export interface StoppingPoint extends OsmNode {
+  /** Only in the timetables of the Xbox servers, which run an older version of the timetables */
+  xboxOnly?: boolean;
+}
+
 /**
  * A level crossing of the game's map: "barriers" (categories A and B), "lights" (warning lights only, C) or
  * "passive" (signs only, D).

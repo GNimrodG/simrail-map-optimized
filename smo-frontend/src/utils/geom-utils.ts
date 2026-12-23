@@ -1,7 +1,7 @@
 import L from "leaflet";
 
 import { dataProvider } from "./data-manager";
-import { Signal, SignalStatus, Station } from "./types";
+import { OsmNode, Signal, SignalStatus, Station } from "./types";
 import { normalizeString } from "./ui";
 
 const STATION_PREFIX_OVERRIDES = new Map<string, string[]>([
@@ -139,14 +139,22 @@ function findStationForSignalIn(signalName: string, matchers: StationMatcher[]) 
 }
 
 export function goToSignal(signal: Signal, map: L.Map) {
-  map.flyTo([signal.Location.Y, signal.Location.X], 18, { animate: true, duration: 1 });
+  goToPoint([signal.Location.Y, signal.Location.X], 18, 5, map);
+}
 
-  // add circle around the signal for 3 seconds for better visibility
-  const circle = L.circle([signal.Location.Y, signal.Location.X], {
+export function goToStoppingPoint(stop: OsmNode, map: L.Map) {
+  goToPoint([stop.lat, stop.lon], 16, 50, map);
+}
+
+/** Flies to the point and circles it for 3 seconds for better visibility (radius in meters) */
+function goToPoint(position: L.LatLngTuple, zoom: number, radius: number, map: L.Map) {
+  map.flyTo(position, zoom, { animate: true, duration: 1 });
+
+  const circle = L.circle(position, {
     color: "red",
     fillColor: "#f03",
     fillOpacity: 0.5,
-    radius: 5,
+    radius,
   }).addTo(map);
   setTimeout(() => map?.removeLayer(circle), 3000);
 }
