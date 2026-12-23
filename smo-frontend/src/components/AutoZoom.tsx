@@ -59,8 +59,12 @@ const AutoZoomHandler = () => {
     const check = () => {
       if (isZooming(map) || performance.now() - lastZoomEnd < SETTLE_MS) return;
 
-      const bounds = map.getBounds();
       const trains = dataProvider.trainsData$.value;
+      // the followed train is gone (despawned): nothing is followed, so the zoom is the user's
+      const followed = trains.find((train) => train.TrainNoLocal === trainNo);
+      if (!followed) return;
+
+      const bounds = map.getBounds();
       const visibleTrains = trains.filter((train) =>
         bounds.contains([train.TrainData.Latitude, train.TrainData.Longitude]),
       ).length;
@@ -71,7 +75,7 @@ const AutoZoomHandler = () => {
         (station) => bounds.contains([station.Latitude, station.Longitude]),
       ).length;
 
-      const speed = trains.find((train) => train.TrainNoLocal === trainNo)?.TrainData.Velocity ?? 0;
+      const speed = followed.TrainData.Velocity ?? 0;
       const slowness = MAX_SPEED - Math.min(Math.max(speed, 0), MAX_SPEED);
 
       // what's on the map grows with the visible area, the slowness doesn't
