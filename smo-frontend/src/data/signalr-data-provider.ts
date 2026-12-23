@@ -555,6 +555,8 @@ export class SignalRDataProvider implements IDataProvider {
   simRailApiAvailable$ = new BehaviorSubject<boolean | null>(null);
 
   selectServer(serverCode: string): void {
+    // right away: the next server list, which updates it too, can take a while
+    this.selectedServerData$.next(this.serverData$.value.find((s) => s.ServerCode === serverCode) ?? null);
     this.stationsData$.next([]);
     this.unplayableStations$.next([]);
     this.trainsData$.next([]);
