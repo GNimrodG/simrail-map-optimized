@@ -1344,9 +1344,9 @@
   integrity sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==
 
 "@mantine/hooks@^9.0.0":
-  version "9.9.1"
-  resolved "https://registry.yarnpkg.com/@mantine/hooks/-/hooks-9.9.1.tgz#fcc91718ec66c28e40f0b77eb73fed221facd5df"
-  integrity sha512-kugNec0Gd0Q5o0sRAQjPRHX+ItbYf42KkjaWS4b8WzQB9BCznpWaZvBjenOF6eTgwjnId0rjiI8GmSVE04yMMw==
+  version "9.9.2"
+  resolved "https://registry.yarnpkg.com/@mantine/hooks/-/hooks-9.9.2.tgz#4dcab9927b039d670bcc535a833b28b218378290"
+  integrity sha512-1CC1enLKlQ8n9x5lAV/ejhL+Wq8ie6Jtu8oSRiHuVJ0wjKRo+5I5y5ApRbuFVDImCkZBRsmKAMmcHw1d2Itg2w==
 
 "@microsoft/signalr-protocol-msgpack@^11.0.0":
   version "11.0.0"
