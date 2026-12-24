@@ -126,11 +126,10 @@ const StationTimetableGroupedView: FunctionComponent<StationTimetableGroupedView
       });
     }
 
-    // Convert to array and sort by station name
+    // The busiest directions first, so a narrow layout wraps the minor ones to the next row and not a main direction
+    // whose name happens to sort last; equally busy ones by name.
     return Array.from(groups.values()).sort(
-      (a, b) =>
-        a.displayStation.localeCompare(b.displayStation) -
-        (a.entries.length < 10 || b.entries.length < 10 ? a.entries.length - b.entries.length : 0), // Move groups with few entries to the end
+      (a, b) => b.entries.length - a.entries.length || a.displayStation.localeCompare(b.displayStation),
     );
   }, [entryStates, t, groupByLineNumber, hidePassed]);
 
