@@ -194,7 +194,7 @@ const MainMap: FunctionComponent = () => {
         renderer={renderer}>
         <RefreshableTileLayer
           className={alternativeTheme ? "alternativemap" : "defaultmap"}
-          url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+          url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
           attribution={attributions}
         />
 

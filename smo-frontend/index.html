@@ -54,6 +54,8 @@
     <meta property="twitter:description" content="An optimized and feature rich online map for the game Simrail" />
     <meta property="og:url" content="https://smo.data-unknown.com/" />
     <link rel="canonical" href="https://smo.data-unknown.com/" />
+    <!-- the map background is the first thing fetched from another host: have the connection ready before the app asks -->
+    <link rel="preconnect" href="https://tile.openstreetmap.org" />
     <meta name="theme-color" content="#185ea5" />
     <link rel="apple-touch-icon" sizes="57x57" href="/apple-icon-57x57.png" />
     <link rel="apple-touch-icon" sizes="60x60" href="/apple-icon-60x60.png" />
