@@ -15,22 +15,28 @@ import Switch from "@mui/joy/Switch";
 import Table from "@mui/joy/Table";
 import Tooltip from "@mui/joy/Tooltip";
 import Typography from "@mui/joy/Typography";
+import L from "leaflet";
 import moment from "moment";
-import { type FunctionComponent, useContext, useMemo, useState } from "react";
+import { type FunctionComponent, type MouseEvent, useContext, useMemo, useState } from "react";
 import { useTranslation } from "react-i18next";
+import { useMap } from "react-leaflet";
+import { parse } from "wellknown";
 
 import useBehaviorSubj from "../../hooks/useBehaviorSubj";
 import useNow from "../../hooks/useNow";
 import useSpawnList, { SPAWN_LIST_HOURS } from "../../hooks/useSpawnList";
 import { dataProvider } from "../../utils/data-manager";
+import SelectedRouteContext from "../../utils/selected-route-context";
 import SelectedTrainContext from "../../utils/selected-train-context";
 import { closeSpawnList, openSpawnList, spawnListRequest$ } from "../../utils/spawn-list";
 import type { SpawnListEntry } from "../../utils/types";
 import InfoIcon from "../icons/InfoIcon";
+import RouteIcon from "../icons/route.svg?react";
 import SpawnIcon from "../icons/spawn.svg?react";
 import LengthIcon from "../markers/icons/LengthIcon";
 import WeightIcon from "../markers/icons/WeightIcon";
 import TrainConsistDisplay from "../markers/train/TrainConsistDisplay";
+import TrainTimetableModal from "../timetable/TrainTimetableModal";
 import { summarizeConsist } from "../utils/general-utils";
 
 const ALL_BORDERS = "__all__";
@@ -100,7 +106,9 @@ const ConsistChip: FunctionComponent<{ entry: SpawnListEntry }> = ({ entry }) =>
  */
 const SpawnListModal: FunctionComponent = () => {
   const { t } = useTranslation("translation", { keyPrefix: "SpawnList" });
+  const map = useMap();
   const { setSelectedTrain } = useContext(SelectedTrainContext);
+  const { setSelectedRoute } = useContext(SelectedRouteContext);
   const request = useBehaviorSubj(spawnListRequest$);
   const selectedServer = useBehaviorSubj(dataProvider.selectedServerData$);
   const isOpen = request !== null;
@@ -109,6 +117,9 @@ const SpawnListModal: FunctionComponent = () => {
 
   const [border, setBorder] = useState(request?.station ?? ALL_BORDERS);
   const [search, setSearch] = useState("");
+  // the train whose route is being looked up, and the trains that turned out to have none recorded
+  const [loadingRoute, setLoadingRoute] = useState<string | null>(null);
+  const [noRoute, setNoRoute] = useState<ReadonlySet<string>>(new Set());
   // a preference, kept across openings and reloads
   const [hideSpawned, setHideSpawned] = useLocalStorage({ key: "spawnListHideSpawned", defaultValue: false });
   // every opening starts fresh, an old search could hide the trains of the station it was opened for
@@ -151,6 +162,37 @@ const SpawnListModal: FunctionComponent = () => {
   const showTrain = (entry: SpawnListEntry) => {
     setSelectedTrain({ trainNo: entry.trainNoLocal, follow: true, paused: false });
     closeSpawnList();
+  };
+
+  /**
+   * Shows where a train runs: the track its earlier runs took. The train itself may not be on the map yet, so the map
+   * moves to the route.
+   */
+  const showRoute = (event: MouseEvent, entry: SpawnListEntry) => {
+    event.stopPropagation(); // the row of a spawned train selects the train
+    if (loadingRoute) return;
+
+    const trainNo = entry.trainNoLocal;
+    setLoadingRoute(trainNo);
+    dataProvider
+      .fetchRoutePoints(trainNo)
+      .then((lines) => {
+        const points = (lines ?? []).flatMap(
+          (line) =>
+            (parse(line) as GeoJSON.LineString | null)?.coordinates.map(([lng, lat]) => L.latLng(lat, lng)) ?? [],
+        );
+
+        if (!points.length) {
+          setNoRoute((trains) => new Set(trains).add(trainNo));
+          return;
+        }
+
+        setSelectedRoute(trainNo);
+        closeSpawnList();
+        map.fitBounds(L.latLngBounds(points), { padding: [40, 40] });
+      })
+      .catch((e) => console.error(`Failed to load the route of ${trainNo}`, e))
+      .finally(() => setLoadingRoute(null));
   };
 
   return (
@@ -241,6 +283,7 @@ const SpawnListModal: FunctionComponent = () => {
                       <th style={{ width: "22rem" }}>{t("Train")}</th>
                       <th>{t("Border")}</th>
                       <th>{t("Route")}</th>
+                      <th style={{ width: "4.5rem" }} aria-label={t("Actions")} />
                     </tr>
                   </thead>
                   <tbody>
@@ -301,6 +344,35 @@ const SpawnListModal: FunctionComponent = () => {
                           <Typography level="body-sm">
                             {entry.startStation} → {entry.endStation}
                           </Typography>
+                        </td>
+                        <td>
+                          <Stack direction="row" spacing={0.5} alignItems="center" justifyContent="flex-end">
+                            <Tooltip
+                              title={t(noRoute.has(entry.trainNoLocal) ? "NoRoute" : "ShowRoute")}
+                              placement="left"
+                              variant="outlined"
+                              arrow>
+                              {/* the span keeps the tooltip working while the button is disabled */}
+                              <span>
+                                <IconButton
+                                  size="sm"
+                                  variant="plain"
+                                  aria-label={t("ShowRoute")}
+                                  disabled={noRoute.has(entry.trainNoLocal)}
+                                  loading={loadingRoute === entry.trainNoLocal}
+                                  onClick={(e) => showRoute(e, entry)}>
+                                  <RouteIcon />
+                                </IconButton>
+                              </span>
+                            </Tooltip>
+                            <Box
+                              aria-label={t("Timetable")}
+                              // a click on the timetable icon isn't one on the row
+                              onClick={(e) => e.stopPropagation()}
+                              sx={{ display: "flex", p: 0.75, cursor: "help" }}>
+                              <TrainTimetableModal trainNoLocal={entry.trainNoLocal} scrollToStation={entry.border} />
+                            </Box>
+                          </Stack>
                         </td>
                       </tr>
                     ))}

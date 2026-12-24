@@ -233,7 +233,11 @@
         },
         "Empty": "No spawns known for the next hours yet. The border stations are learned from the live data, so the list fills up once trains have been seen spawning.",
         "EmptyForBorder": "No trains spawn here in the next hours.",
-        "ConsistFromLastRun": "Consist from the last time this train ran (it may differ this time)"
+        "ConsistFromLastRun": "Consist from the last time this train ran (it may differ this time)",
+        "ShowRoute": "Show the route on the map",
+        "NoRoute": "No route recorded for this train yet",
+        "Timetable": "Timetable",
+        "Actions": "Actions"
       },
       "TrainMakerPopup": {
         "NextSignal": "Next Signal:",
@@ -821,7 +825,11 @@
         },
         "Empty": "Für die nächsten Stunden sind noch keine Spawns bekannt. Die Grenzbahnhöfe werden aus den Live-Daten gelernt, die Liste füllt sich, sobald Züge beim Erscheinen beobachtet wurden.",
         "EmptyForBorder": "Hier erscheinen in den nächsten Stunden keine Züge.",
-        "ConsistFromLastRun": "Zuggarnitur von der letzten Fahrt dieses Zuges (kann diesmal abweichen)"
+        "ConsistFromLastRun": "Zuggarnitur von der letzten Fahrt dieses Zuges (kann diesmal abweichen)",
+        "ShowRoute": "Route auf der Karte anzeigen",
+        "NoRoute": "Für diesen Zug ist noch keine Route aufgezeichnet",
+        "Timetable": "Fahrplan",
+        "Actions": "Aktionen"
       },
       "TrainMakerPopup": {
         "NextSignal": "Nächstes Signal:",
@@ -1410,7 +1418,11 @@
         },
         "Empty": "A következő órákra még nincs ismert megjelenés. A határállomásokat az élő adatokból tanulja meg a rendszer, a lista akkor telik meg, amikor már látott megjelenő vonatokat.",
         "EmptyForBorder": "Itt a következő órákban nem jelenik meg vonat.",
-        "ConsistFromLastRun": "A vonat legutóbbi menetének összeállítása (most eltérhet)"
+        "ConsistFromLastRun": "A vonat legutóbbi menetének összeállítása (most eltérhet)",
+        "ShowRoute": "Útvonal megjelenítése a térképen",
+        "NoRoute": "Ehhez a vonathoz még nincs rögzített útvonal",
+        "Timetable": "Menetrend",
+        "Actions": "Műveletek"
       },
       "TrainMakerPopup": {
         "NextSignal": "Következő jelző:",
@@ -2003,7 +2015,11 @@
         },
         "Empty": "Önümüzdeki saatler için henüz bilinen bir spawn yok. Sınır istasyonları canlı verilerden öğrenilir; trenlerin belirdiği görüldükçe liste dolar.",
         "EmptyForBorder": "Önümüzdeki saatlerde burada tren belirmiyor.",
-        "ConsistFromLastRun": "Bu trenin son seferindeki dizilim (bu sefer farklı olabilir)"
+        "ConsistFromLastRun": "Bu trenin son seferindeki dizilim (bu sefer farklı olabilir)",
+        "ShowRoute": "Rotayı haritada göster",
+        "NoRoute": "Bu tren için henüz kayıtlı rota yok",
+        "Timetable": "Sefer tarifesi",
+        "Actions": "İşlemler"
       },
       "TrainMakerPopup": {
         "NextSignal": "Bir Sonraki Sinyal:",
@@ -2594,7 +2610,11 @@
         },
         "Empty": "Brak jeszcze znanych spawnów na najbliższe godziny. Stacje graniczne są ustalane na podstawie danych na żywo, lista zapełni się, gdy zostaną zaobserwowane pojawiające się pociągi.",
         "EmptyForBorder": "W najbliższych godzinach nie pojawi się tu żaden pociąg.",
-        "ConsistFromLastRun": "Skład z ostatniego kursu tego pociągu (tym razem może się różnić)"
+        "ConsistFromLastRun": "Skład z ostatniego kursu tego pociągu (tym razem może się różnić)",
+        "ShowRoute": "Pokaż trasę na mapie",
+        "NoRoute": "Dla tego pociągu nie zapisano jeszcze trasy",
+        "Timetable": "Rozkład jazdy",
+        "Actions": "Akcje"
       },
       "TrainMakerPopup": {
         "NextSignal": "Następny Sygnał:",
@@ -3182,7 +3202,11 @@
         },
         "Empty": "Пока нет известных появлений на ближайшие часы. Пограничные станции определяются по живым данным, список заполнится, когда будут замечены появляющиеся поезда.",
         "EmptyForBorder": "В ближайшие часы здесь поезда не появятся.",
-        "ConsistFromLastRun": "Состав с последнего рейса этого поезда (в этот раз может отличаться)"
+        "ConsistFromLastRun": "Состав с последнего рейса этого поезда (в этот раз может отличаться)",
+        "ShowRoute": "Показать маршрут на карте",
+        "NoRoute": "Для этого поезда маршрут ещё не записан",
+        "Timetable": "Расписание",
+        "Actions": "Действия"
       },
       "TrainMakerPopup": {
         "NextSignal": "Следующий сигнал:",
@@ -3770,7 +3794,11 @@
         },
         "Empty": "Поки немає відомих появ на найближчі години. Прикордонні станції визначаються за живими даними, список заповниться, коли буде помічено поїзди, що з'являються.",
         "EmptyForBorder": "Найближчими годинами тут поїзди не з'являться.",
-        "ConsistFromLastRun": "Склад з останнього рейсу цього поїзда (цього разу може відрізнятися)"
+        "ConsistFromLastRun": "Склад з останнього рейсу цього поїзда (цього разу може відрізнятися)",
+        "ShowRoute": "Показати маршрут на карті",
+        "NoRoute": "Для цього поїзда маршрут ще не записано",
+        "Timetable": "Розклад",
+        "Actions": "Дії"
       },
       "TrainMakerPopup": {
         "NextSignal": "Наступний сигнал:",

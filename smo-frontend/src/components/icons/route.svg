@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1rem" height="1rem" fill="none" stroke="currentColor">
+    <!-- a line winding from one point to another -->
+    <path d="M112 400h208a72 72 0 0 0 0-144H192a72 72 0 0 1 0-144h208" stroke-width="48" stroke-linecap="round" />
+    <circle cx="112" cy="400" r="56" fill="currentColor" stroke="none" />
+    <circle cx="400" cy="112" r="56" fill="currentColor" stroke="none" />
+</svg>
