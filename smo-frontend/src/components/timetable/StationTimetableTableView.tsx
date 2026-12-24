@@ -199,7 +199,9 @@ const StationTimetableTableView: FunctionComponent<StationTimetableTableViewProp
                       fontFamily="monospace"
                       level="body-md"
                       variant="outlined"
-                      color={train ? getColorTrainMarker(train.TrainData.Velocity) : "neutral"}>
+                      color={train ? getColorTrainMarker(train.TrainData.Velocity) : "neutral"}
+                      // an outlined text has a negative side margin, which let the icon after it touch the border
+                      sx={{ mx: 0 }}>
                       {entry.trainNoLocal}
                     </Typography>
                     {train ? (
