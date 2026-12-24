@@ -1,3 +1,4 @@
+import { useElementSize } from "@mantine/hooks";
 import Box from "@mui/joy/Box";
 import Chip from "@mui/joy/Chip";
 import Divider from "@mui/joy/Divider";
@@ -74,6 +75,9 @@ export interface StationTimetableTableViewProps {
   onPanToTrain: (train: Train) => void;
 }
 
+/** The table width (px) from which the sub-stations get their own column. */
+const SUB_STATION_COLUMN_MIN_WIDTH = 1500;
+
 const FlashingRow = styled("tr", { shouldForwardProp: (p) => p !== "shouldLeave" })<{
   shouldLeave: boolean;
 }>(({ shouldLeave, theme }) => ({
@@ -94,9 +98,15 @@ const StationTimetableTableView: FunctionComponent<StationTimetableTableViewProp
   onPanToTrain,
 }) => {
   const { t } = useTranslation("translation", { keyPrefix: "TrainTimetable" });
+  const { ref, width } = useElementSize<HTMLTableElement>();
+
+  // a wide table has room for the sub-stations in a column of their own; otherwise they're a second row
+  const subStationColumn =
+    width >= SUB_STATION_COLUMN_MIN_WIDTH && entryStates.some((state) => state.entry.subStationEntries?.length);
 
   return (
     <Table
+      ref={ref}
       size="sm"
       stickyHeader
       stickyFooter
@@ -110,6 +120,7 @@ const StationTimetableTableView: FunctionComponent<StationTimetableTableViewProp
         "& th:nth-of-type(6), & td:nth-of-type(6)": { width: 120 },
         "& th:nth-of-type(7), & td:nth-of-type(7)": { width: 40 },
         "& th:nth-of-type(8), & td:nth-of-type(8)": { width: 125 },
+        "& th:nth-of-type(9), & td:nth-of-type(9)": { width: 420 },
         "& thead th": {
           bgcolor: "background.surface",
         },
@@ -124,6 +135,7 @@ const StationTimetableTableView: FunctionComponent<StationTimetableTableViewProp
           <th style={{ textAlign: "center" }}>{t("To")}</th>
           <th>{t("Line")}</th>
           <th>{t("Stop")}</th>
+          {subStationColumn && <th>{t("SubStation.Column")}</th>}
         </tr>
       </thead>
       <tbody>
@@ -176,7 +188,10 @@ const StationTimetableTableView: FunctionComponent<StationTimetableTableViewProp
             <Fragment key={`${entry.trainNoLocal}-${entry.index}`}>
               <FlashingRow
                 shouldLeave={shouldLeave}
-                sx={{ color: rowColor, ...(hasSubStations && { "&&& > td": { borderBottom: 0 } }) }}>
+                sx={{
+                  color: rowColor,
+                  ...(hasSubStations && !subStationColumn && { "&&& > td": { borderBottom: 0 } }),
+                }}>
                 {/* Train No */}
                 <td>
                   <Stack direction="row" spacing={0.5} alignItems="center" flexWrap="wrap" useFlexGap>
@@ -432,8 +447,13 @@ const StationTimetableTableView: FunctionComponent<StationTimetableTableViewProp
                     </Typography>
                   )}
                 </td>
+                {subStationColumn && (
+                  <td>
+                    <SubStationStrip entry={entry} trainIndex={train?.TrainData.VDDelayedTimetableIndex} past={past} />
+                  </td>
+                )}
               </FlashingRow>
-              {hasSubStations && (
+              {hasSubStations && !subStationColumn && (
                 <Box component="tr" sx={{ color: rowColor }}>
                   <Box component="td" colSpan={8} sx={{ "&&": { height: "auto", pt: 0 } }}>
                     <SubStationStrip entry={entry} trainIndex={train?.TrainData.VDDelayedTimetableIndex} past={past} />

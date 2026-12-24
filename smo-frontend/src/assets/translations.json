@@ -528,6 +528,7 @@
           "Full": "This train is between two stations controlled from here: {{from}} → {{to}}."
         },
         "SubStation": {
+          "Column": "Sub-stations",
           "NonStop": "non-stop",
           "Stops": "{{stationName}}: stops here",
           "Passes": "{{stationName}}: runs through without stopping"
@@ -1121,6 +1122,7 @@
           "Full": "Dieser Zug ist zwischen zwei von hier gesteuerten Stationen: {{from}} → {{to}}."
         },
         "SubStation": {
+          "Column": "Unterstationen",
           "NonStop": "Durchfahrt",
           "Stops": "{{stationName}}: hält hier",
           "Passes": "{{stationName}}: Durchfahrt ohne Halt"
@@ -1718,6 +1720,7 @@
           "Full": "Ez a vonat két innen irányított állomás között van: {{from}} → {{to}}."
         },
         "SubStation": {
+          "Column": "Alállomások",
           "NonStop": "áthalad",
           "Stops": "{{stationName}}: itt megáll",
           "Passes": "{{stationName}}: megállás nélkül áthalad"
@@ -2313,6 +2316,7 @@
           "Full": "Bu tren buradan kontrol edilen iki istasyon arasında: {{from}} → {{to}}."
         },
         "SubStation": {
+          "Column": "Alt istasyonlar",
           "NonStop": "durmaz",
           "Stops": "{{stationName}}: burada durur",
           "Passes": "{{stationName}}: durmadan geçer"
@@ -2905,6 +2909,7 @@
           "Full": "Pociąg jest między dwiema stacjami sterowanymi stąd: {{from}} → {{to}}."
         },
         "SubStation": {
+          "Column": "Podstacje",
           "NonStop": "bez postoju",
           "Stops": "{{stationName}}: zatrzymuje się",
           "Passes": "{{stationName}}: przejeżdża bez zatrzymania"
@@ -3497,6 +3502,7 @@
           "Full": "Этот поезд между двумя станциями, управляемыми отсюда: {{from}} → {{to}}."
         },
         "SubStation": {
+          "Column": "Подстанции",
           "NonStop": "без остановки",
           "Stops": "{{stationName}}: останавливается",
           "Passes": "{{stationName}}: проследует без остановки"
@@ -4089,6 +4095,7 @@
           "Full": "Цей поїзд між двома станціями, керованими звідси: {{from}} → {{to}}."
         },
         "SubStation": {
+          "Column": "Підстанції",
           "NonStop": "без зупинки",
           "Stops": "{{stationName}}: зупиняється",
           "Passes": "{{stationName}}: прямує без зупинки"
