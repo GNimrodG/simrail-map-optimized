@@ -155,6 +155,15 @@
   object-fit: cover;
 }
 
+/* outside the playable area the robot icon turns yellow; a picture goes grey instead */
+.icon.bot.front-view.non-playable {
+  background-color: var(--joy-palette-neutral-400);
+}
+
+.icon.bot.front-view.non-playable img {
+  filter: grayscale(1) brightness(0.8);
+}
+
 .icon.bot svg {
   fill: var(--joy-palette-text-primary);
 }
