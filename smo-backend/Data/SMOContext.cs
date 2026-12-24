@@ -79,6 +79,12 @@ public class SmoContext(DbContextOptions<SmoContext> options) : DbContext(option
         modelBuilder.Entity<RoutePoint>()
             .Property(rp => rp.Id)
             .HasDefaultValueSql("nextval('route_point_id_seq')");
+
+        // the primary key starts with the service, so a query for a time range alone read the whole table;
+        // the rows are only ever appended in time order, which a small block range index covers
+        modelBuilder.Entity<Stat>()
+            .HasIndex(s => s.CreatedAt)
+            .HasMethod("brin");
     }
 
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
