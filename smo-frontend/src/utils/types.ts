@@ -116,6 +116,8 @@ export interface Station {
           // Note: SteamId uses "null" as a string for null values
           SteamId: string;
           XboxId: string | null;
+          /** Since when the player has been at the station (first seen there), null when that isn't known */
+          Since?: Date | null;
         },
       ]
     | never[];
@@ -132,6 +134,7 @@ export interface PartialStation {
       ServerCode: string;
       SteamId: string;
       XboxId: string | null;
+      Since?: Date | null;
     },
   ];
 }

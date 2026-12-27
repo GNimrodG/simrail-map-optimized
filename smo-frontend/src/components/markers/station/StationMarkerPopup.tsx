@@ -52,6 +52,7 @@ import Loading from "../../Loading";
 import SteamProfileDisplay from "../../profile/SteamProfileDisplay";
 import XboxProfileDisplay from "../../profile/XboxProfileDisplay";
 import SignalSpeedDisplay from "../../utils/SignalSpeedDisplay";
+import DispatcherDuration from "./DispatcherDuration";
 import RemoteControlStationDisplay from "./RemoteControlStationDisplay";
 import WikiTrackLayouts from "./WikiTrackLayouts";
 
@@ -304,6 +305,8 @@ const StationMarkerPopup: FunctionComponent<StationMarkerPopupProps> = ({
           ) : (
             <SteamProfileDisplay profile={userData} steamId={station.DispatchedBy[0].SteamId} />
           ))}
+
+        {station.DispatchedBy?.[0]?.Since && <DispatcherDuration since={station.DispatchedBy[0].Since} />}
 
         {!!layoutDefs && (
           <Button
