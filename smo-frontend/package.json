@@ -15,7 +15,7 @@
   "dependencies": {
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
-    "@fontsource/inter": "^5.2.0",
+    "@fontsource/inter": "^6.0.0",
     "@mantine/hooks": "^9.0.0",
     "@microsoft/signalr": "^11.0.0",
     "@microsoft/signalr-protocol-msgpack": "^11.0.0",

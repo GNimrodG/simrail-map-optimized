@@ -1242,10 +1242,10 @@
   resolved "https://registry.yarnpkg.com/@floating-ui/utils/-/utils-0.2.10.tgz#a2a1e3812d14525f725d011a73eceb41fef5bc1c"
   integrity sha512-aGTxbpbg8/b5JfU1HXSrbH3wXZuLPJcNEcZQFMxLs3oSzgtVu6nFPkbbGGUvBcUjKV2YyB9Wxxabo+HEH9tcRQ==
 
-"@fontsource/inter@^5.2.0":
-  version "5.3.2"
-  resolved "https://registry.yarnpkg.com/@fontsource/inter/-/inter-5.3.2.tgz#eacdd92431352470eb4ffba7e762a54076a614d0"
-  integrity sha512-I+pXQo1WKffhFiryhbijhnUhoTYAy5WXaAXrRWe7VzMFEKUyQEnSrbNB3IogsYpw1rD0RUNm5SzrV5CCuBMQ7w==
+"@fontsource/inter@^6.0.0":
+  version "6.0.0"
+  resolved "https://registry.yarnpkg.com/@fontsource/inter/-/inter-6.0.0.tgz#2e914e9415c8b294642843153f751f95e15ed995"
+  integrity sha512-Czbu4oqh7nsu/uczFIfuTZue8ErqDNBOeIAb88RxiXkmVIEI2SHxWH/aIMO0XXqKx8FNDvLBAoA6pEgJjMILDw==
 
 "@humanfs/core@^0.19.2":
   version "0.19.2"
