@@ -590,6 +590,8 @@
       "DispatcherSounds": {
         "Departure": "Train {{train}} is due to leave at {{time}}, but signal {{signal}} is at stop",
         "Approach": "Train {{train}} is approaching entry signal {{signal}}, which is at stop",
+        "Waiting": "Train {{train}} has been standing at entry signal {{signal}} for {{count}} min",
+        "Silence": "Silence for train {{train}}",
         "Dismiss": "Dismiss"
       },
       "WhistleSignWarning": {
@@ -1197,6 +1199,8 @@
       "DispatcherSounds": {
         "Departure": "Zug {{train}} soll um {{time}} abfahren, aber Signal {{signal}} zeigt Halt",
         "Approach": "Zug {{train}} nähert sich dem Einfahrsignal {{signal}}, das Halt zeigt",
+        "Waiting": "Zug {{train}} steht seit {{count}} Min. vor dem Einfahrsignal {{signal}}",
+        "Silence": "Für Zug {{train}} stummschalten",
         "Dismiss": "Schließen"
       },
       "WhistleSignWarning": {
@@ -1808,6 +1812,8 @@
       "DispatcherSounds": {
         "Departure": "A(z) {{train}} vonatnak {{time}}-kor indulnia kell, de a(z) {{signal}} jelző megállj állásban van",
         "Approach": "A(z) {{train}} vonat a megállj állású {{signal}} bejárati jelzőhöz közeledik",
+        "Waiting": "A(z) {{train}} vonat {{count}} perce áll a(z) {{signal}} bejárati jelzőnél",
+        "Silence": "Némítás a(z) {{train}} vonatnál",
         "Dismiss": "Bezárás"
       },
       "WhistleSignWarning": {
@@ -2417,6 +2423,8 @@
       "DispatcherSounds": {
         "Departure": "{{train}} treni {{time}} saatinde kalkmalı, ancak {{signal}} sinyali kırmızı",
         "Approach": "{{train}} treni kırmızı olan {{signal}} giriş sinyaline yaklaşıyor",
+        "Waiting": "{{train}} treni {{count}} dakikadır {{signal}} giriş sinyalinde bekliyor",
+        "Silence": "{{train}} treni için sustur",
         "Dismiss": "Kapat"
       },
       "WhistleSignWarning": {
@@ -3023,6 +3031,8 @@
       "DispatcherSounds": {
         "Departure": "Pociąg {{train}} ma odjechać o {{time}}, ale semafor {{signal}} wskazuje „Stój”",
         "Approach": "Pociąg {{train}} zbliża się do semafora wjazdowego {{signal}}, który wskazuje „Stój”",
+        "Waiting": "Pociąg {{train}} stoi od {{count}} min przed semaforem wjazdowym {{signal}}",
+        "Silence": "Wycisz dla pociągu {{train}}",
         "Dismiss": "Zamknij"
       },
       "WhistleSignWarning": {
@@ -3629,6 +3639,8 @@
       "DispatcherSounds": {
         "Departure": "Поезд {{train}} должен отправиться в {{time}}, но сигнал {{signal}} закрыт",
         "Approach": "Поезд {{train}} приближается к закрытому входному сигналу {{signal}}",
+        "Waiting": "Поезд {{train}} стоит у входного сигнала {{signal}} уже {{count}} мин",
+        "Silence": "Не напоминать о поезде {{train}}",
         "Dismiss": "Закрыть"
       },
       "WhistleSignWarning": {
@@ -4235,6 +4247,8 @@
       "DispatcherSounds": {
         "Departure": "Поїзд {{train}} має відправитися о {{time}}, але сигнал {{signal}} закритий",
         "Approach": "Поїзд {{train}} наближається до закритого вхідного сигналу {{signal}}",
+        "Waiting": "Поїзд {{train}} стоїть біля вхідного сигналу {{signal}} вже {{count}} хв",
+        "Silence": "Не нагадувати про поїзд {{train}}",
         "Dismiss": "Закрити"
       },
       "WhistleSignWarning": {
