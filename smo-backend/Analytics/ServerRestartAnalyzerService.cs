@@ -58,6 +58,12 @@ public class ServerRestartAnalyzerService(
     private const int MinObservedWeekdays = 2;
 
     /// <summary>
+    ///     A weekday observed fewer times than that gets the schedule of all the days of its kind (Monday to Friday, or
+    ///     the weekend), when at least this many of those were observed.
+    /// </summary>
+    private const int MinPooledDays = 4;
+
+    /// <summary>
     ///     A slot missed on this many of its last days in a row is no longer part of the schedule.
     /// </summary>
     private const int DiscontinuedAfterMisses = 2;
@@ -331,22 +337,8 @@ public class ServerRestartAnalyzerService(
                 .OrderBy(t => t.Minute)
                 .ToArray();
 
-            foreach (var slot in SplitIntoSlots(restartsOnWeekday))
-            {
-                var minute = slot[slot.Count / 2].Minute; // median
-                var hitDays = restartsOnWeekday
-                    .Where(t => Math.Abs(t.Minute - minute) <= SlotToleranceMinutes)
-                    .Select(t => t.Day)
-                    .Distinct()
-                    .Count();
-
-                var confidence = (double)hitDays / dayCount;
-                if (confidence < MinSlotConfidence) continue;
-
-                if (!schedule.TryGetValue(weekdayDays.Key, out var slots))
-                    schedule[weekdayDays.Key] = slots = [];
-                slots.Add((minute, confidence));
-            }
+            var weekdaySchedule = LearnSlots(restartsOnWeekday, dayCount);
+            if (weekdaySchedule.Count > 0) schedule[weekdayDays.Key] = weekdaySchedule;
 
             // how often there was a restart outside the schedule in each hour of this weekday (updates, crashes)
             var weekdaySlots = schedule.GetValueOrDefault(weekdayDays.Key) ?? [];
@@ -375,6 +367,7 @@ public class ServerRestartAnalyzerService(
             }
         }
 
+        AddPooledSchedules(schedule, localRestarts, observedDays);
         AdaptToScheduleChanges(schedule, localRestarts, observedDays, today, nowUtc);
 
         for (var day = today; day <= today.AddDays(7); day = day.AddDays(1))
@@ -403,6 +396,66 @@ public class ServerRestartAnalyzerService(
         }
 
         return new(null, null);
+    }
+
+    /// <summary>
+    ///     The slots (times of day) with a restart on at least <see cref="MinSlotConfidence" /> of the given days.
+    /// </summary>
+    /// <param name="restarts">The restarts of those days, ordered by time of day.</param>
+    /// <param name="dayCount">The number of observed days.</param>
+    private static List<(int Minute, double Confidence)> LearnSlots((DateTime Day, int Minute)[] restarts,
+        int dayCount)
+    {
+        var slots = new List<(int Minute, double Confidence)>();
+        foreach (var slot in SplitIntoSlots(restarts))
+        {
+            var minute = slot[slot.Count / 2].Minute; // median
+            var hitDays = restarts
+                .Where(t => Math.Abs(t.Minute - minute) <= SlotToleranceMinutes)
+                .Select(t => t.Day)
+                .Distinct()
+                .Count();
+
+            var confidence = (double)hitDays / dayCount;
+            if (confidence >= MinSlotConfidence) slots.Add((minute, confidence));
+        }
+
+        return slots;
+    }
+
+    /// <summary>
+    ///     Gives a schedule to the weekdays that were observed too few times to learn their own (a server that is only
+    ///     a week or two old): the one learned from all the observed days of the same kind (Monday to Friday, or the
+    ///     weekend) together. Without it the next restart of a new server was predicted for the first weekday it had
+    ///     already seen twice, days away.
+    /// </summary>
+    private static void AddPooledSchedules(Dictionary<DayOfWeek, List<(int Minute, double Confidence)>> schedule,
+        DateTime[] localRestarts, List<DateTime> observedDays)
+    {
+        static bool IsWeekend(DayOfWeek weekday) => weekday is DayOfWeek.Saturday or DayOfWeek.Sunday;
+
+        foreach (var kind in observedDays.GroupBy(d => IsWeekend(d.DayOfWeek)))
+        {
+            var days = kind.ToHashSet();
+            if (days.Count < MinPooledDays) continue;
+
+            var unlearned = Enum.GetValues<DayOfWeek>()
+                .Where(weekday => IsWeekend(weekday) == kind.Key &&
+                                  days.Count(d => d.DayOfWeek == weekday) < MinObservedWeekdays)
+                .ToArray();
+            if (unlearned.Length == 0) continue;
+
+            var restarts = localRestarts
+                .Where(t => days.Contains(t.Date))
+                .Select(t => (Day: t.Date, Minute: (int)t.TimeOfDay.TotalMinutes))
+                .OrderBy(t => t.Minute)
+                .ToArray();
+
+            var slots = LearnSlots(restarts, days.Count);
+            if (slots.Count == 0) continue;
+
+            foreach (var weekday in unlearned) schedule[weekday] = [.. slots];
+        }
     }
 
     /// <summary>

@@ -261,6 +261,23 @@ public class ServerRestartAnalyzerServiceTests(ITestOutputHelper output)
         Predict(history, Local(2026, 10, 20, 12, 0)).Time.Should().BeNull();
     }
 
+    [Fact]
+    public void PredictFromHistory_NewServer_UsesTheOtherWeekdaysForOnesSeenOnce()
+    {
+        // ten days old: 01:35 and 09:35 on weekdays, only 09:35 on the weekend
+        var history = Daily(new(2026, 12, 17), new(2026, 12, 27), 9, 35)
+            .Concat(Daily(new(2026, 12, 18), new(2026, 12, 25), 1, 35).Where(r =>
+                TimeZoneInfo.ConvertTimeFromUtc(r.RestartTime, Warsaw).DayOfWeek is not
+                    (DayOfWeek.Saturday or DayOfWeek.Sunday)))
+            .ToArray();
+
+        // Sunday afternoon: Monday was only seen once, but it's a weekday like the others, not Friday's 01:35
+        var prediction = Predict(history, Local(2026, 12, 27, 14, 30));
+
+        prediction.Time.Should().Be(Local(2026, 12, 28, 1, 35));
+        prediction.ScheduleConfidence.Should().Be(1);
+    }
+
     /// <summary>
     ///     Replays 8 weeks of real restarts: every hour of the last 3 weeks, the shown prediction (confidence ≥ 0.9)
     ///     must match the next real restart within 15 minutes at least 90% of the time.
