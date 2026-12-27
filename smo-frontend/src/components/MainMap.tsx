@@ -59,6 +59,7 @@ const CrossingsLayer = lazyChunk(() => import("./layers/CrossingsLayer"));
 const DependentSignalsLayer = lazyChunk(() => import("./layers/DependentSignalsLayer"));
 const ShuntingSignalsLayer = lazyChunk(() => import("./layers/ShuntingSignalsLayer"));
 const WhistleSignWarning = lazyChunk(() => import("./WhistleSignWarning"));
+const DispatcherSounds = lazyChunk(() => import("./DispatcherSounds"));
 
 function migrateMarkerLayers(layers: string[]) {
   const migratedLayers = layers.flatMap((layer) => {
@@ -84,6 +85,7 @@ const MainMap: FunctionComponent = () => {
   const showGradientLegend = visibleLayers.includes("railmap-gradient");
   const [layerOpacities] = useSetting("layerOpacities");
   const [whistleSignWarnings] = useSetting("whistleSignWarnings");
+  const [dispatcherSounds] = useSetting("dispatcherSounds");
 
   const [renderer] = useState(() => new L.Canvas());
   const [map, setMap] = useState<L.Map | null>(null);
@@ -416,6 +418,13 @@ const MainMap: FunctionComponent = () => {
               </Suspense>
             </ErrorBoundary>
           </Box>
+        )}
+        {dispatcherSounds && (
+          <ErrorBoundary location="MainMap - DispatcherSounds">
+            <Suspense fallback={null}>
+              <DispatcherSounds />
+            </Suspense>
+          </ErrorBoundary>
         )}
         <AutoZoomHandler />
         <AutoFollowMe />

@@ -95,6 +95,8 @@ const Settings: FunctionComponent = () => {
           <SettingCheckbox settingKey="showLocomotivesInMarkers" />
           <SettingCheckbox settingKey="rotateSignalIcons" />
           <SettingCheckbox settingKey="whistleSignWarnings" />
+          <SettingCheckbox settingKey="dispatcherSounds" />
+          <SettingSlider settingKey="dispatcherSoundVolume" min={0} max={100} step={5} />
           <SettingCheckbox settingKey="disableLowSpeedWarning" />
           <SettingCheckbox settingKey="disableServerRestartWarning" />
           <SettingCheckbox settingKey="reduceBackgroundUpdates" />

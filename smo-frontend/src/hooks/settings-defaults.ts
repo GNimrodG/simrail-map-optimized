@@ -50,6 +50,10 @@ export const SETTINGS = {
   } as Record<string, number>,
   rotateSignalIcons: true,
   whistleSignWarnings: false,
+  /** Sounds for a dispatcher: a train due to leave or approaching an entry signal while its signal is at stop */
+  dispatcherSounds: true,
+  /** 0-100 */
+  dispatcherSoundVolume: 50,
   disableLowSpeedWarning: false,
   disableServerRestartWarning: false,
   autoZoom: false,

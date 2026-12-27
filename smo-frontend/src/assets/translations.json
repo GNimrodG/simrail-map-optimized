@@ -197,6 +197,13 @@
         "whistleSignWarnings": {
           "Label": "Warn about whistle signs ahead of the followed train",
           "Description": "Like a navigation app's speed camera warning: shows the distance to the next W6 / W6b / W7 sign, where the driver sounds the horn (Rp1)."
+        },
+        "dispatcherSounds": {
+          "Label": "Dispatcher sounds",
+          "Description": "At the post you dispatch (set your Steam ID above), otherwise at the station whose timetable is open: a chime when a train is due to leave within 30 seconds but its signal is at stop, and three beeps when a train approaches an entry signal that is at stop."
+        },
+        "dispatcherSoundVolume": {
+          "Label": "Dispatcher sound volume"
         }
       },
       "ServerTrainList": {
@@ -580,6 +587,11 @@
         "W6b": "W6b: level crossing ahead, sound the horn (Rp1)",
         "W7": "W7: track works, sound the horn (Rp1)"
       },
+      "DispatcherSounds": {
+        "Departure": "Train {{train}} is due to leave at {{time}}, but signal {{signal}} is at stop",
+        "Approach": "Train {{train}} is approaching entry signal {{signal}}, which is at stop",
+        "Dismiss": "Dismiss"
+      },
       "WhistleSignWarning": {
         "W6": "Sound the horn (W6)",
         "W6b": "Level crossing ahead: sound the horn (W6b)",
@@ -791,6 +803,13 @@
         "whistleSignWarnings": {
           "Label": "Vor Pfeiftafeln vor dem verfolgten Zug warnen",
           "Description": "Wie die Blitzerwarnung einer Navi-App: zeigt die Entfernung zur nächsten W6- / W6b- / W7-Tafel, an der der Triebfahrzeugführer das Achtungssignal (Rp1) gibt."
+        },
+        "dispatcherSounds": {
+          "Label": "Fahrdienstleiter-Töne",
+          "Description": "Am Stellwerk, das du bedienst (Steam-ID oben eintragen), sonst am Bahnhof, dessen Fahrplan geöffnet ist: ein Gong, wenn ein Zug in 30 Sekunden abfahren soll, sein Signal aber Halt zeigt, und drei Pieptöne, wenn sich ein Zug einem Halt zeigenden Einfahrsignal nähert."
+        },
+        "dispatcherSoundVolume": {
+          "Label": "Lautstärke der Fahrdienstleiter-Töne"
         }
       },
       "ServerTrainList": {
@@ -1175,6 +1194,11 @@
         "W6b": "W6b: Achtungssignal (Rp1) geben, Bahnübergang voraus",
         "W7": "W7: Achtungssignal (Rp1) geben, Gleisarbeiten"
       },
+      "DispatcherSounds": {
+        "Departure": "Zug {{train}} soll um {{time}} abfahren, aber Signal {{signal}} zeigt Halt",
+        "Approach": "Zug {{train}} nähert sich dem Einfahrsignal {{signal}}, das Halt zeigt",
+        "Dismiss": "Schließen"
+      },
       "WhistleSignWarning": {
         "W6": "Achtungssignal geben (W6)",
         "W6b": "Bahnübergang: Achtungssignal geben (W6b)",
@@ -1386,6 +1410,13 @@
         "whistleSignWarnings": {
           "Label": "Figyelmeztetés a követett vonat előtti sípjelzőkre",
           "Description": "Mint egy navigációs app traffipax-figyelmeztetése: mutatja a távolságot a következő W6 / W6b / W7 jelzőig, ahol a mozdonyvezető „Vigyázz” hangjelzést (Rp1) ad."
+        },
+        "dispatcherSounds": {
+          "Label": "Forgalmi szolgálattevő hangjelzései",
+          "Description": "Azon a szolgálati helyen, ahol te vagy a forgalmista (add meg fent a Steam-azonosítódat), egyébként annál az állomásnál, amelynek a menetrendje nyitva van: gong, ha egy vonatnak 30 másodpercen belül indulnia kell, de a jelzője megállj állásban van, és három sípolás, ha egy vonat megállj állású bejárati jelzőhöz közeledik."
+        },
+        "dispatcherSoundVolume": {
+          "Label": "Forgalmista hangjelzések hangereje"
         }
       },
       "ServerTrainList": {
@@ -1774,6 +1805,11 @@
         "W6b": "W6b: adjon „Vigyázz” hangjelzést (Rp1), vasúti átjáró következik",
         "W7": "W7: adjon „Vigyázz” hangjelzést (Rp1), pályamunka"
       },
+      "DispatcherSounds": {
+        "Departure": "A(z) {{train}} vonatnak {{time}}-kor indulnia kell, de a(z) {{signal}} jelző megállj állásban van",
+        "Approach": "A(z) {{train}} vonat a megállj állású {{signal}} bejárati jelzőhöz közeledik",
+        "Dismiss": "Bezárás"
+      },
       "WhistleSignWarning": {
         "W6": "„Vigyázz” hangjelzés (W6)",
         "W6b": "Vasúti átjáró: „Vigyázz” hangjelzés (W6b)",
@@ -1985,6 +2021,13 @@
         "whistleSignWarnings": {
           "Label": "Takip edilen trenin önündeki düdük levhaları için uyar",
           "Description": "Navigasyon uygulamasının radar uyarısı gibi: makinistin \"Dikkat\" sesli işaretini (Rp1) verdiği bir sonraki W6 / W6b / W7 levhasına olan mesafeyi gösterir."
+        },
+        "dispatcherSounds": {
+          "Label": "Hareket memuru sesleri",
+          "Description": "Görev yaptığınız noktada (yukarıda Steam kimliğinizi girin), aksi halde tarifesi açık olan istasyonda: bir trenin 30 saniye içinde kalkması gerekirken sinyali kırmızıysa bir gong, bir tren kırmızı bir giriş sinyaline yaklaşırken üç bip sesi."
+        },
+        "dispatcherSoundVolume": {
+          "Label": "Hareket memuru ses düzeyi"
         }
       },
       "ServerTrainList": {
@@ -2371,6 +2414,11 @@
         "W6b": "W6b: \"Dikkat\" sesli işaretini verin (Rp1), ileride hemzemin geçit",
         "W7": "W7: \"Dikkat\" sesli işaretini verin (Rp1), hat çalışması"
       },
+      "DispatcherSounds": {
+        "Departure": "{{train}} treni {{time}} saatinde kalkmalı, ancak {{signal}} sinyali kırmızı",
+        "Approach": "{{train}} treni kırmızı olan {{signal}} giriş sinyaline yaklaşıyor",
+        "Dismiss": "Kapat"
+      },
       "WhistleSignWarning": {
         "W6": "\"Dikkat\" sesli işaretini verin (W6)",
         "W6b": "Hemzemin geçit: \"Dikkat\" sesli işaretini verin (W6b)",
@@ -2582,6 +2630,13 @@
         "whistleSignWarnings": {
           "Label": "Ostrzegaj o wskaźnikach W6 / W6b / W7 przed śledzonym pociągiem",
           "Description": "Jak ostrzeżenie o fotoradarze w nawigacji: pokazuje odległość do najbliższego wskaźnika W6 / W6b / W7, przy którym maszynista podaje sygnał „Baczność” (Rp1)."
+        },
+        "dispatcherSounds": {
+          "Label": "Dźwięki dla dyżurnego ruchu",
+          "Description": "Na posterunku, który obsługujesz (podaj wyżej swój identyfikator Steam), a w przeciwnym razie na stacji, której rozkład jest otwarty: gong, gdy pociąg ma odjechać w ciągu 30 sekund, a jego semafor wskazuje „Stój”, oraz trzy sygnały, gdy pociąg zbliża się do semafora wjazdowego wskazującego „Stój”."
+        },
+        "dispatcherSoundVolume": {
+          "Label": "Głośność dźwięków dyżurnego"
         }
       },
       "ServerTrainList": {
@@ -2965,6 +3020,11 @@
         "W6b": "W6b: podać sygnał „Baczność” (Rp1), przejazd kolejowy",
         "W7": "W7: podać sygnał „Baczność” (Rp1), roboty torowe"
       },
+      "DispatcherSounds": {
+        "Departure": "Pociąg {{train}} ma odjechać o {{time}}, ale semafor {{signal}} wskazuje „Stój”",
+        "Approach": "Pociąg {{train}} zbliża się do semafora wjazdowego {{signal}}, który wskazuje „Stój”",
+        "Dismiss": "Zamknij"
+      },
       "WhistleSignWarning": {
         "W6": "Podać sygnał „Baczność” (W6)",
         "W6b": "Przejazd: podać sygnał „Baczność” (W6b)",
@@ -3176,6 +3236,13 @@
         "whistleSignWarnings": {
           "Label": "Предупреждать о свистковых знаках перед отслеживаемым поездом",
           "Description": "Как предупреждение о камере в навигаторе: показывает расстояние до следующего знака W6 / W6b / W7, где машинист подаёт сигнал «Внимание» (Rp1)."
+        },
+        "dispatcherSounds": {
+          "Label": "Звуки для дежурного",
+          "Description": "На посту, которым вы управляете (укажите выше свой Steam ID), иначе на станции, расписание которой открыто: гонг, когда поезд должен отправиться в течение 30 секунд, а его сигнал закрыт, и три гудка, когда поезд приближается к закрытому входному сигналу."
+        },
+        "dispatcherSoundVolume": {
+          "Label": "Громкость звуков дежурного"
         }
       },
       "ServerTrainList": {
@@ -3559,6 +3626,11 @@
         "W6b": "W6b: подать сигнал «Внимание» (Rp1), впереди переезд",
         "W7": "W7: подать сигнал «Внимание» (Rp1), путевые работы"
       },
+      "DispatcherSounds": {
+        "Departure": "Поезд {{train}} должен отправиться в {{time}}, но сигнал {{signal}} закрыт",
+        "Approach": "Поезд {{train}} приближается к закрытому входному сигналу {{signal}}",
+        "Dismiss": "Закрыть"
+      },
       "WhistleSignWarning": {
         "W6": "Подать сигнал «Внимание» (W6)",
         "W6b": "Переезд: подать сигнал «Внимание» (W6b)",
@@ -3770,6 +3842,13 @@
         "whistleSignWarnings": {
           "Label": "Попереджати про свисткові знаки перед поїздом, за яким стежите",
           "Description": "Як попередження про камеру в навігаторі: показує відстань до наступного знака W6 / W6b / W7, де машиніст подає сигнал «Увага» (Rp1)."
+        },
+        "dispatcherSounds": {
+          "Label": "Звуки для чергового",
+          "Description": "На посту, яким ви керуєте (вкажіть вище свій Steam ID), інакше на станції, розклад якої відкрито: гонг, коли поїзд має відправитися протягом 30 секунд, а його сигнал закритий, і три гудки, коли поїзд наближається до закритого вхідного сигналу."
+        },
+        "dispatcherSoundVolume": {
+          "Label": "Гучність звуків чергового"
         }
       },
       "ServerTrainList": {
@@ -4152,6 +4231,11 @@
         "W6a": "W6a: попереду переїзд",
         "W6b": "W6b: подати сигнал «Увага» (Rp1), попереду переїзд",
         "W7": "W7: подати сигнал «Увага» (Rp1), колійні роботи"
+      },
+      "DispatcherSounds": {
+        "Departure": "Поїзд {{train}} має відправитися о {{time}}, але сигнал {{signal}} закритий",
+        "Approach": "Поїзд {{train}} наближається до закритого вхідного сигналу {{signal}}",
+        "Dismiss": "Закрити"
       },
       "WhistleSignWarning": {
         "W6": "Подати сигнал «Увага» (W6)",
