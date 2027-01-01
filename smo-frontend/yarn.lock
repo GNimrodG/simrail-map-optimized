@@ -1243,9 +1243,9 @@
   integrity sha512-aGTxbpbg8/b5JfU1HXSrbH3wXZuLPJcNEcZQFMxLs3oSzgtVu6nFPkbbGGUvBcUjKV2YyB9Wxxabo+HEH9tcRQ==
 
 "@fontsource/inter@^6.0.0":
-  version "6.0.2"
-  resolved "https://registry.yarnpkg.com/@fontsource/inter/-/inter-6.0.2.tgz#ee8fcab4ee505d6d798339288fc4125dbe8b5556"
-  integrity sha512-lQb2D94cYgDZBCXDv8N9LUyogl7BaUOoCsn1moNssfGnNXQ0tb237OOjIor8CbF4j6i0QGPwn1pLi501eKofog==
+  version "6.0.3"
+  resolved "https://registry.yarnpkg.com/@fontsource/inter/-/inter-6.0.3.tgz#b685ab74032311325fd052d2bf15497fb41220d4"
+  integrity sha512-bec0XIIn0aTJnXLtQA29WYK8vowkie5Z1lId4mYznNr3YS/2sHQ4nr1/lFxKHnC82+rXoPwTCeA5POVi06knkw==
 
 "@humanfs/core@^0.19.2":
   version "0.19.2"
