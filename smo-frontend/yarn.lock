@@ -5357,9 +5357,9 @@ lower-case@^2.0.2:
     tslib "^2.0.3"
 
 lru-cache@^11.0.0, lru-cache@^11.2.4:
-  version "11.6.8"
-  resolved "https://registry.yarnpkg.com/lru-cache/-/lru-cache-11.6.8.tgz#5f6330a8b417537b1a00a002371a5b179ff2e11c"
-  integrity sha512-i5hM0ZXY5JtjWdztpdosleuUR+K6aeGoSVFH/Z7lDjIqUnnBtE/2HtDUvlunLvWM1o/iGRUmjzV6mN1iDgtCyA==
+  version "11.6.9"
+  resolved "https://registry.yarnpkg.com/lru-cache/-/lru-cache-11.6.9.tgz#c5a477eeccd3a5da398fbe39354b00300f2c0e14"
+  integrity sha512-S9Si6keZAP3+JCmr+SK2GnQlSatozVlPCuiZfo5/afBiDKVBfn1f7m5W2VcAk5IgeztzvsfM7Qe8ndF4f5F+jQ==
 
 lru-cache@^5.1.1:
   version "5.1.1"
