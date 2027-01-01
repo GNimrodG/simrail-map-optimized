@@ -5807,9 +5807,9 @@ react-leaflet@^5.0.0:
     "@react-leaflet/core" "^3.0.0"
 
 react-window@^2.0.0:
-  version "2.5.8"
-  resolved "https://registry.yarnpkg.com/react-window/-/react-window-2.5.8.tgz#c2fbb36663992c967160dd5d8d0f7ccc8ad1c51f"
-  integrity sha512-E8p4jhcpNJOydFdvWq9PJyT6+JFkTTzX0epqJP8giZ1dJFGmzpvfoZfmPA4uLZvBc8gtIClxWrOLocJFW+pt7w==
+  version "2.5.9"
+  resolved "https://registry.yarnpkg.com/react-window/-/react-window-2.5.9.tgz#4d101d6273d339ab00d3f670616231e9a4b41996"
+  integrity sha512-eDHqPyoKpt1mydZ8wiRZN5vKYPLCdITF8/DfCFJ5BxCGLdxl6gMMLwY/gk+iKAlK4f03W5XesUs8SCIdx3mdAA==
 
 react@^19.2.4:
   version "19.3.1"
