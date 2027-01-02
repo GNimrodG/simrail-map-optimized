@@ -313,7 +313,9 @@ public class MainHub(
             }
             catch (Exception e)
             {
-                logger.LogError(e, "Error fetching Steam profile data for {SteamId}", steamId);
+                // not being able to reach Steam passes by itself
+                logger.Log(SteamApiClient.IsConnectionError(e) ? LogLevel.Warning : LogLevel.Error, e,
+                    "Error fetching Steam profile data for {SteamId}", steamId);
                 await Clients.Caller.SendAsync("SteamProfileDataError", new { steamId, error = e.Message });
                 return null;
             }
@@ -351,7 +353,9 @@ public class MainHub(
             }
             catch (Exception e)
             {
-                logger.LogError(e, "Error fetching Steam stats for {SteamId}", steamId);
+                // not being able to reach Steam passes by itself
+                logger.Log(SteamApiClient.IsConnectionError(e) ? LogLevel.Warning : LogLevel.Error, e,
+                    "Error fetching Steam stats for {SteamId}", steamId);
                 await Clients.Caller.SendAsync("SteamStatsError", new { steamId, error = e.Message });
                 return null;
             }
@@ -389,7 +393,8 @@ public class MainHub(
         }
         catch (Exception e) when (e is HttpRequestException or TaskCanceledException or Newtonsoft.Json.JsonException)
         {
-            logger.LogError(e, "Error resolving the Steam vanity URL {VanityName}", vanityName);
+            logger.Log(SteamApiClient.IsConnectionError(e) ? LogLevel.Warning : LogLevel.Error, e,
+                "Error resolving the Steam vanity URL {VanityName}", vanityName);
             return null;
         }
     }

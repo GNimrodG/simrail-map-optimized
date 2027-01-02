@@ -16,6 +16,7 @@ public class SteamApiClient
     private const string GetUserStatsForGamePath = "ISteamUserStats/GetUserStatsForGame/v2/";
     private const string ResolveVanityUrlPath = "ISteamUser/ResolveVanityURL/v1/";
     private const string AppId = "1422130"; // SimRail App ID
+    private const int MaxRetries = 2;
     private static readonly string DataDirectory = Path.Combine(AppContext.BaseDirectory, "data", "steam");
     private static readonly string PlayerSummaryCacheFile = Path.Combine(DataDirectory, "player-summaries-cache.bin");
     private static readonly string PlayerStatsCacheFile = Path.Combine(DataDirectory, "player-stats-cache.bin");
@@ -40,7 +41,9 @@ public class SteamApiClient
 
     private readonly string _apiKey;
 
-    private readonly HttpClient _httpClient = new();
+    private readonly HttpClient _httpClient;
+
+    private readonly TimeSpan _retryDelay;
 
     private readonly TtlCache<string, PlayerStatsResponse> _playerStatsCache =
         new(TimeSpan.FromMinutes(10), "PlayerStatsCache");
@@ -59,9 +62,13 @@ public class SteamApiClient
     ///     A client for interacting with the Steam API to retrieve player summaries and statistics.
     /// </summary>
     /// <param name="apiKey">The API key for accessing the Steam API.</param>
-    public SteamApiClient(string apiKey)
+    /// <param name="httpHandler">Sends the requests, for tests. Null for the normal one.</param>
+    /// <param name="retryDelay">The wait before the first retry, for tests. Null for the normal one (1 second).</param>
+    public SteamApiClient(string apiKey, HttpMessageHandler? httpHandler = null, TimeSpan? retryDelay = null)
     {
         _apiKey = apiKey;
+        _httpClient = httpHandler == null ? new() : new(httpHandler);
+        _retryDelay = retryDelay ?? TimeSpan.FromSeconds(1);
 
         if (string.IsNullOrEmpty(_apiKey))
             return;
@@ -101,6 +108,39 @@ public class SteamApiClient
     public bool IsAvailable => !string.IsNullOrEmpty(_apiKey);
 
     /// <summary>
+    ///     Whether Steam couldn't be reached at all (e.g. a DNS failure), as opposed to Steam answering with an error.
+    /// </summary>
+    public static bool IsConnectionError(Exception exception) =>
+        exception is HttpRequestException { StatusCode: null };
+
+    /// <summary>
+    ///     Sends a GET request, again up to <see cref="MaxRetries" /> times when Steam can't be reached or limits the
+    ///     rate. The wait doubles each time.
+    /// </summary>
+    private async Task<HttpResponseMessage> GetWithRetry(string url)
+    {
+        var attempt = 0;
+        while (true)
+        {
+            try
+            {
+                var response = await _httpClient.GetAsync(url).NoContext();
+                if (response.StatusCode != HttpStatusCode.TooManyRequests || attempt >= MaxRetries)
+                    return response;
+
+                response.Dispose();
+            }
+            catch (HttpRequestException e) when (IsConnectionError(e) && attempt < MaxRetries)
+            {
+                // mostly a short DNS failure: tried again below
+            }
+
+            await Task.Delay(_retryDelay * (1 << attempt)).NoContext();
+            attempt++;
+        }
+    }
+
+    /// <summary>
     ///     Retrieves profile data for a given Steam ID.
     /// </summary>
     public async Task<PlayerSummariesResponse?> GetPlayerSummaries(string steamId)
@@ -117,19 +157,7 @@ public class SteamApiClient
         CacheMisses.WithLabels("Summaries").Observe(1);
 
         var url = BaseUrl + GetPlayerSummariesPath + "?key=" + _apiKey + "&steamids=" + steamId;
-        var response = await _httpClient.GetAsync(url).NoContext();
-
-        if (response.StatusCode == HttpStatusCode.TooManyRequests)
-        {
-            // Retry after a delay if rate limit is exceeded
-            await Task.Delay(1000).NoContext(); // Wait for 1 second before retrying
-            response = await _httpClient.GetAsync(url).NoContext();
-
-            if (response.StatusCode == HttpStatusCode.TooManyRequests)
-                // Handle rate limiting by throwing an exception or returning null
-                throw new HttpRequestException("Rate limit exceeded while fetching player summaries.");
-        }
-
+        using var response = await GetWithRetry(url).NoContext();
         response.EnsureSuccessStatusCode();
         await using var stream = await response.Content.ReadAsStreamAsync();
         using var reader = new StreamReader(stream);
@@ -164,15 +192,7 @@ public class SteamApiClient
         CacheMisses.WithLabels("Stats").Observe(1);
 
         var url = BaseUrl + GetUserStatsForGamePath + "?appid=" + AppId + "&key=" + _apiKey + "&steamid=" + steamId;
-        var response = await _httpClient.GetAsync(url).NoContext();
-
-        if (response.StatusCode == HttpStatusCode.TooManyRequests)
-        {
-            // Retry after a delay if rate limit is exceeded
-            await Task.Delay(1000).NoContext(); // Wait for 1 second before retrying
-            response = await _httpClient.GetAsync(url).NoContext();
-        }
-
+        using var response = await GetWithRetry(url).NoContext();
         response.EnsureSuccessStatusCode();
         await using var stream = await response.Content.ReadAsStreamAsync();
         using var reader = new StreamReader(stream);
@@ -210,7 +230,7 @@ public class SteamApiClient
 
         var url = BaseUrl + ResolveVanityUrlPath + "?key=" + _apiKey + "&url_type=1&vanityurl=" +
                   Uri.EscapeDataString(vanityName);
-        var response = await _httpClient.GetAsync(url).NoContext();
+        using var response = await GetWithRetry(url).NoContext();
         response.EnsureSuccessStatusCode();
 
         var data = JsonConvert.DeserializeObject<ResolveVanityUrlResponse>(await response.Content.ReadAsStringAsync());
